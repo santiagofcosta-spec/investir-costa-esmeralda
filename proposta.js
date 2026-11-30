@@ -294,6 +294,15 @@
       ${lin.length>1?`<p>${lin.join(' · ')}</p>`:''}
       <small>${L(`Só para referência: o pagamento é em reais. Conversão pelo preço líquido de hoje, ${brl2(S.liq)} por saca de 60 kg${S.cidade?` em ${esc(S.cidade)}`:''} (Grão Direto${dt?`, ${dt}`:''}, já sem Fethab, Funrural e frete).`,`Solo como referencia: el pago es en reales. Conversión al precio neto de hoy, ${brl2(S.liq)} por saca de 60 kg${S.cidade?` en ${esc(S.cidade)}`:''} (Grão Direto${dt?`, ${dt}`:''}, ya sin Fethab, Funrural y flete).`)}</small></div>`;
   }
+  /* Patrimônio de afetação (30/11/2026, pedido do Santiago): só aparece quando o empreendimento tem e.afetacao
+     (true, ou texto com o registro, ex.: "Averbado no R-8 da matrícula 52.928"). Nunca marcar sem documento da construtora. */
+  function seloAfetacao(e){
+    if(!e||!e.afetacao) return '';
+    const reg=typeof e.afetacao==='string'?esc(e.afetacao):'';
+    return `<div class="pp-afet"><div class="pp-afet-top">🛡️ ${L('Patrimônio de afetação','Patrimonio de afectación')}${reg?`<small>${reg}</small>`:''}</div>
+      <p>${L('<b>O que isso significa para você:</b> o terreno, a obra e o dinheiro pago pelos compradores ficam separados do restante da construtora e só podem ser usados neste empreendimento. Se a construtora tiver dificuldades financeiras, esse patrimônio não responde pelas dívidas dela, e os compradores podem decidir levar a obra até o fim.','<b>Qué significa para usted:</b> el terreno, la obra y el dinero pagado por los compradores quedan separados del resto de la constructora y solo pueden usarse en este emprendimiento. Si la constructora tiene dificultades financieras, ese patrimonio no responde por sus deudas, y los compradores pueden decidir terminar la obra.')}</p>
+      <small>${L('Lei 4.591/64, arts. 31-A a 31-F (incluídos pela Lei 10.931/2004).','Ley brasileña 4.591/64, arts. 31-A a 31-F (incluidos por la Ley 10.931/2004).')}</small></div>`;
+  }
   function caixaDestaque(e,u,m){
     const m2u=u.area?m.total/u.area:null, bases=baseM2(e);
     let alvo=null, ab=null;
@@ -836,6 +845,7 @@
       <h1>${L(`Lote ${u.unidade}, no coração do ${e.nome}`,`Lote ${u.unidade}, en el corazón de ${e.nome}`)}</h1>
       ${pl?`<div class="pz-planta"><img src="${pl}" alt=""></div><p class="pp-obs">${L('Masterplan da incorporadora, com o lote em destaque. Medidas e confrontações oficiais estão na planta do loteamento e na matrícula.','Masterplan del desarrollador, con el lote destacado. Medidas oficiales en el plano del loteo y en la matrícula.')}</p>`:''}
       <table class="pz-tab"><tbody>${lin.map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</tbody></table>
+      ${seloAfetacao(e)}
       ${e.lazer?`<div class="pz-quote"><b>${L('Ao lado de casa','Al lado de casa')}</b><span>${e.lazer}.</span></div>`:''}
     </div>`;
   }
@@ -1065,6 +1075,7 @@
         <div><p class="pp-ficha">${ficha}</p>
           <p>${[e.fase,e.pronto&&a.chaves?L(`<b>Pronto · chaves: ${esc(a.chaves)}</b>`,`<b>Listo · llaves: ${esc(a.chaves)}</b>`):e.pronto?L('<b>Pronto: chaves na assinatura, já pode gerar renda</b>','<b>Listo: llaves a la firma, ya puede generar renta</b>'):e.entrega?L('Entrega prevista ','Entrega prevista ')+fmtMesAno(e.entrega):''].filter(Boolean).join(' · ')}</p>
           ${e.incorporacao?`<p class="pp-inc">${L('Registro de Incorporação nº','Registro de Incorporación nº')} ${e.incorporacao}</p>`:''}
+          ${seloAfetacao(e)}
           <div class="pp-total"><span>${L('Valor total','Valor total')}</span><b>${brl(m.total)}</b></div>
           <table class="pp-tab"><tbody>${resumo(a).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</tbody></table>
           ${caixaSoja(a,m)}
