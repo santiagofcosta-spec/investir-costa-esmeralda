@@ -141,11 +141,12 @@ input:focus,select:focus,textarea:focus{border-color:var(--q-ouro)!important;out
 
 /* ---------- paleta sóbria dos gráficos e barras: champagne = imóvel; platina e grafites = comparativos ---------- */
 html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
-  --c-itapema:#C5A059; --c-bc:#8E9AAF; --c-floripa:#A79FB8; --c-brasil:#6E6E76;
-  --c-cdi:#C9C6BD; --c-ipca:#A0705F; --c-cub:#8A7A5C; --c-poup:#6F857E;
+  /* paleta joia validada (dataviz, modo escuro): champagne, safira, orquídea, esmeralda, pervinca, terracota, oliva */
+  --c-itapema:#BF9645; --c-bc:#3A70B3; --c-floripa:#C282BC; --c-brasil:#00795D;
+  --c-cdi:#9196E2; --c-ipca:#B05139; --c-cub:#8CA044; --c-poup:#00795D;
 }
-.tres-poup .tres-barra i{background:linear-gradient(180deg,#8FA39C,#4E5F59)!important}
-.tres-cdi .tres-barra i{background:linear-gradient(180deg,#D9D6CE,#8A8880)!important}
+.tres-poup .tres-barra i{background:linear-gradient(180deg,#1E9C7C,#00795D 45%,#0B3D31)!important}
+.tres-cdi .tres-barra i{background:linear-gradient(180deg,#B3B7EE,#9196E2 45%,#4A4D86)!important}
 .tres-imo .tres-barra i{background:linear-gradient(180deg,#E3CF9F,#C5A059 55%,#8C6E35)!important}
 .tres-cols > *{background:rgba(10,10,11,.72)!important}
 
@@ -162,11 +163,23 @@ html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
 .wa svg path{fill:var(--q-ouro)!important}
 /* barras do quadro do topo (cores vinham no código): imóvel champagne, renda fixa platina/grafite, inflação terracota apagado */
 #thesisBars .bar:nth-child(1) .fill{background:linear-gradient(90deg,#9C7C3C,#C5A059)!important}
-#thesisBars .bar:nth-child(2) .fill{background:#C9C6BD!important}
-#thesisBars .bar:nth-child(3) .fill{background:#8A8880!important}
-#thesisBars .bar:nth-child(4) .fill{background:#A0705F!important}
-#thesisBars .bar:nth-child(5) .fill{background:#6E6E76!important}
+#thesisBars .bar:nth-child(2) .fill{background:#9196E2!important}
+#thesisBars .bar:nth-child(3) .fill{background:#5F63A8!important}
+#thesisBars .bar:nth-child(4) .fill{background:#B05139!important}
+#thesisBars .bar:nth-child(5) .fill{background:#3A70B3!important}
 #thesisBars .track{background:rgba(255,255,255,.06)!important;height:3px!important;border-radius:0!important}
 #thesisBars .fill{height:3px!important;border-radius:0!important}
 .chip.live,.chip{background:transparent!important;border:1px solid var(--q-fio-forte)!important;color:var(--q-ouro)!important;border-radius:2px!important}
 .hero .lang,.hero .topbar,.hero .seg{background:transparent!important}
+
+/* gráfico desenhado à mão (m² de Porto Belo): traço fino champagne, grade pontilhada quase invisível */
+.sfc-linha .traco{stroke:#C5A059!important;stroke-width:2!important}
+.sfc-linha .grade line{stroke:rgba(255,255,255,.07)!important;stroke-dasharray:2 5}
+.sfc-linha .grade text,.sfc-linha .eixo text{font:500 11px "Plus Jakarta Sans",sans-serif!important;fill:#8E8E96!important;letter-spacing:.04em}
+.sfc-linha .ponto{fill:#121214!important;stroke:#C5A059!important;stroke-width:1.5!important}
+/* moldura dos gráficos: sem caixa, só respiro */
+.chartbox{background:transparent!important;border:0!important;box-shadow:none!important}
+.sfc-linha .fim circle.pulso{stroke:#C5A059!important;stroke-width:1!important}
+.sfc-linha .fim circle.c{fill:#C5A059!important}
+.sfc-linha .fim rect{fill:transparent!important;stroke:rgba(197,160,89,.55);stroke-width:1;rx:2}
+.sfc-linha .fim text{font:600 10.5px "Plus Jakarta Sans",sans-serif!important;fill:#C5A059!important;letter-spacing:.2em}
