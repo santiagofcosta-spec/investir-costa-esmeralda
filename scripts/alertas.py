@@ -1,7 +1,8 @@
 """Alertas do robô: abre um aviso (issue) no GitHub quando
 
 1. um número manual de dados/referencias.json passou da validade (ex.: Miami, Punta del Este, DWV);
-2. aparece notícia nova sobre Porto Belo + DWV / m² (para conferir e atualizar a série do site).
+2. aparece notícia nova sobre Porto Belo + DWV / m² (para conferir e atualizar a série do site);
+3. uma fonte automática falhou na leitura (ex.: o Sinduscon mudou a página do CUB): o site segue com o último valor bom.
 
 Nada é publicado no site por aqui: o robô só avisa. A conferência é humana.
 Roda no GitHub Actions depois de atualizar.py. Sem GITHUB_TOKEN (uso local), só imprime os alertas.
@@ -142,8 +143,24 @@ def publicar(alertas):
         print(f"Aviso aberto: #{n['number']} {a['titulo']}")
 
 
+def falhas_do_robo():
+    """Erros gravados por atualizar.py nesta rodada (estado/erros-robo.json). Um aviso por fonte."""
+    arq = RAIZ / "estado" / "erros-robo.json"
+    if not arq.exists():
+        return []
+    out = []
+    for linha in json.loads(arq.read_text(encoding="utf-8")):
+        fonte = linha.split(":", 1)[0].strip()
+        out.append({"titulo": f"Robô não conseguiu ler: {fonte}",
+                    "corpo": f"Na rodada de {HOJE.strftime('%d/%m/%Y')} o robô não conseguiu atualizar **{fonte}**.\n\n"
+                             f"```\n{linha}\n```\n\nO site continua no ar com o último valor bom (nada errado foi publicado). "
+                             f"Provável causa: a fonte mudou o formato da página. Feche este aviso quando estiver resolvido; "
+                             f"enquanto ele estiver aberto, o mesmo erro não abre outro.\n\nSite: {SITE}"})
+    return out
+
+
 def main():
-    alertas = []
+    alertas = falhas_do_robo()
     alertas += vencidos(json.loads(ARQ_REFS.read_text(encoding="utf-8")))
     try:
         alertas += noticias_novas()

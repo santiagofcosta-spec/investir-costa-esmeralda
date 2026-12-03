@@ -592,7 +592,15 @@ def main():
     ARQ_JSON.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     ARQ_JS.write_text("window.DADOS = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     print("\n".join(log))
+    gravar_erros()
     return 0
+
+
+def gravar_erros():
+    """Fontes que falharam nesta rodada: alertas.py lê e abre um aviso no GitHub (que manda e-mail)."""
+    erros = [l for l in log if ": ERRO " in l]
+    (RAIZ / "estado").mkdir(exist_ok=True)
+    (RAIZ / "estado" / "erros-robo.json").write_text(json.dumps(erros, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
