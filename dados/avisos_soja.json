@@ -3606,8 +3606,8 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-03 15:05",
- "lido": "2026-12-03 15:05",
+ "verificado": "2026-12-03 16:05",
+ "lido": "2026-12-03 16:05",
  "resumo": {
   "dia": "2026-12-03",
   "cidades": {
@@ -3633,11 +3633,11 @@
    },
    "Campos de Júlio/MT": {
     "2027": {
-     "compra_max": 124.7,
+     "compra_max": 124.85,
      "compra_abertura": 123.7
     },
     "Disponível": {
-     "compra_max": 125.65,
+     "compra_max": 125.85,
      "compra_abertura": 126.0
     }
    }
