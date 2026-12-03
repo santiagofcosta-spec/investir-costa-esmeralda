@@ -26,8 +26,9 @@
     const s=(x1-x0)/(innerWidth<700?430:640), EXT=Math.round(10*(x1-x0)/640);
     const caixa=m=>{const n=m.d.match(/-?\d+(\.\d+)?/g).map(Number),X=n.filter((_,i)=>i%2===0),Y=n.filter((_,i)=>i%2===1);return {x0:Math.min(...X),x1:Math.max(...X),y0:Math.min(...Y),y1:Math.max(...Y)};};
     const pb=R.m2PortoBelo, fz=(D.fipezap||{}).ultimo||{};
+    const per=(pb&&pb.periodo)||{ptCurto:'1º sem/2026',esCurto:'1er sem/2026'};
     const ETQ={
-      'Porto Belo':pb?{v:`R$ ${fmt(pb.v)}/m²`,s:T('DWV · 1º sem/2026','DWV · 1er sem/2026')}:null,
+      'Porto Belo':pb?{v:`R$ ${fmt(pb.v)}/m²`,s:T(`DWV · ${per.ptCurto}`,`DWV · ${per.esCurto}`)}:null,
       'Itapema':fz.itapema?{v:`R$ ${fmt(fz.itapema[0])}/m²`,s:`FipeZap · ${mesAno(fz.mes)}`}:null,
       'Bombinhas':{v:T('a península','la península'),s:T('praias de águas claras','playas de aguas claras')}};
     const blocos=dest.map(m=>`<g class="bloco">${Array.from({length:EXT},(_,k)=>`<path class="lado" d="${m.d}" transform="translate(0 ${EXT-k})"/>`).join('')}
@@ -52,8 +53,9 @@
         <div class="sfc-k" data-p="1">${T('A região','La región')}</div>
         <h2 data-p="1">${T('Três cidades, <i>uma costa</i>.','Tres ciudades, <i>una costa</i>.')}</h2>
         <p data-p="2">${T('Porto Belo, Itapema e Bombinhas dividem o mesmo trecho do litoral catarinense, entre Balneário Camboriú e Florianópolis.','Porto Belo, Itapema y Bombinhas comparten el mismo tramo del litoral de Santa Catarina, entre Balneário Camboriú y Florianópolis.')}</p>
-        ${vendas?`<div data-p="3"><div class="sfc-num" data-conta="2.5" data-fmt="bi">R$ 2,5<small>${T('bilhões','mil millones')}</small></div>
-          <div class="sfc-sub">${T('em imóveis novos vendidos em Porto Belo no 1º semestre de 2026','en inmuebles nuevos vendidos en Porto Belo en el 1er semestre de 2026')}</div></div>`:''}
+        ${vendas?(()=>{ const bi=(vendas.valor||2.5e9)/1e9, pv=vendas.periodo||{pt:'1º semestre de 2026',es:'1er semestre de 2026'};
+          return `<div data-p="3"><div class="sfc-num" data-conta="${bi}" data-fmt="bi">R$ ${bi.toLocaleString('pt-BR',{maximumFractionDigits:1})}<small>${T(bi>=2?'bilhões':'bilhão','mil millones')}</small></div>
+          <div class="sfc-sub">${T('em imóveis novos vendidos em Porto Belo no '+pv.pt,'en inmuebles nuevos vendidos en Porto Belo en el '+pv.es)}</div></div>`; })():''}
         <p class="sfc-fonte" data-p="4">${T('Fontes','Fuentes')}: ${T('mapa IBGE, Malha Municipal','mapa IBGE, Malla Municipal')} · m² e vendas de Porto Belo: DWV (Portas e NSC Total) · Itapema: FipeZap · ${T('Foto de fundo','Foto de fondo')}: Meia Praia à noite, ${CRED.noite}.</p>
       </div>
       <div class="sfc-mapa"><svg viewBox="${x0} ${y0} ${x1-x0} ${y1-y0}" role="img" aria-label="${T('Mapa de Porto Belo, Itapema e Bombinhas','Mapa de Porto Belo, Itapema y Bombinhas')}">

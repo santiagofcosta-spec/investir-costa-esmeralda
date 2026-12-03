@@ -52,6 +52,11 @@ if(ORIGEM) Object.assign(CONTATO,ORIGENS[ORIGEM]);
 
 /* ---------- referências de mercado com fonte (conferidas em 13/11/2026; atualizar à mão) ---------- */
 const REFS = window.REFS_DADOS; // dados/referencias.json: números de mercado com fonte, data e validade
+// período e valor do levantamento DWV de Porto Belo: vêm só de dados/referencias.json (trocar lá quando sair o próximo semestre)
+const PER_PB=(REFS.m2PortoBelo&&REFS.m2PortoBelo.periodo)||{pt:'1º semestre de 2026',ptCurto:'1º sem/2026',es:'1er semestre de 2026',esCurto:'1er sem/2026'};
+const VENDAS_PB=(REFS.vendasPortoBelo&&REFS.vendasPortoBelo.valor)||2.5e9;
+const vendasPB=curto=>{ const bi=VENDAS_PB/1e9, n=bi.toLocaleString('pt-BR',{maximumFractionDigits:1}), mi=Math.round(VENDAS_PB/1e6).toLocaleString('pt-BR');
+  return curto?L(`R$ ${n} bi`,`R$ ${mi} M`):L(`R$ ${n} ${bi>=2?'bilhões':'bilhão'}`,`R$ ${mi} millones`); };
 
 /* ---------- idade dos dados manuais ---------- */
 const diasDesde = iso => Math.floor((Date.now() - new Date(iso + 'T12:00:00')) / 864e5);
@@ -267,7 +272,7 @@ function pouPer(){ let f=1; for(let i=mi(BASE)+1;i<=at('cdi',LASTKEY);i++){ cons
 function renderWhy(){
   const valIt=it[LAST]/it[0]-1, cagrIt=Math.pow(1+valIt,1/anosPer)-1, cdi=idxBCB('cdi'), ipca=idxBCB('ipca'), real=it[LAST]/it[0]/(ipca[LAST]/100)-1;
   const kp=[
-    ['m² Porto Belo',REFS.m2PortoBelo.v,v=>'R$ '+Math.round(v).toLocaleString('pt-BR'),L('imóveis novos · 1º sem/2026 (DWV)','inmuebles nuevos · 1er sem/2026 (DWV)'),''],
+    ['m² Porto Belo',REFS.m2PortoBelo.v,v=>'R$ '+Math.round(v).toLocaleString('pt-BR'),L(`imóveis novos · ${PER_PB.ptCurto} (DWV)`,`inmuebles nuevos · ${PER_PB.esCurto} (DWV)`),''],
     [L('m² médio em Itapema','m² medio en Itapema'),it[LAST],v=>'R$ '+Math.round(v).toLocaleString('pt-BR'),`FipeZap ${fmtMes(LASTKEY)}`,''],
     [L('Valorização desde dez/2020','Valorización desde dic/2020'),valIt*100,v=>'+'+p1(v),L(`${pct(cagrIt,1)} ao ano em média`,`${pct(cagrIt,1)} anual promedio`),'up'],
     [L('Ganho acima da inflação','Ganancia sobre la inflación'),real*100,v=>'+'+p1(v),L('valorização real, já descontado o IPCA','valorización real, descontado el IPCA'),'up'],
@@ -279,7 +284,7 @@ function renderWhy(){
   const r8=CUB.padroes.itens.find(p=>p[0]==='R8-A')[2], br=REG.brasil.m2;
   const crPB=POP.portobelo[1][1]/POP.portobelo[1][0]-1;
   const reasons=[
-    [L('R$ 2,5 bi','R$ 2.500 M'),L('em vendas em Porto Belo em 6 meses','en ventas en Porto Belo en 6 meses'),L(`No 1º semestre de 2026, Porto Belo, com cerca de 31 mil moradores, movimentou ${REFS.vendasPortoBelo.v} em imóveis novos e lançamentos, a ${brl(REFS.m2PortoBelo.v)}/m² em média, ainda abaixo de Itapema e de Balneário Camboriú. A população cresceu ${pct(crPB,0)} entre os Censos de 2010 e 2022.`,`En el 1er semestre de 2026, Porto Belo, con cerca de 31 mil habitantes, movió R$ 2.500 millones en inmuebles nuevos y lanzamientos, a ${brl(REFS.m2PortoBelo.v)}/m² en promedio, todavía por debajo de Itapema y Balneário Camboriú. La población creció ${pct(crPB,0)} entre los censos de 2010 y 2022.`),L('DWV via Portas e NSC Total · IBGE','DWV vía Portas y NSC Total · IBGE')],
+    [vendasPB(true),L('em vendas em Porto Belo em 6 meses','en ventas en Porto Belo en 6 meses'),L(`No ${PER_PB.pt}, Porto Belo, com cerca de 31 mil moradores, movimentou ${vendasPB()} em imóveis novos e lançamentos, a ${brl(REFS.m2PortoBelo.v)}/m² em média, ainda abaixo de Itapema e de Balneário Camboriú. A população cresceu ${pct(crPB,0)} entre os Censos de 2010 e 2022.`,`En el ${PER_PB.es}, Porto Belo, con cerca de 31 mil habitantes, movió ${vendasPB()} en inmuebles nuevos y lanzamientos, a ${brl(REFS.m2PortoBelo.v)}/m² en promedio, todavía por debajo de Itapema y Balneário Camboriú. La población creció ${pct(crPB,0)} entre los censos de 2010 y 2022.`),L('DWV via Portas e NSC Total · IBGE','DWV vía Portas y NSC Total · IBGE')],
     [pct(valIt,0),L('de valorização desde dez/2020','de valorización desde dic/2020'),L(`O metro quadrado em Itapema saiu de ${brl(it[0])} para ${brl(it[LAST])}. No mesmo período o CDI bruto rendeu ${p1(cdi[LAST]-100)} e a inflação foi ${p1(ipca[LAST]-100)}.`,`El metro cuadrado en Itapema pasó de ${brl(it[0])} a ${brl(it[LAST])}. En el mismo período el CDI bruto rindió ${p1(cdi[LAST]-100)} y la inflación fue ${p1(ipca[LAST]-100)}.`),L('FipeZap e Banco Central','FipeZap y Banco Central')],
     [(it[LAST]/br[fimDe('brasil')]).toLocaleString('pt-BR',{maximumFractionDigits:1})+'×',L('o preço médio do Brasil','el precio medio de Brasil'),L(`O m² da região custa ${brl(it[LAST])}, contra ${brl(br[fimDe('brasil')])} na média das cidades do FipeZap. É um mercado de alto padrão, com compradores de todo o país.`,`El m² de la región cuesta ${brl(it[LAST])}, contra ${brl(br[fimDe('brasil')])} en el promedio de las ciudades de FipeZap. Es un mercado de alto estándar, con compradores de todo el país y del exterior.`),`FipeZap ${fmtMes(LASTKEY)}`],
     ['+'+pct(cubFim/cubIni-1,0),L('no custo de construir desde 2020','en el costo de construir desde 2020'),L(`O CUB/SC passou de ${brl2(cubIni)} para ${brl2(cubFim)} por m². Obra nova fica mais cara todo mês, o que dá sustentação ao preço do imóvel pronto.`,`El CUB/SC pasó de ${brl2(cubIni)} a ${brl2(cubFim)} por m². Construir es más caro cada mes, lo que sostiene el precio del inmueble terminado.`),'Sinduscon Grande Florianópolis'],
@@ -1263,7 +1268,7 @@ function renderTeto(){
     [L('Piso 2 · m² em dólar','Piso 2 · m² en dólares'),m2usd?usd(m2usd):'—',L('Itapema ÷ PTAX: barato para quem ganha em dólar','Itapema ÷ PTAX: barato para quien gana en dólares')],
     [L('Piso 3 · vizinho mais caro','Piso 3 · vecino más caro'),brl(REG.bc.m2[fimDe('bc')]),L('m² de Balneário Camboriú: teto de referência regional','m² de Balneário Camboriú: techo de referencia regional')],
   ]);
-  const rows=[['Balneário Camboriú',REG.bc.m2[fimDe('bc')],'--c-brasil',`FipeZap ${fmtMes(LASTKEY)}`],['Itapema',it[LAST],'--c-itapema',`FipeZap ${fmtMes(LASTKEY)}`],['Porto Belo ★',REFS.m2PortoBelo.v,'--gold',L('imóveis novos, 1º sem/2026 (DWV)','inmuebles nuevos, 1er sem/2026 (DWV)')]];
+  const rows=[['Balneário Camboriú',REG.bc.m2[fimDe('bc')],'--c-brasil',`FipeZap ${fmtMes(LASTKEY)}`],['Itapema',it[LAST],'--c-itapema',`FipeZap ${fmtMes(LASTKEY)}`],['Porto Belo ★',REFS.m2PortoBelo.v,'--gold',L(`imóveis novos, ${PER_PB.ptCurto} (DWV)`,`inmuebles nuevos, ${PER_PB.esCurto} (DWV)`)]];
   draw('chRegional',{type:'bar',data:{labels:rows.map(r=>r[0]),datasets:[{label:'R$/m²',data:rows.map(r=>r[1]),backgroundColor:rows.map(r=>css(r[2])),borderRadius:6}]},
     options:baseOpts(v=>'R$ '+Math.round(v/1000)+' mil',{indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>`${brl(c.parsed.x)}/m² · ${rows[c.dataIndex][3]}`}}},scales:{x:{beginAtZero:true,ticks:{color:css('--muted'),callback:v=>'R$ '+Math.round(v/1000)+' mil'},grid:{color:css('--line')}},y:{ticks:{color:css('--ink'),font:{weight:'600'}},grid:{display:false}}}})});
   const gap=1-REFS.m2PortoBelo.v/REG.bc.m2[fimDe('bc')];
@@ -1275,7 +1280,7 @@ function renderPBSerie(){
   if(!$('chPBSerie')) return;
   const S=REFS.serieDWVPortoBelo.pontos, a=S[0], b=S.at(-1), anos=b.t-a.t, cagr=Math.pow(b.v/a.v,1/anos)-1;
   $('pbSerieKpis').innerHTML=kpiHTML([
-    [L('m² em Porto Belo hoje','m² en Porto Belo hoy'),brl(b.v),L('1º semestre de 2026 · DWV','1er semestre de 2026 · DWV'),''],
+    [L('m² em Porto Belo hoje','m² en Porto Belo hoy'),brl(b.v),L(`${PER_PB.pt} · DWV`,`${PER_PB.es} · DWV`),''],
     [L('Valorização desde 2020','Valorización desde 2020'),'+'+pct(b.v/a.v-1,0),`${brl(a.v)} → ${brl(b.v)}`,'up'],
     [L('Média ao ano','Promedio anual'),pct(cagr,1),L(`em cerca de ${fmtN(anos,1)} anos`,`en cerca de ${fmtN(anos,1)} años`),'up'],
     [L('Ainda abaixo de Itapema','Todavía por debajo de Itapema'),pct(1-b.v/it[LAST],0),L(`Itapema: ${brl(it[LAST])}/m² (FipeZap)`,`Itapema: ${brl(it[LAST])}/m² (FipeZap)`)],
@@ -1353,7 +1358,7 @@ function renderAgro(){
   const max=Math.max(s0,s1);
   const onde=loc?L(` · soja em ${loc.nome}`,` · soja en ${loc.nome}`):L(' · soja em Paranaguá',' · soja en Paranaguá');
   const notaImovel=pb
-    ? L(`Imóvel: m² médio de Porto Belo segundo a DWV: ${brl(m2Antes)} em 2021 e ${brl(m2Hoje)} no 1º semestre de 2026 (imóveis novos vendidos).`,`Inmueble: m² medio de Porto Belo según DWV: ${brl(m2Antes)} en 2021 y ${brl(m2Hoje)} en el 1er semestre de 2026 (inmuebles nuevos vendidos).`)
+    ? L(`Imóvel: m² médio de Porto Belo segundo a DWV: ${brl(m2Antes)} em 2021 e ${brl(m2Hoje)} no ${PER_PB.pt} (imóveis novos vendidos).`,`Inmueble: m² medio de Porto Belo según DWV: ${brl(m2Antes)} en 2021 y ${brl(m2Hoje)} en el ${PER_PB.es} (inmuebles nuevos vendidos).`)
     : L(`Imóvel: m² médio de Itapema (FipeZap) dez/2021 e ${fmtMes(LASTKEY)}.`,`Inmueble: m² medio de Itapema (FipeZap) dic/2021 y ${fmtMes(LASTKEY)}.`);
   el.innerHTML=`<div class="agro-cid chips" role="group" aria-label="${L('Cidade do imóvel','Ciudad del inmueble')}"><button type="button" data-cid="portobelo" aria-pressed="${pb}">Porto Belo</button><button type="button" data-cid="itapema" aria-pressed="${!pb}">Itapema</button></div>
     <div class="ph"><h2>${L(`Quantas sacas compram um apartamento de ${area} m² em ${cidNome}`,`Cuántas sacas compran un departamento de ${area} m² en ${cidNome}`)}</h2><span class="note">${L('sacas de 60 kg','sacas de 60 kg')}${onde}</span></div>
@@ -1445,7 +1450,7 @@ function initV2(){
   { const R=SITE_CONFIG.referenciaMercado;
     $('tempRef').textContent=L(`Referência: ${R.fonteTemporada.pt}: ocupação de ${R.ocupAlta}% de dezembro a março e ${R.ocupBaixa}% no resto do ano. Imóvel bem administrado costuma ficar acima da média.`,`Referencia: ${R.fonteTemporada.es}: ocupación de ${R.ocupAlta}% de diciembre a marzo y ${R.ocupBaixa}% el resto del año. Un inmueble bien administrado suele quedar por encima del promedio.`); }
   // assinatura e selo
-  $('pbHero').innerHTML=L(`<b>★ Porto Belo</b> movimentou <b>${REFS.vendasPortoBelo.v}</b> em imóveis novos no 1º semestre de 2026, a ${brl(REFS.m2PortoBelo.v)}/m², ainda abaixo dos vizinhos. <a href="#porto-belo">Veja o que está sendo construído →</a>`,`<b>★ Porto Belo</b> movió <b>R$ 2.500 millones</b> en inmuebles nuevos en el 1er semestre de 2026, a ${brl(REFS.m2PortoBelo.v)}/m², todavía por debajo de sus vecinos. <a href="#porto-belo">Vea lo que se está construyendo →</a>`);
+  $('pbHero').innerHTML=L(`<b>★ Porto Belo</b> movimentou <b>${vendasPB()}</b> em imóveis novos no ${PER_PB.pt}, a ${brl(REFS.m2PortoBelo.v)}/m², ainda abaixo dos vizinhos. <a href="#porto-belo">Veja o que está sendo construído →</a>`,`<b>★ Porto Belo</b> movió <b>${vendasPB()}</b> en inmuebles nuevos en el ${PER_PB.es}, a ${brl(REFS.m2PortoBelo.v)}/m², todavía por debajo de sus vecinos. <a href="#porto-belo">Vea lo que se está construyendo →</a>`);
   document.querySelectorAll('.selo-projetos').forEach(e=>e.innerHTML=selo(REFS.projetos));
   document.querySelectorAll('.selo-orla').forEach(e=>e.innerHTML=selo(REFS.orlaItapema));
   pintarAssinatura();

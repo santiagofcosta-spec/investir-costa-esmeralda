@@ -5,7 +5,13 @@
   "txt": "imóveis novos vendidos no 1º semestre de 2026 (levantamento DWV publicado por Portas e NSC Total)",
   "atualizado": "2026-11-13",
   "validadeDias": 200,
-  "nome": "m² de Porto Belo (DWV)"
+  "nome": "m² de Porto Belo (DWV)",
+  "periodo": {
+   "pt": "1º semestre de 2026",
+   "ptCurto": "1º sem/2026",
+   "es": "1er semestre de 2026",
+   "esCurto": "1er sem/2026"
+  }
  },
  "serieDWVPortoBelo": {
   "atualizado": "2026-11-13",
@@ -68,7 +74,14 @@
   "txt": "vendas de imóveis novos e lançamentos no 1º semestre de 2026 (DWV, via Portas e NSC Total)",
   "atualizado": "2026-11-13",
   "validadeDias": 200,
-  "nome": "Vendas em Porto Belo (DWV)"
+  "nome": "Vendas em Porto Belo (DWV)",
+  "valor": 2500000000.0,
+  "periodo": {
+   "pt": "1º semestre de 2026",
+   "ptCurto": "1º sem/2026",
+   "es": "1er semestre de 2026",
+   "esCurto": "1er sem/2026"
+  }
  },
  "soja": {
   "areaPadrao": 100,
