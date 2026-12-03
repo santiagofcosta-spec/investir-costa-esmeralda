@@ -16,13 +16,7 @@
 .clean-bloco:not(.clean-fechado) > .clean-cab ~ *{animation:clean-in .35s ease both}
 @keyframes clean-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 /* impressão e PDF: tudo aberto, sem botões */
-html.clean-tudo .clean-fechado > .clean-cab ~ *{display:revert!important}
-html.clean-tudo .clean-fechado > .clean-cab .note{display:revert}
-@media print{
-  .clean-fechado > .clean-cab ~ *{display:revert!important}
-  .clean-fechado > .clean-cab .note{display:revert}
-  .clean-btn{display:none!important}
-}
+@media print{ .clean-btn{display:none!important} }
 @media (prefers-reduced-motion:reduce){.clean-bloco *{animation:none!important}}
 
 /* trechos guardados atrás de botões discretos (Três caminhos, fontes das cenas e do rodapé) */
@@ -33,10 +27,11 @@ html.clean-tudo .clean-fechado > .clean-cab .note{display:revert}
 .clean-linha-fonte .clean-btn.clean-mini,.clean-linha-rodape .clean-btn.clean-mini{font-size:11.5px;padding:6px 12px;opacity:.75}
 .clean-on{animation:clean-in .35s ease both}
 /* um cartão de contato só: o completo ("Quem vai te acompanhar") */
-.wrap > section.assinatura, .wrap > section.contato{display:none!important}
+@media screen{ .wrap > section.assinatura, .wrap > section.contato{display:none!important} }
+@media print{ #acompanha{display:none!important} }   /* no PDF fica o fechamento de contato de sempre */
 /* textos de exemplo que ainda dependem de material do Santiago: só aparecem quando ele mandar */
 .acomp-historia.rascunho, .acomp-video, .acomp-foto small{display:none!important}
-@media print{ .clean-oculto{display:revert!important} .clean-linha{display:none!important} }
+@media print{ .clean-linha{display:none!important} }
 
 /* acabamento: todo bloco fechado igual — etiqueta em cima, título, e o botão sempre à direita, centralizado */
 .clean-bloco{position:relative}

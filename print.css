@@ -1,0 +1,75 @@
+/* =====================================================================
+   IMPRESSÃO / PDF DAS SIMULAÇÕES (03/12/2026) · carregado por último, vale só na impressão.
+   Causa do "PDF pela metade" (já existia antes do visual quiet):
+   1. o tema escuro ia para o PDF: textos claros/escuros sobre painéis escuros ficavam invisíveis
+      (comparativo, sensibilidade, cartões, "O que R$ X compra");
+   2. cartões e tabelas partiam ao meio entre duas páginas;
+   3. alturas mínimas de tela criavam blocos enormes e vazios.
+   Aqui o PDF sai sempre claro (papel branco, tinta ônix, champagne escuro nos destaques),
+   sem fotos de fundo, sem sombras e sem partir blocos. Não afeta a tela nem a proposta (html2canvas).
+   ===================================================================== */
+@media print{
+  @page{size:A4;margin:13mm 12mm 14mm}
+  html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
+    color-scheme:light;
+    --bg:#fff; --ink:#141416; --muted:#55555C; --line:#DDD8CC; --surface:#fff; --surface2:#F7F5F0; --glass:#fff; --glass-line:#DDD8CC;
+    --gold:#7E6125; --gold-2:#7E6125; --gold-ink:#7E6125; --gold-lt:#7E6125; --sea:#7E6125; --sand:#7E6125;
+    --q-ouro:#7E6125; --q-ouro-h:#7E6125; --q-fio:#DDD8CC; --q-fio-forte:#C9BFA8; --q-platina:#55555C;
+    --good:#127A4A; --bad:#B42318; --good-bg:#E3F2E9; --bad-bg:#FBE8E5;
+  }
+  html,body{background:#fff!important;color:#141416!important}
+  body:not(.print-proposta){font-size:10.5px}
+
+  /* papel branco: tira fundos, fotos, degradês, vidro e sombras de tudo que não carrega significado */
+  body:not(.print-proposta) .wrap *:not(.dot):not(.fill):not([style*="background"]):not(.good):not(.bad):not(td.good):not(td.bad){
+    background-color:transparent!important;background-image:none!important}
+  body:not(.print-proposta) .wrap *{box-shadow:none!important;text-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+    -webkit-text-fill-color:currentColor!important;animation:none!important;transition:none!important}
+  /* tinta: tudo em ônix; o verde/vermelho de ganho e perda continua */
+  body:not(.print-proposta) .wrap *{color:#141416!important;border-color:#DDD8CC!important}
+  body:not(.print-proposta) .wrap :is(.muted,.sub,.note,small,.hint,.k,.lbl,label,th,.cap,.sfc-fonte){color:#55555C!important}
+  body:not(.print-proposta) .wrap :is(.up,.pos,.good,.ok){color:#127A4A!important}
+  body:not(.print-proposta) .wrap :is(.neg,.bad,.down){color:#B42318!important}
+  body:not(.print-proposta) .wrap :is(.eyebrow,.sfc-k,.dq-k,.kicker,.sec-k,h2 i,h2 em,h1 i,h1 em){color:#7E6125!important}
+  /* fotos de fundo dos painéis (tema SFC) e créditos delas não vão para o papel */
+  .sfc-foto::before,.sfc-foto::after{display:none!important}
+  .sfc-cred-painel{display:none!important}
+
+  /* painéis: fio fino, sem altura mínima de tela, nada partido ao meio */
+  body:not(.print-proposta) .wrap :is(.panel,.kpi,.reason,.verdict,.card,.cen-card,.selo){
+    border:1px solid #DDD8CC!important;border-radius:2px!important;min-height:0!important;height:auto!important}
+  body:not(.print-proposta) .wrap :is(.panel,.kpi,.reason,.verdict,.card,figure,.chartbox,tr,.kpis > *,.cards > *,li){
+    break-inside:avoid;page-break-inside:avoid}
+  body:not(.print-proposta) .wrap :is(h2,h3){break-after:avoid;page-break-after:avoid}
+  body:not(.print-proposta) .wrap :is(table){border-collapse:collapse}
+  body:not(.print-proposta) .wrap :is(th,td){border-bottom:1px solid #E8E4DA!important}
+  /* a tabela de sensibilidade e a coluna de lucro mantêm o colorido de leitura */
+  body:not(.print-proposta) .wrap td.good,body:not(.print-proposta) .wrap .good{background:#E3F2E9!important}
+  body:not(.print-proposta) .wrap td.bad,body:not(.print-proposta) .wrap .bad{background:#FBE8E5!important}
+  /* gráficos: altura fixa e legível no A4 */
+  body:not(.print-proposta) .chartbox{height:240px!important;max-height:240px}
+  body:not(.print-proposta) canvas{max-width:100%!important}
+  /* o que não é da simulação */
+  #seguranca,.gav-item,.gav-topo,.gav-rodape,.clean-btn,.clean-linha,.sfc-area,.av-badge,#wa,.wa{display:none!important}
+  /* cabeçalho do PDF */
+  .print-only.print-head{border-bottom:1px solid #C9BFA8!important;padding-bottom:10px;margin-bottom:14px}
+  .print-only.print-head *{color:#141416!important}
+}
+@media print{
+  /* paleta joia validada também no papel (a regra de impressão antiga trocava por outra) */
+  html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
+    --c-itapema:#9C7A33; --c-bc:#3A70B3; --c-floripa:#B06AA9; --c-brasil:#00795D;
+    --c-cdi:#6F74C9; --c-ipca:#B05139; --c-cub:#6F8A2E; --c-poup:#00795D;
+  }
+  /* "Ver a conta completa": a moldura não acompanha o conteúdo entre páginas (sobrava uma caixa vazia) */
+  details.mais,details.info{border:0!important;padding:0!important;margin:0!important}
+  /* blocos pequenos inteiros na mesma página */
+  .motiva,.motiva-card,.assinatura,.contato,.ticket-grid > *,.auto-igual{break-inside:avoid;page-break-inside:avoid}
+  .motiva-grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:8px!important}
+  /* sensibilidade: o verde de "supera o CDB" e o quadro do cenário escolhido */
+  td.hit{background:#E3F2E9!important} td.miss{background:#FBE8E5!important}
+  td.base{outline:1.5px solid #141416!important}
+  /* resumo para o cliente só sai se foi gerado */
+  .panel:has(#resumo:empty){display:none!important}
+}
+@media print{ .wrap > p.note{break-inside:avoid;page-break-inside:avoid;orphans:4;widows:4} }

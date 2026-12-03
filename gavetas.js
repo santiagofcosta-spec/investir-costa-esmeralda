@@ -113,9 +113,11 @@
     const cleanOrig=window.cleanAbrir;
     window.cleanAbrir=el=>{ const id=el&&gavetaDe(el); if(id&&estado[id].btn.getAttribute('aria-expanded')!=='true') abrir(id,{rolar:false}); if(cleanOrig) cleanOrig(el); };
     addEventListener('hashchange',()=>setTimeout(porHash,60));
-    // impressão / PDF: tudo à vista
-    addEventListener('beforeprint',()=>document.documentElement.classList.add('gav-tudo'));
-    addEventListener('afterprint',()=>document.documentElement.classList.remove('gav-tudo'));
+    // impressão / PDF: as gavetas perdem o "fechado" e as regras de impressão do próprio site decidem o que sai
+    // (forçar "mostrar tudo" passava por cima do .no-print e enchia o PDF com o topo, as cenas e o contato)
+    let guardadas=[];
+    addEventListener('beforeprint',()=>{ guardadas=$$('.gav-fechado'); guardadas.forEach(e=>e.classList.toggle('gav-fechado',false)); });
+    addEventListener('afterprint',()=>{ guardadas.forEach(e=>e.classList.toggle('gav-fechado',true)); guardadas=[]; });
     new MutationObserver(rotulos).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     setTimeout(()=>{ pronto=true; },300);
   }

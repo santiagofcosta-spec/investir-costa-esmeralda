@@ -24,7 +24,9 @@
   const comAlfa=(c,a)=>{ const r=hexRgb(c); return r?`rgba(${r[0]},${r[1]},${r[2]},${a})`:c; };
   const solida=c=>typeof c==='string'&&(/^#[0-9a-f]{3,6}$/i.test(c.trim())||/^rgb\(/i.test(c.trim()));
   const ehOuro=c=>{ const r=hexRgb(c); if(!r) return false; const [R,G,B]=r; return R>150&&G>110&&B<120&&R-B>60; };
-  const claro=ch=>!!(ch.canvas&&ch.canvas.closest('.q-claro'));
+  // papel (PDF/impressão) ou faixa clara: tinta escura. Este arquivo carrega antes do app.js, então o aviso chega antes do redesenho.
+  let papel=false; addEventListener('beforeprint',()=>{papel=true;}); addEventListener('afterprint',()=>{papel=false;});
+  const claro=ch=>papel||!!(ch.canvas&&ch.canvas.closest('.q-claro'));
 
   // degradê vertical dentro da área do gráfico (cache por gráfico + cor + intensidade)
   const cache=new WeakMap();

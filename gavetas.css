@@ -42,10 +42,4 @@
 @media (prefers-reduced-motion:reduce){.gav-lista > *{animation:none!important}.gav-ic::before,.gav-ic::after,.gav-btn{transition:none}}
 
 /* impressão / PDF: tudo à vista, sem os botões */
-html.gav-tudo .gav-fechado{display:revert!important}
-html.gav-tudo .gav-fechado[hidden]{display:none!important}
-@media print{
-  .gav-fechado{display:revert!important}
-  .gav-fechado[hidden]{display:none!important}
-  .gav-btn,.gav-item,.gav-topo,.gav-rodape{display:none!important}
-}
+@media print{ .gav-item,.gav-topo,.gav-rodape{display:none!important} }

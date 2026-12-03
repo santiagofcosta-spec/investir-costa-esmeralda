@@ -61,8 +61,17 @@
     const el=document.getElementById(id); if(el){ abrirAte(el); }
   }
   // impressão / PDF: tudo aberto
-  addEventListener('beforeprint',()=>document.documentElement.classList.add('clean-tudo'));
-  addEventListener('afterprint',()=>document.documentElement.classList.remove('clean-tudo'));
+  // os blocos perdem o "fechado" e as regras de impressão do próprio site decidem o que sai (não forçar display)
+  let fechados=[], ocultos=[];
+  addEventListener('beforeprint',()=>{
+    fechados=[...document.querySelectorAll('.clean-fechado')]; fechados.forEach(p=>p.classList.toggle('clean-fechado',false));
+    ocultos=[...document.querySelectorAll('.clean-oculto:not(.clean-on)')]; ocultos.forEach(e=>e.classList.toggle('clean-on',true));
+    document.documentElement.classList.add('clean-tudo');
+  });
+  addEventListener('afterprint',()=>{
+    fechados.forEach(p=>p.classList.toggle('clean-fechado',true)); ocultos.forEach(e=>e.classList.toggle('clean-on',false)); fechados=[]; ocultos=[];
+    document.documentElement.classList.toggle('clean-tudo',false);
+  });
   addEventListener('hashchange',()=>setTimeout(porHash,50));
   window.cleanAbrir=abrirAte;
 
