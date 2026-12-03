@@ -1,6 +1,6 @@
 /* Planta interativa (24/11/2026): planta oficial com pinos; o clique abre a foto do ambiente.
    Dados: dados/planta-<emp>.json (gerado por costa-esmeralda-docs/planta_interativa.py).
-   Uso: PlantaInterativa.montar(elemento, 'dados/planta-oceanhill.json', {grande:false}) */
+   Uso: PlantaInterativa.montar(elemento, 'dados/planta-<emp>.json', {grande:false}) */
 (function(){
   'use strict';
   const IMG=s=>/^img\/[a-z0-9_\/-]+\.(jpg|png|webp)$/i.test(String(s||''))?s:'';

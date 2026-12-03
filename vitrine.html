@@ -2,8 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<script src="bloqueio.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ocean Hill Residence · Vitrine</title>
+<title>Vitrine</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
@@ -312,13 +313,13 @@ footer b{color:var(--ink)}
 
   <div class="grid">
     <div>
-      <button type="button" class="btn-elev" id="abrirElev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M12 2.5v19M8.5 9.5 10 8l1.5 1.5M12.5 14.5 14 16l1.5-1.5"/></svg>Elevador panorâmico: suba do 7º ao topo vendo a vista 180°</button>
+      <button type="button" class="btn-elev" id="abrirElev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M12 2.5v19M8.5 9.5 10 8l1.5 1.5M12.5 14.5 14 16l1.5-1.5"/></svg>Elevador panorâmico: suba andar a andar vendo a vista</button>
       <div class="filtro" id="filtro"></div>
       <label class="ir"><span>Ou vá direto ao andar:</span> <select id="ir"></select></label>
       <div class="fach" id="fach">
         <svg id="svg" role="img" aria-label="Fachada com os andares clicáveis"></svg>
         <div class="tip" id="tip"></div>
-        <div class="leg"><span><i style="background:rgba(52,211,153,.55)"></i>Andar com unidade disponível</span><span><i style="background:var(--gold)"></i>Andar selecionado</span><span>Toque no pódio para ver o lazer e no rio para ver a garagem náutica</span></div>
+        <div class="leg"><span><i style="background:rgba(52,211,153,.55)"></i>Andar com unidade disponível</span><span><i style="background:var(--gold)"></i>Andar selecionado</span><span id="legDica">Toque no pódio para ver o lazer</span></div>
       </div>
     </div>
     <aside class="pn" id="pn" aria-live="polite"></aside>
@@ -326,7 +327,7 @@ footer b{color:var(--ink)}
 
   <section class="sec" id="secLazer">
     <div class="kick">Lazer e convivência</div>
-    <h2>4.265 m² para viver o resort em casa</h2>
+    <h2 id="lzTit">O lazer</h2>
     <p class="sub" id="lzTxt"></p>
     <div id="planta" style="margin-top:14px"></div>
     <div class="gal" id="gal" hidden></div>
@@ -334,8 +335,8 @@ footer b{color:var(--ink)}
 
   <section class="sec" id="secTransf" hidden>
     <div class="kick">O entorno</div>
-    <h2>Itapema em transformação</h2>
-    <p class="sub">Obras de terceiros ao redor das torres, cada uma com a situação atual e a fonte. Não fazem parte do Ocean Hill nem dependem da incorporadora.</p>
+    <h2 id="tfTit">A região em transformação</h2>
+    <p class="sub" id="tfSub">Obras de terceiros ao redor das torres, cada uma com a situação atual e a fonte. Não fazem parte do empreendimento nem dependem da incorporadora.</p>
     <div class="tf" id="tf"></div>
     <p class="nota-ob" id="tfNota"></p>
   </section>
@@ -345,7 +346,7 @@ footer b{color:var(--ink)}
     <h2>A obra, mês a mês</h2>
     <p class="sub" id="obTxt"></p>
     <div class="obra" id="obra"></div>
-    <p class="nota-ob">Quadros dos vídeos oficiais de acompanhamento de obra da Prointi&amp;GD. Toque numa foto para ampliar.</p>
+    <p class="nota-ob" id="obNota">Toque numa foto para ampliar.</p>
   </section>
 
   <footer id="rod"></footer>
@@ -382,7 +383,7 @@ footer b{color:var(--ink)}
 (function(){
   'use strict';
   const CFG={nome:'Santiago Fernandes Costa',primeiro:'Santiago',empresa:'',whatsapp:'5547992176060',whatsappTxt:'(47) 99217-6060'};
-  const ID=(new URLSearchParams(location.search).get('e')||'oceanhill').replace(/[^a-z0-9-]/g,'');
+  const ID=(new URLSearchParams(location.search).get('e')||'aurelia').replace(/[^a-z0-9-]/g,'');
   const $=s=>document.getElementById(s);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const IMG=s=>/^img\/[a-z0-9_\/-]+\.(jpg|png|webp)$/i.test(String(s||''))?s:'';
@@ -425,7 +426,7 @@ footer b{color:var(--ink)}
     .catch(()=>{ $('tit').textContent='Vitrine indisponível'; });
 
   function iniciar(){
-    { const c=D.condicoes.find(x=>x.id===cond); if(!c){ cond='c16'; alt=false; } else if(!c.alt) alt=false; }
+    { const c=D.condicoes.find(x=>x.id===cond); if(!c){ cond=(D.condicoes.find(x=>x.id===D.condicaoPadrao)||D.condicoes[0]).id; alt=false; } else if(!c.alt) alt=false; }
     document.title=`${D.nome} · Vitrine`;
     $('kInc').textContent=D.incorporadora;
     $('tit').innerHTML=esc(D.nome).replace(/(\S+)$/,'<i>$1</i>');
@@ -440,7 +441,11 @@ footer b{color:var(--ink)}
     // planta interativa (24/11/2026) no lugar da galeria; sem dados/planta-<emp>.json, volta a galeria
     if(window.PlantaInterativa) PlantaInterativa.montar($('planta'),`dados/planta-${ID}.json?v=20261126b`).then(p=>{ if(!p) $('gal').hidden=false; });
     else $('gal').hidden=false;
-    // Itapema em transformação: obras de terceiros com situação e fonte (vitrine_oceanhill.py, TRANSFORMA)
+    document.title=D.nome+' · Vitrine';
+    if(!D.vistas&&!D.elevador) $('abrirElev').hidden=true;
+    if(TX('lazerTitulo')) $('lzTit').textContent=TX('lazerTitulo');
+    if(D.nautica) $('legDica').textContent='Toque no pódio para ver o lazer e na marcação náutica para ver as fotos';
+    // região em transformação: obras de terceiros com situação e fonte (textos do arquivo do empreendimento)
     const tf=D.transforma&&D.transforma.itens||[], url=u=>/^https:\/\/[^\s"'<>]+$/.test(u)?u:'';
     if(tf.length){
       $('tf').innerHTML=tf.map(t=>`<article>${VID(t.video)&&IMG(t.img)?`<button type="button" class="tv" data-v="${VID(t.video)}" data-p="${IMG(t.img)}" data-c="${esc(t.videoNota||'')}" aria-label="Ver o vídeo"><img loading="lazy" src="${IMG(t.img)}" alt="${esc(t.titulo)}"><span>▶ Ver o projeto em 3D</span></button>`
@@ -448,7 +453,9 @@ footer b{color:var(--ink)}
         <div class="cx"><span class="st ${/^(final|obra|licitacao|projeto)$/.test(t.fase)?t.fase:'projeto'}">${esc(t.situacao)}</span><h3>${esc(t.titulo)}</h3><span class="q">${esc(t.quem)}</span><p>${esc(t.texto)}</p>${t.videoNota?`<span class="av">${esc(t.videoNota)}</span>`:''}
         <span class="fx">Fonte: ${(t.fontes||[]).filter(f=>url(f[1])).map(f=>`<a href="${url(f[1])}" target="_blank" rel="noopener">${esc(f[0])}</a>`).join(' · ')}</span></div></article>`).join('');
       $('tf').onclick=e=>{const v=e.target.closest('[data-v]'); if(v){ video(v.dataset.v,v.dataset.p,v.dataset.c); return; } const b=e.target.closest('[data-z]'); if(b) zoom(b.dataset.z);};
-      $('tfNota').textContent=`Situação conferida em notícias em ${dataBR(D.transforma.conferido)}; prazos de obras públicas e privadas podem mudar. Imagens: projetos apresentados no catálogo da Prointi&GD.`;
+      if(D.transforma.titulo) $('tfTit').textContent=D.transforma.titulo;
+      if(D.transforma.sub) $('tfSub').textContent=D.transforma.sub;
+      $('tfNota').textContent=`Situação conferida em notícias em ${dataBR(D.transforma.conferido)}; prazos de obras públicas e privadas podem mudar.`+(D.transforma.notaImagens?' '+D.transforma.notaImagens:'');
       $('secTransf').hidden=false;
     }
     // linha do tempo da obra: ritmo de lajes da Torre Ocean calculado das próprias datas
@@ -457,16 +464,17 @@ footer b{color:var(--ink)}
       const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'], mr=d=>MES[+d.slice(5,7)-1]+'/'+d.slice(0,4);
       const pv=ob.filter(o=>o.pav), a=pv[0], z=pv.at(-1);
       const meses=a&&z?(new Date(z.data)-new Date(a.data))/(30.44*864e5):0, lajes=a&&z?z.pav-a.pav:0;
-      $('obTxt').textContent=`Do início das garagens (${mr(ob[0].data)}) ao ${z?z.pav+'º pavimento da Torre Ocean':'último registro'} (${mr(ob.at(-1).data)}).`+
+      $('obTxt').textContent=`Do início das garagens (${mr(ob[0].data)}) ao ${z?z.pav+'º pavimento'+(D.obraTorre?' da '+D.obraTorre:''):'último registro'} (${mr(ob.at(-1).data)}).`+
         (lajes>1?` Ritmo recente: ${lajes} lajes em ${Math.round(meses)} meses, cerca de uma a cada ${Math.round(meses/lajes*30.44/7)} semanas.`:'');
-      $('obra').innerHTML=ob.map(o=>`<button type="button" data-z="${IMG(o.img)}"><img loading="lazy" src="${IMG(o.img)}" alt="${esc(o.etapa)}"><b>${mr(o.data)}</b><span>${esc(o.etapa)}${o.torre&&o.torre!=='Ocean Hill'?' · '+esc(o.torre):''}</span></button>`).join('');
+      $('obra').innerHTML=ob.map(o=>`<button type="button" data-z="${IMG(o.img)}"><img loading="lazy" src="${IMG(o.img)}" alt="${esc(o.etapa)}"><b>${mr(o.data)}</b><span>${esc(o.etapa)}${o.torre&&o.torre!==D.nome?' · '+esc(o.torre):''}</span></button>`).join('');
       $('obra').onclick=e=>{const b=e.target.closest('[data-z]'); if(b) zoom(b.dataset.z);};
+      if(D.obraNota) $('obNota').textContent=D.obraNota+' Toque numa foto para ampliar.';
       $('secObra').hidden=false;
     }
     $('rod').innerHTML=`<b>${esc(CFG.nome)}</b>${CFG.empresa?' · '+esc(CFG.empresa):''} · WhatsApp ${esc(CFG.whatsappTxt)}<br>
       Disponibilidade conforme a tabela da incorporadora de ${esc(dataBR(D.tabela))}, sujeita a alteração sem aviso. Imagens ilustrativas.
       Condições em percentual, de referência; preço, correção e condições finais são confirmados na proposta.`;
-    // link direto para uma unidade: vitrine.html?e=oceanhill&u=HT-2101
+    // link direto para uma unidade: vitrine.html?e=<emp>&u=<sigla>-<unidade>
     const u=new URLSearchParams(location.search).get('u');
     $('ir').innerHTML='<option value="">Escolha…</option>'+D.torres.map(t=>`<optgroup label="${esc(t.nome)}">`+
       [...new Set(t.andares.map(a=>andarDe(t,a.n)))].map(n=>{const d=unsDoAndar(t.nome,n).filter(u=>u.status==='disponivel').length;
@@ -479,8 +487,11 @@ footer b{color:var(--ink)}
   }
   const dataBR=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||''); return m?`${m[3]}/${m[2]}/${m[1]}`:s;};
 
-  /* ---------- vistas reais (drone na altura do andar) ---------- */
-  const abrev=t=>t==='Hill Tower'?'HT':'OT';
+  /* ---------- vistas por andar (fotos do arquivo do empreendimento) ---------- */
+  const TX=(k,pad)=>(D.textos||{})[k]||pad;   // textos próprios de cada empreendimento
+  const ESPECIAL=c=>(D.casasEspeciais||[]).includes(c);   // tipos sem "N suítes" no nome (coberturas, mansões)
+  const abrev=t=>(D.torres.find(x=>x.nome===t)||{}).sigla||String(t).slice(0,2).toUpperCase();
+  const FONTE=()=>TX('fonteVista','Vista ilustrativa');
   const posDe=num=>String(num).split('+')[0].slice(-2);
   function vistasDe(torre,pos,andar){
     const V=D.vistas||{}, out=[];
@@ -488,15 +499,15 @@ footer b{color:var(--ink)}
       const m=l.reduce((a,b)=>Math.abs(b[0]-andar)<Math.abs(a[0]-andar)?b:a); out.push({andar:m[0],src:IMG(m[1]),mini:IMG(m[2]),nau:m[3]||null}); });
     return out.filter(v=>v.src);
   }
-  const legVista=(v,andar)=>v.andar===andar?`Foto real de drone na altura do ${v.andar}º andar`:`Foto real de drone na altura do ${v.andar}º andar (a mais próxima do ${andar}º)`;
-  const marcaNau=n=>n&&D.nautica?`<button type="button" class="nau" data-nau="1" style="left:${(+n[0]*100).toFixed(1)}%;top:${(+n[1]*100).toFixed(1)}%" aria-label="Ver a garagem náutica"><span>Garagem náutica e atracadouro<small>do Ocean Hill, no Rio Perequê · toque para ver</small></span><b></b><i></i></button>`:'';
-  const nomePos=(torre,pos)=>({'HT-01':'Casa Itália','HT-02':'Casa do Chef','HT-03':'Casa do Sul','OT-01':'Casa Alemã','OT-02':'Casa Brasil'})[abrev(torre)+'-'+pos]||'';
+  const legVista=(v,andar)=>v.andar===andar?`${FONTE()} na altura do ${v.andar}º andar`:`${FONTE()} na altura do ${v.andar}º andar (a mais próxima do ${andar}º)`;
+  const marcaNau=n=>n&&D.nautica?`<button type="button" class="nau" data-nau="1" style="left:${(+n[0]*100).toFixed(1)}%;top:${(+n[1]*100).toFixed(1)}%" aria-label="${esc(D.nautica.rotulo||'Náutica')}"><span>${esc(D.nautica.rotulo||'Náutica')}<small>${esc(D.nautica.sub||'')} · toque para ver</small></span><b></b><i></i></button>`:'';
+  const nomePos=(torre,pos)=>(D.nomesPos||{})[abrev(torre)+'-'+pos]||'';
   // fotos reais andar a andar (subida dos vídeos de planta): conjuntos por posição; a final 01 da Ocean tem mar e rio
   const setsDaPos=(torre,pos)=>{ const k=abrev(torre)+'-'+pos; return [k,k+'b'].filter(x=>D.elevador&&D.elevador[x]); };
   function fotoAndar(k,andar){ const l=((D.elevador||{})[k]||{}).andares||[]; if(!l.length) return null;
     const m=l.reduce((a,b)=>Math.abs(b[0]-andar)<Math.abs(a[0]-andar)?b:a);
     return {andar:m[0],src:IMG(m[1]),mini:IMG(m[1].replace(/\.jpg$/,'-p.jpg')),rot:D.elevador[k].rotulo}; }
-  const legAndar=(f,andar)=>f.andar===andar?`Foto real de drone na altura do ${andar}º andar`:`Foto real de drone na altura do ${f.andar}º andar (a mais próxima do ${andar}º)`;
+  const legAndar=(f,andar)=>f.andar===andar?`${FONTE()} na altura do ${andar}º andar`:`${FONTE()} na altura do ${f.andar}º andar (a mais próxima do ${andar}º)`;
   function vistaDoAndar(torre,n){ // mouse sobre o andar: foto real do andar, da posição com unidade disponível (senão a final 01)
     const us=unsDoAndar(torre,n), u=us.find(x=>x.status==='disponivel')||us[0]; if(!u) return null;
     const k=setsDaPos(torre,posDe(u.unidade))[0]; const f=k&&fotoAndar(k,n); return f&&f.src?f:null; }
@@ -522,7 +533,7 @@ footer b{color:var(--ink)}
   function unsDoAndar(torre,n){ return D.unidades.filter(u=>u.torre===torre&&u.andar===n); }
   function desenhar(){
     const im=D.imagem, tz=filtroTorre&&D.torres.find(t=>t.nome===filtroTorre);
-    const vb=tz?[tz.x0-90,tz.andares[0].y0-60,(tz.x1-tz.x0)+180,(tz.andares[tz.andares.length-1].y1-tz.andares[0].y0)+130]:[200,150,900,1720];
+    const vb=tz?[tz.x0-90,tz.andares[0].y0-60,(tz.x1-tz.x0)+180,(tz.andares[tz.andares.length-1].y1-tz.andares[0].y0)+130]:(Array.isArray(im.vb)&&im.vb.length===4?im.vb.map(Number):[200,150,900,1720]);
     let s=`<image href="${IMG(im.src)}" x="0" y="0" width="${im.w}" height="${im.h}"/>`;
     D.torres.forEach(t=>{
       const fora=filtroTorre&&filtroTorre!==t.nome;
@@ -540,7 +551,7 @@ footer b{color:var(--ink)}
       s+=`<text class="tlab" x="${(t.x0+t.x1)/2}" y="${t.andares[0].y0-22}" text-anchor="middle">${esc(t.nome)}</text>`;
     });
     const L=D.lazer; s+=`<rect class="lz" id="lz" x="${L.x0}" y="${L.y0}" width="${L.x1-L.x0}" height="${L.y1-L.y0}" rx="8"><title>Lazer</title></rect>`;
-    if(D.nautica&&!tz) s+=`<rect class="lz" id="gn" x="240" y="1700" width="860" height="150" rx="8"><title>Garagem náutica e atracadouro</title></rect>
+    if(D.nautica&&!tz) s+=`<rect class="lz" id="gn" x="240" y="1700" width="860" height="150" rx="8"><title>${esc(D.nautica.rotulo||'Náutica')}</title></rect>
       <g class="gnpin" aria-hidden="true"><circle class="gnp" cx="900" cy="1818" r="9"/><circle cx="900" cy="1818" r="9"/></g>`;
     const svg=$('svg'); svg.setAttribute('viewBox',vb.join(' ')); svg.innerHTML=s;
     svg.onclick=e=>{ const r=e.target.closest('.fl'); if(r&&!r.classList.contains('dim')) return abrirAndar(r.dataset.t,+r.dataset.n,true);
@@ -551,8 +562,8 @@ footer b{color:var(--ink)}
     svg.onmousemove=e=>{ const r=e.target.closest('.fl');
       if(!r&&(e.target.id==='gn'||e.target.id==='lz')){ const b=box.getBoundingClientRect(), x=e.clientX-b.left, y=e.clientY-b.top, k=e.target.id;
         if(tip.dataset.k!==k){ tip.dataset.k=k; tip.innerHTML=k==='gn'
-          ?`<div class="tdig tic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5C26B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M7 11h10M4 14c0 4 4 7 8 7s8-3 8-7"/></svg><small>NÁUTICA</small></div><div class="ttx"><b>Garagem náutica e atracadouro</b><span>Jet skis e embarcações no Rio Perequê, em frente às torres</span><em>clique para ver as fotos</em></div>`
-          :`<div class="tdig tic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5C26B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><small>LAZER</small></div><div class="ttx"><b>4.265 m² de lazer</b><span>Piscinas, spa, academia, bar inglês, salões e mais</span><em>clique para ver as fotos</em></div>`; }
+          ?`<div class="tdig tic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5C26B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M7 11h10M4 14c0 4 4 7 8 7s8-3 8-7"/></svg><small>NÁUTICA</small></div><div class="ttx"><b>${esc(D.nautica.rotulo||'Náutica')}</b><span>${esc(D.nautica.sub||'')}</span><em>clique para ver as fotos</em></div>`
+          :`<div class="tdig tic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F5C26B" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><small>LAZER</small></div><div class="ttx"><b>${esc(TX('lazerTit','Lazer'))}</b><span>${esc(TX('lazerSub',''))}</span><em>clique para ver as fotos</em></div>`; }
         const w=tip.offsetWidth, h=tip.offsetHeight; tip.style.left=Math.min(Math.max(x,w/2+6),b.width-w/2-6)+'px'; tip.style.top=y+'px';
         tip.style.transform=y<h+24?'translate(-50%,22px)':'translate(-50%,calc(-100% - 16px))'; tip.style.opacity=1; return; }
       if(!r||r.classList.contains('dim')){tip.style.opacity=0;return;}
@@ -560,7 +571,7 @@ footer b{color:var(--ink)}
       // painel no estilo do elevador: número digital que sobe/desce até o andar + descrição curta (22/11, pedido do Santiago)
       const tor=D.torres.find(t=>t.nome===r.dataset.t), n=+r.dataset.n, dup=tor&&tor.duplex&&n===tor.duplex[0];
       const disp=unsDoAndar(r.dataset.t,n).filter(u=>u.status==='disponivel');
-      const casas=[...new Set(disp.map(u=>u.casa+(u.casa==='Penthouse'||u.casa==='Mansão Suspensa'?'':` · ${u.suites} suítes`)))];
+      const casas=[...new Set(disp.map(u=>u.casa+(ESPECIAL(u.casa)?'':` · ${u.suites} suítes`)))];
       if(tip.dataset.k!==r.dataset.t+r.dataset.r){ tip.dataset.k=r.dataset.t+r.dataset.r;
         tip.innerHTML=`<div class="tdig" id="tdig">${String(tipN||+r.dataset.r).padStart(2,'0')}<small>ANDAR</small></div>
           <div class="ttx"><b>${esc(r.dataset.t)}</b>${dup?'<span>Coberturas duplex</span>':''}
@@ -578,7 +589,7 @@ footer b{color:var(--ink)}
     sel=null; desenhar();
     const n=D.unidades.filter(u=>u.status==='disponivel').length;
     $('pn').innerHTML=`<div class="vazio"><div class="kick">Escolha o seu andar</div><h2>${n} residências disponíveis</h2>
-      <p>Duas torres às margens do Rio Perequê: a <b>Hill Tower</b>, voltada para as montanhas, e a <b>Ocean Tower</b>, voltada para o mar.</p>
+      <p>${esc(TX('intro',''))}</p>
       <ol class="passos"><li>Toque num andar da fachada. Os marcados em verde têm unidade disponível.</li>
       <li>Escolha a unidade e veja a planta, a metragem e as suítes.</li>
       <li>Compare as condições de pagamento e peça o preço: a mensagem chega direto no WhatsApp do ${esc(CFG.primeiro)}.</li></ol></div>`;
@@ -600,7 +611,7 @@ footer b{color:var(--ink)}
   function abrirUnidade(id){
     const u=D.unidades.find(x=>x.id===id); if(!u) return;
     sel={torre:u.torre,andar:u.andar}; desenhar();
-    const casa=u.casa==='Mansão Suspensa'||u.casa==='Penthouse'?u.casa:u.casa;
+    const casa=u.casa;
     const txt=(D.residencias||{})[u.casa]||'';
     $('pn').innerHTML=`<button class="voltar" id="volt">← ${u.andar}º andar · ${esc(u.torre)}</button>
       <div class="kick">${esc(u.torre)} · Unidade ${esc(u.unidade)}</div><h2>${esc(casa)}</h2>
@@ -617,19 +628,19 @@ footer b{color:var(--ink)}
           <p class="pl-dica">Toque nos pontos dourados para ver cada cômodo · toque na planta para ampliar</p>
           ${VID(T.video)?`<button type="button" class="btn-tour" id="tour3d">▶ Tour em 3D desta planta <small>${+T.dur||''} s</small></button>`:''}`; })()}
       ${(()=>{ const vs=vistasDe(u.torre,posDe(u.unidade),u.andar), fs=setsDaPos(u.torre,posDe(u.unidade)).map(k=>fotoAndar(k,u.andar)).filter(f=>f&&f.src);
-        const ph=IMG((D.vistaPenthouse||{})[abrev(u.torre)+'-'+String(u.unidade).split('+')[0]]); if(ph) fs.unshift({andar:u.andar,src:ph,rot:'Vista da penthouse',oficial:1});
+        const ph=IMG((D.vistaPenthouse||{})[abrev(u.torre)+'-'+String(u.unidade).split('+')[0]]); if(ph) fs.unshift({andar:u.andar,src:ph,rot:TX('vistaCobertura','Vista da cobertura'),oficial:1});
         if(!vs.length&&!fs.length) return '';
-        return `<h3>A vista</h3><div class="vistas">${fs.map(f=>`<figure class="vista" data-z="${f.src}"><img src="${f.src}" alt="${esc(f.rot)}" loading="lazy"><figcaption><b>${esc(f.rot)}</b><small>${f.oficial?'Foto oficial do catálogo da incorporadora':esc(legAndar(f,u.andar))+' · vídeo oficial da incorporadora'}</small></figcaption></figure>`).join('')}${vs.map(v=>`<figure class="pano"><div class="pano-sc" tabindex="0" aria-label="Panorama: arraste para os lados"><div class="pano-in"><img src="${v.src}" alt="Panorama 180° da vista" draggable="false">${marcaNau(v.nau)}</div></div><span class="pano-dica">⟷ arraste para olhar em volta</span><figcaption><b>Panorama 180° da janela da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</b><small>${esc(legVista(v,u.andar))} · foto oficial da incorporadora</small></figcaption></figure>`).join('')}
+        return `<h3>A vista</h3><div class="vistas">${fs.map(f=>`<figure class="vista" data-z="${f.src}"><img src="${f.src}" alt="${esc(f.rot)}" loading="lazy"><figcaption><b>${esc(f.rot)}</b><small>${f.oficial?esc(TX('fonteCobertura','Imagem ilustrativa')):esc(legAndar(f,u.andar))}</small></figcaption></figure>`).join('')}${vs.map(v=>`<figure class="pano"><div class="pano-sc" tabindex="0" aria-label="Panorama: arraste para os lados"><div class="pano-in"><img src="${v.src}" alt="Panorama 180° da vista" draggable="false">${marcaNau(v.nau)}</div></div><span class="pano-dica">⟷ arraste para olhar em volta</span><figcaption><b>${esc(TX('panorama','Panorama 180°'))} da janela da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</b><small>${esc(legVista(v,u.andar))}</small></figcaption></figure>`).join('')}
           </div>`; })()}
-      ${(()=>{ const chave=u.casa==='Mansão Suspensa'?'Mansão Suspensa · '+u.torre:u.casa, l=((D.ambientes||{})[chave]||[]).map(IMG).filter(Boolean);
-        const fp=u.casa==='Penthouse'?(D.filmePenthouse||{})[abrev(u.torre)+'-'+String(u.unidade).split('+')[0]]:null;
+      ${(()=>{ const chave=(D.ambientes||{})[u.casa+' · '+u.torre]?u.casa+' · '+u.torre:u.casa, l=((D.ambientes||{})[chave]||[]).map(IMG).filter(Boolean);
+        const fp=ESPECIAL(u.casa)?(D.filmePenthouse||{})[abrev(u.torre)+'-'+String(u.unidade).split('+')[0]]:null;
         if(fp){ const o=matchMedia('(max-width:860px)').matches?'v':'h', src=VID(fp[o]), capa=IMG(fp['capa'+o]);   // celular: vertical; computador: horizontal
-          if(src) return `<h3>Conheça a penthouse</h3><video class="filme ${o}" src="${src}"${capa?` poster="${capa}"`:''} controls playsinline preload="none"></video>
-            <p class="nota" style="margin:6px 0 0">Do lazer à vista, passando pela subida real de drone até o andar da cobertura. Imagens ilustrativas da incorporadora; subida e vista: vídeo oficial de drone.</p>`; }
-        if(!l.length) return u.casa==='Penthouse'?`<h3>O apartamento decorado</h3><p class="nota" style="margin:0">A incorporadora ainda não divulgou imagens decoradas das coberturas duplex: o material oficial traz a planta dos dois pavimentos e a vista, acima. Peça ao ${esc(CFG.primeiro)} a apresentação completa da cobertura.</p>`:'';
-        return `<h3>O apartamento decorado</h3><p class="nota" style="margin:0 0 8px">${u.casa==='Mansão Suspensa'?'Ambientes das duas plantas que formam a mansão. ':''}Imagens ilustrativas da incorporadora, com sugestão de decoração.</p>
+          if(src) return `<h3>Conheça a ${esc(String(u.casa).toLowerCase())}</h3><video class="filme ${o}" src="${src}"${capa?` poster="${capa}"`:''} controls playsinline preload="none"></video>
+            <p class="nota" style="margin:6px 0 0">${esc(TX('filmeNota','Imagens ilustrativas.'))}</p>`; }
+        if(!l.length) return '';
+        return `<h3>O apartamento decorado</h3><p class="nota" style="margin:0 0 8px">${esc(TX('decoradoNota','Imagens ilustrativas, com sugestão de decoração.'))}</p>
           <div class="deco">${l.map((src,i)=>`<button type="button" class="${i===0||(i===l.length-1&&l.length%2===0)?'g':''}" data-z="${src}"><img src="${src}" alt="Ambiente decorado" loading="lazy"></button>`).join('')}</div>`; })()}
-      <button type="button" class="btn-elev" id="elevUni" style="margin-top:12px">Subir no elevador panorâmico com a vista da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</button>
+      ${D.vistas||D.elevador?`<button type="button" class="btn-elev" id="elevUni" style="margin-top:12px">Subir no elevador panorâmico com a vista da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</button>`:''}
       <h3>Condições de pagamento</h3>
       <div class="conds" id="conds">${D.condicoes.map(c=>`<button class="cd" data-c="${c.id}" aria-pressed="${c.id===cond}">${esc(c.nome)}<small>${c.desc?`<span class="dsc">−${c.desc}%</span> · `:''}${esc(c.sub)}</small></button>`).join('')}</div>
       <div id="sim"></div>
@@ -640,13 +651,13 @@ footer b{color:var(--ink)}
     UATUAL=u;
     $('bCmp').onclick=()=>{ alternaCmp(u.id); pintarBotoes(u); };
     $('bFav').onclick=()=>{ alternaFav(u.id); pintarBotoes(u); };
-    $('elevUni').onclick=()=>Elevador.abrir(abrev(u.torre)+'-'+posDe(u.unidade),u.andar);
+    const eu=$('elevUni'); if(eu) eu.onclick=()=>Elevador.abrir(abrev(u.torre)+'-'+posDe(u.unidade),u.andar);
     const pl=$('pl'), T=TOUR[u.planta];
     if(pl) pl.onclick=e=>{ const b=e.target.closest('.pp');
       if(!b) return zoom(IMG(u.planta));
       const p=T.pinos[+b.dataset.i]; if(IMG(p.foto)) return zoom(p.foto);
       const on=!b.classList.contains('on'); pl.querySelectorAll('.pp.on').forEach(x=>x.classList.remove('on')); b.classList.toggle('on',on); };
-    const t3=$('tour3d'); if(t3) t3.onclick=()=>video(T.video,T.poster,`Tour em 3D · ${T.nome}. Planta e imagens ilustrativas do catálogo oficial da Prointi&GD; ao fundo, foto real de drone.`);
+    const t3=$('tour3d'); if(t3) t3.onclick=()=>video(T.video,T.poster,`Tour em 3D · ${T.nome}. ${TX('tourNota','Planta e imagens ilustrativas.')}`);
     $('pn').querySelectorAll('.vista,.deco [data-z]').forEach(f=>f.onclick=()=>zoom(f.dataset.z));
     $('pn').querySelectorAll('.pano-sc').forEach(arrastavel);
     $('conds').onclick=e=>{const b=e.target.closest('.cd'); if(!b) return; cond=b.dataset.c; alt=false;
@@ -688,14 +699,15 @@ footer b{color:var(--ink)}
   }
 
   /* ---------- elevador panorâmico ----------
-     Panoramas 180° oficiais (andares 7, 13, 19, 25, 31, 37) de uma planta. Entre duas alturas fotografadas as duas fotos se
+     Panoramas 180° de uma planta, em algumas alturas. Entre duas alturas fotografadas as duas fotos se
      misturam e a paisagem "desce" conforme sobe (sensação de subida). Acima do 37º fica a foto do 37º (dito na tela). */
   const Elevador=(()=>{
     let set=null, lista=[], andar=7, alvo=7, maxA=40, px=.5, raf=0, x0=null, px0=0, dicaT=0, movendo=false, modo='andar';
     const A=$('elevA'), B=$('elevB'), cena=$('elevCena');
-    const SETS=[['OT-01','Ocean · Casa Alemã (mar)'],['OT-01b','Ocean · Casa Alemã (rio)'],['OT-02','Ocean · Casa Brasil'],['HT-01','Hill · Casa Itália'],['HT-02','Hill · Casa do Chef'],['HT-03','Hill · Casa do Sul']];
+    // conjuntos de vista (sigla da torre + final): nome curto em D.nomesSets; senão o rótulo do elevador ou o da posição
+    const SETS_=()=>[...new Set([...Object.keys(D.elevador||{}),...Object.keys(D.vistas||{})])].map(k=>[k,(D.nomesSets||{})[k]||((D.elevador||{})[k]||{}).rotulo||(D.nomesPos||{})[k.replace(/b$/,'')]||k]);
     const panoDe=k=>k.replace(/b$/,'');
-    const torreDe=k=>k.startsWith('HT')?D.torres[0]:D.torres[1];
+    const torreDe=k=>D.torres.find(t=>k.startsWith(abrev(t.nome)+'-'))||D.torres[0];
     const largura=el=>{ const img=el.firstChild; return img.naturalWidth?img.naturalWidth*(el.offsetHeight/img.naturalHeight):el.offsetHeight*2.76; };
     function escolher(k){
       set=k;
@@ -705,9 +717,9 @@ footer b{color:var(--ink)}
       const t=torreDe(k); maxA=t.andares[0].n; $('elevR').max=maxA;
       andar=alvo=Math.min(andar,maxA);
       $('elevBase').innerHTML=`<button class="chip modo" data-m="1">${modo==='andar'?'◐ Ver panorama 180°':'◑ Ver andar a andar'}</button>`+
-        SETS.filter(([kk])=>modo==='andar'?(D.elevador||{})[kk]:(D.vistas[kk]&&!kk.endsWith('b'))).map(([kk,r])=>`<button class="chip" data-k="${kk}" aria-pressed="${kk===k}">${esc(modo==='andar'?r:r.replace(' (mar)',''))}</button>`).join('');
-      $('elevTit').innerHTML=modo==='andar'?'Elevador panorâmico<small>Fotos reais de drone, andar a andar · vídeos oficiais da incorporadora</small>'
-        :'Elevador panorâmico<small>Panoramas 180° oficiais (a cada 6 andares) · arraste para olhar em volta</small>';
+        SETS_().filter(([kk])=>modo==='andar'?(D.elevador||{})[kk]:(D.vistas[kk]&&!kk.endsWith('b'))).map(([kk,r])=>`<button class="chip" data-k="${kk}" aria-pressed="${kk===k}">${esc(modo==='andar'?r:r.replace(' (mar)',''))}</button>`).join('');
+      $('elevTit').innerHTML=modo==='andar'?`Elevador panorâmico<small>${esc(TX('elevadorSub','Vistas andar a andar'))}</small>`
+        :`Elevador panorâmico<small>${esc(TX('panoramaSub','Panoramas 180° · arraste para olhar em volta'))}</small>`;
       pintar();
     }
     function camadas(){
@@ -734,8 +746,8 @@ footer b{color:var(--ink)}
       $('elevDig').innerHTML=`${String(n).padStart(2,'0')}<small>ANDAR</small>`; $('elevR').value=n;
       const tor=torreDe(set), na=tor.duplex&&n===tor.duplex[1]?tor.duplex[0]:n;
       const us=D.unidades.filter(u=>u.torre===tor.nome&&u.andar===na&&u.status==='disponivel');
-      const fa=e<.5?a.a:b.a, nome=modo==='andar'?'Foto real de drone':'Panorama 180° oficial';
-      const nota=fa===n?`${nome} na altura deste andar.`:`${nome} do ${fa}º andar, a mais próxima${modo==='andar'?'':' (há panoramas a cada 6 andares)'}.`;
+      const fa=e<.5?a.a:b.a, nome=modo==='andar'?FONTE():TX('panorama','Panorama 180°');
+      const nota=fa===n?`${nome} na altura deste andar.`:`${nome} do ${fa}º andar, a mais próxima${modo==='andar'?'':' (há panoramas em algumas alturas)'}.`;
       $('elevInfo').innerHTML=`<b>${n}º andar · ${esc(tor.nome)}</b> · ${us.length?us.length+(us.length>1?' unidades disponíveis':' unidade disponível'):'sem unidade disponível'}
         <small>${nota}</small>${us.length?`<button type="button" id="elevVer">Ver as unidades do ${n}º</button>`:''}`;
       const vb=$('elevVer'); if(vb) vb.onclick=()=>{ fechar(); abrirAndar(tor.nome,na,true); };
@@ -750,7 +762,7 @@ footer b{color:var(--ink)}
       if(!D.vistas) return;
       andar=alvo=Math.max(7,n||7); px=.5; $('elev').hidden=false; document.body.style.overflow='hidden';
       [A,B].forEach(el=>el.firstChild.onload=()=>pintar());
-      modo=D.elevador?'andar':'pano'; escolher((modo==='andar'?(D.elevador||{})[k]:D.vistas[k])?k:'OT-01');
+      modo=D.elevador?'andar':'pano'; escolher((modo==='andar'?(D.elevador||{})[k]:D.vistas[k])?k:Object.keys(modo==='andar'?D.elevador:D.vistas)[0]);
       $('elevDica').style.opacity=1; clearTimeout(dicaT); dicaT=setTimeout(esconderDica,4500);
     }
     function fechar(){ cancelAnimationFrame(raf); $('elev').hidden=true; document.body.style.overflow=''; }
@@ -771,7 +783,7 @@ footer b{color:var(--ink)}
     addEventListener('resize',()=>{ if(!$('elev').hidden) pintar(); });
     return {abrir};
   })();
-  $('abrirElev').onclick=()=>Elevador.abrir(sel?abrev(sel.torre)+'-01':'OT-01', sel?sel.andar:7);
+  $('abrirElev').onclick=()=>Elevador.abrir(sel?abrev(sel.torre)+'-01':Object.keys(D.vistas||D.elevador||{})[0], sel?sel.andar:7);
 
   /* ---------- janela da garagem náutica (aberta pelo pino) ---------- */
   let nIdx=0;
@@ -829,7 +841,7 @@ footer b{color:var(--ink)}
         <tbody>${L.map(([n,fn])=>`<tr><th>${n}</th>${us.map(u=>`<td>${fn(u)}</td>`).join('')}</tr>`).join('')}</tbody></table>
         <div class="cmp-acoes"><a id="cmpWa" target="_blank" rel="noopener">Enviar o comparativo para ${esc(CFG.primeiro)}</a>
           <button type="button" class="sec" data-abrir="${esc(us[0].id)}">Ver a ${esc(us[0].unidade)}</button><button type="button" class="sec" data-abrir="${esc(us[1].id)}">Ver a ${esc(us[1].unidade)}</button></div>
-        <p class="cmp-nota">Para mudar a condição, feche, escolha outra em "Condições de pagamento" e abra o comparativo de novo. Condomínio: estimativa da administradora; vista: foto real de drone na altura do andar.</p>`;
+        <p class="cmp-nota">Para mudar a condição, feche, escolha outra em "Condições de pagamento" e abra o comparativo de novo. Condomínio: estimativa; vista: ${esc(FONTE().toLowerCase())} na altura do andar.</p>`;
       const msg=`Olá, ${CFG.primeiro}! Estou comparando duas unidades do ${D.nome}:\n`+us.map((u,i)=>`${i+1}) ${linhaUni(u)}${u.condominio?` · condomínio ≈ ${brl(u.condominio)}`:''}`).join('\n')+
         `\nCondição: ${cd.txt}. Pode me enviar o preço das duas e me ajudar a decidir?`;
       $('cmpWa').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`;

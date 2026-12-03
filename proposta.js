@@ -524,7 +524,7 @@
      Formato: {src:'img/regiao/arquivo.jpg', pt:'legenda', es:'leyenda', credito:'ACIP/Divulgação'} */
   const FOTOS_ORLA=[];
   // mapa das obras da orla (OpenStreetMap, desenhado por costa-esmeralda-docs/mapa_orla_desenhar.py): com o pino do empreendimento quando existe
-  const MAPA_ORLA_EMP={beni:'img/beni/mapa-orla.jpg'};
+  const MAPA_ORLA_EMP={};   // id do empreendimento -> img/<id>/mapa-orla.jpg
   function pagOrla(e){
     if(norm(e.cidade)!=='porto belo') return '';
     const pereque=/pereque/.test(norm(e.bairro)), dist=e.distanciaMar?Math.round(e.distanciaMar).toLocaleString('pt-BR'):'';
@@ -891,8 +891,8 @@
   }
 
 
-  /* ---------- PRISMA ESMERALDA · APARTAMENTO (21/11/2026, 1º caso: Ocean Hill Residence) ----------
-     Mesma linha visual da proposta Prisma do lote, com páginas próprias de apartamento: a residência (planta,
+  /* ---------- LINHA ALTO PADRÃO · APARTAMENTO (21/11/2026) ----------
+     Mesma linha visual da proposta de alto padrão do lote, com páginas próprias de apartamento: a residência (planta,
      suítes, vagas, andar), o pagamento com calendário, todas as condições lado a lado (inclusive as de campanha)
      e as regras com transparência (correção antes e depois da entrega, terreno de marinha quando houver). */
   const pzArea2=v=>(+v||0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -964,18 +964,18 @@
 
   /* Valorização até a entrega (23/11/2026, ideia aprovada pelo Santiago): 3 cenários com fonte declarada, sem prometer nada.
      1) só o CUB/SC (piso: o custo de construir sobe e puxa o preço do novo); 2) o ritmo real do m² em Itapema (FipeZap,
-     média anual desde dez/2020); 3) a projeção da incorporadora (1% ao mês, planilha "Valorização" da Prointi&GD).
+     média anual desde dez/2020); 3) a projeção da incorporadora, só se a tabela trouxer e.projecaoIncorporadora = {mensal: 0.01, fonte: '...'}.
      Comparação: CDI líquido de IR no mesmo prazo. */
   function pagValorizacao(e,u,a,m){
     const n=mesesAte(e.entrega); if(!n||n<6||!u.valor) return '';
     const anos=n/12, cub=(typeof CUB!=='undefined'&&CUB.v12m)?CUB.v12m/100:0;
     const fz=(typeof it!=='undefined'&&typeof anosPer!=='undefined'&&it[0]&&it[LAST])?Math.pow(it[LAST]/it[0],1/anosPer)-1:null;
     const fz12=(typeof REG!=='undefined'&&REG.itapema&&REG.itapema.var)?REG.itapema.var.at(-1):null;
-    const inc=Math.pow(1.01,12)-1, cdi=CDI_LIQ();
+    const pj=e.projecaoIncorporadora, inc=pj&&+pj.mensal>0?Math.pow(1+ +pj.mensal,12)-1:null, cdi=CDI_LIQ();
     const cen=[[L('Só a correção do custo de obra','Solo el ajuste del costo de obra'),cub,L(`CUB/SC dos últimos 12 meses (Sinduscon)`,`CUB/SC de los últimos 12 meses (Sinduscon)`)],
       fz12!=null?[L('Itapema no ritmo dos últimos 12 meses','Itapema al ritmo de los últimos 12 meses'),fz12/100,L('FipeZap, variação do m² nos últimos 12 meses','FipeZap, variación del m² en los últimos 12 meses')]:null,
       fz!=null?[L('Itapema no ritmo desde 2020','Itapema al ritmo desde 2020'),fz,L('FipeZap, média anual do m² desde dez/2020','FipeZap, promedio anual del m² desde dic/2020')]:null,
-      [L('Projeção da incorporadora','Proyección del desarrollador'),inc,L('1% ao mês, planilha de valorização da Prointi&GD (não é garantia)','1% mensual, planilla de valorización de Prointi&GD (no es garantía)')]].filter(Boolean);
+      inc!=null?[L('Projeção da incorporadora','Proyección del desarrollador'),inc,`${String(+pj.mensal*100).replace('.',',')}% ${L('ao mês','mensual')}, ${esc(pj.fonte||L('projeção da incorporadora','proyección del desarrollador'))} (${L('não é garantia','no es garantía')})`]:null].filter(Boolean);
     const fut=r=>u.valor*Math.pow(1+r,anos), mx=Math.max(...cen.map(c=>fut(c[1])),m.total);
     const barra=(v,cl)=>`<div class="pv-bar ${cl}"><i style="width:${Math.max(4,Math.round(v/mx*100))}%"></i></div>`;
     const cdiF=Math.pow(1+cdi,anos)-1;

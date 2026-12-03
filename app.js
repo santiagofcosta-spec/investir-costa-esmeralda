@@ -874,7 +874,8 @@ function renderProjAgro(liq,n,c){
 let TAB=null, cEmp=null, cPav='*', cUni=null, ENC=null, USUARIO=null;
 let CHAVE_TAB=null;   // chave das tabelas (formato 2), só na memória desta página; abre também as praças (campanhas.js)
 let CHAVE_VIT=null;   // HMAC com a mesma chave: gera a chave de UMA unidade para o link da vitrine com preço (vitrine_precos.py)
-const VITRINES={oceanhill:1};   // empreendimentos com vitrine pública (vitrine.html?e=<id>)
+// empreendimento com vitrine pública (vitrine.html?e=<id>): basta ter "vitrine": true na tabela (e o arquivo dados/vitrine-<id>.json)
+const temVitrine=e=>!!(e&&e.vitrine);
 const b64=s=>Uint8Array.from(atob(s),ch=>ch.charCodeAt(0));
 const utf8=s=>new TextEncoder().encode(s);
 // formato 2 (18/11/2026): tabelas cifradas com uma chave aleatória; a chave vai cifrada uma vez por corretor (com a senha dele).
@@ -945,8 +946,6 @@ const STATUS={disponivel:L('Disponível','Disponible'),reservado:L('Reservado','
 const fmtMesAno=k=>k?NOMES_MES[+k.slice(5,7)-1]+'/'+k.slice(0,4):'—';
 function renderCorretor(){
   $('formLogin').hidden=!!TAB; $('areaCorretor').hidden=!TAB;
-  // apresentação completa da região e do empreendimento: só no login do Santiago
-  { const ap=$('apresBox'); if(ap) ap.hidden=!(TAB&&USUARIO&&USUARIO.id==='santiago-fernandes-costa'); }
   if(!TAB){ prepararLogin(); return; }
   const emps=TAB.empreendimentos;
   // nome no filtro (21/11, pedido do Santiago): empreendimentos da All Wert aparecem como "All Wert - Tennis", "All Wert - Golf"...
@@ -993,9 +992,10 @@ function condsVitrine(id){
     return (d.condicoes||[]).filter(c=>/^[a-z0-9]{1,12}$/.test(c.id)&&Array.isArray(c.partes)&&c.partes.length).flatMap(c=>[[c.id,rot(c.nome,c.partes)],...(c.alt?[[c.id+'_a',rot(c.nome,c.alt.partes)]]:[])]);
   }).catch(()=>{ delete VIT_CONDS[id]; return []; }));
 }
-const idVitrine=u=>(u.torre==='Hill Tower'?'HT':'OT')+'-'+u.unidade;
+// id da unidade na vitrine: sigla da torre (e.siglas na tabela) + número, ex.: TM-2101
+const idVitrine=(e,u)=>((e.siglas||{})[u.torre]||String(u.torre||'').slice(0,2).toUpperCase())+'-'+u.unidade;
 async function linkVitrine(e,u,cond){
-  const uid=idVitrine(u);
+  const uid=idVitrine(e,u);
   const sig=new Uint8Array(await crypto.subtle.sign('HMAC',CHAVE_VIT,utf8(`vitrine-link:${e.id}:${uid}`)));
   const k=btoa(String.fromCharCode(...sig)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
   const base=location.href.replace(/[?#].*$/,'').replace(/[^/]*$/,'');
@@ -1003,7 +1003,7 @@ async function linkVitrine(e,u,cond){
 }
 function renderVitrineLink(e,u){
   const box=$('cUniVit'); if(!box) return;
-  const ok=VITRINES[e.id]&&CHAVE_VIT&&u&&(u.status||'disponivel')==='disponivel';
+  const ok=temVitrine(e)&&CHAVE_VIT&&u&&(u.status||'disponivel')==='disponivel';
   box.hidden=!ok; if(!ok) return;
   box.innerHTML=`<div class="ph" style="margin-top:14px"><h3 style="margin:0">${L('Link da vitrine com preço','Enlace de la vitrina con precio')}</h3></div>
     <p class="note">${L('O cliente abre a vitrine direto nesta unidade, já com o valor de tabela e o simulador em reais. O link só mostra o preço desta unidade; as outras continuam sem preço. O botão de WhatsApp da vitrine chama você.','El cliente abre la vitrina directo en esta unidad, con el precio y el simulador en reales. El enlace solo muestra el precio de esta unidad. El botón de WhatsApp lo llama a usted.')}</p>
