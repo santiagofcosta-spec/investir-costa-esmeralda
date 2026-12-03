@@ -1,0 +1,172 @@
+/* =====================================================================
+   QUIET LUXURY (03/12/2026) · camada final de visual, carregada por último.
+   Carvão + linho/areia, um único acento champagne, Cormorant Garamond + Plus Jakarta Sans,
+   cantos retos com linhas finas, muito respiro, movimento lento.
+   Só visual: não muda cálculo, ID, dado nem comportamento.
+   ===================================================================== */
+html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
+  color-scheme:dark;
+  --q-carvao:#0A0A0B; --q-grafite:#121214; --q-linho:#F5F3EE; --q-onix:#141416;
+  --q-ouro:#C5A059; --q-ouro-h:#D8B773; --q-ouro-escuro:#7E6125;
+  --q-platina:#9A9AA2; --q-ardosia:#5A5A60;
+  --q-fio:rgba(197,160,89,.22); --q-fio-forte:rgba(197,160,89,.45);
+  --bg:var(--q-carvao); --ink:#F2F0EA; --muted:var(--q-platina); --line:var(--q-fio);
+  --surface:rgba(18,18,20,.85); --surface2:rgba(14,14,16,.9); --glass:rgba(18,18,20,.85); --glass-line:var(--q-fio);
+  --gold:var(--q-ouro); --gold-2:#9C7C3C; --gold-ink:var(--q-ouro-h); --gold-lt:#E9D9B4; --sea:var(--q-ouro); --sand:var(--q-ouro);
+  --gold-metal:linear-gradient(135deg,#E3CF9F 0%,#C5A059 55%,#9C7C3C 100%);
+  --c-itapema:#C5A059; --c-cub:#A99068;
+  --f-display:"Cormorant Garamond","Cormorant",Garamond,Georgia,serif;
+  --f-body:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
+  --r-md:2px; --r-lg:2px;
+  --sh-1:none; --sh-2:none;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+html{background:var(--q-carvao)!important}
+body{background:transparent;font-family:var(--f-body);font-variant-numeric:tabular-nums;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::after{display:none!important}           /* sem brilhos de fundo */
+input,select,textarea,button,table,td,th,.kpi,.v,output{font-variant-numeric:tabular-nums}
+
+/* ---------- tipografia ---------- */
+h1,h2,h3,.porta h2,.prova h2,.sec-h h2,.dq-t,.sfc-cena h2,#tres-caminhos h2{font-family:var(--f-display)!important;font-weight:500!important;letter-spacing:-.005em!important}
+h1{font-weight:500!important;line-height:1.02!important}
+h1 i,h2 i,h1 em,h2 em{font-style:italic;font-weight:500;color:var(--q-ouro-h)}
+h2{line-height:1.12}
+.kpi .v,.dq-t,.sfc-big,[data-conta]{font-family:var(--f-display)!important;font-weight:500!important}
+/* rótulos pequenos em caixa alta, espaçados (o único lugar com o dourado em texto) */
+.eyebrow,.sfc-k,.dq-k,.badge,.pill,.kicker,.sec-k{font-family:var(--f-body)!important;font-weight:600!important;font-size:11px!important;
+  letter-spacing:.25em!important;text-transform:uppercase;color:var(--q-ouro)!important;background:none!important;border:0!important;
+  padding:0!important;box-shadow:none!important}
+.badge::before,.pill::before{display:none!important}
+.note,small,.sub{color:var(--q-platina)}
+
+/* ---------- formas: cantos retos, linha fina, sem sombra ---------- */
+.panel,.sfc-cena,.hero,.destaque,.thesis,.kpi,.card,.cards > *,.porta-cards button,.tres-cols > *,.tres-planta,.tres-perg,
+.btn,.btn-util,.btn-cta,.ghost-light,.linkbtn,.lang,.seg,.seg button,.chip,.tabs button,.subtabs button,.nav4,.nav4 button,
+input,select,textarea,.tres-in,.tres-chips button,.tres-cid button,.tres-q button,.tres-wa,.clean-btn,details.mais,
+.tblwrap,.chartbox,table,.acomp-foto,.ass-mono,.mais summary,.wa,#avisoOrigem *{border-radius:2px!important}
+.panel,.sfc-cena,.hero,.destaque,.kpi,.card,.porta-cards button,.tres-cols > *{box-shadow:none!important;border:1px solid var(--q-fio)!important}
+.panel,.kpi,.card,.tres-cols > *{background:rgba(18,18,20,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.panel .panel{background:transparent!important;border-color:rgba(197,160,89,.14)!important}
+hr,.sep{border:0;border-top:1px solid var(--q-fio)}
+
+/* ---------- respiro ---------- */
+.wrap{max-width:1240px}
+.stack{gap:28px!important}
+.sfc-cenas{gap:28px!important;margin:56px 0 24px!important}
+.porta{margin:88px auto 72px!important}
+#p-why,.cen-layout,#p-soja,#p-idx{margin-top:40px}
+.panel{padding:34px 36px!important}
+.clean-fechado{padding:26px 36px!important}
+@media (max-width:760px){.panel{padding:24px 20px!important}.clean-fechado{padding:20px!important}.porta{margin:56px auto 40px!important}}
+
+/* ---------- botões: sóbrios ---------- */
+.btn,.btn-util,.ghost-light,.linkbtn,.lang,.clean-btn,.tres-chips button,.tres-cid button,.tres-q button,.seg button,.subtabs button{
+  background:transparent!important;border:1px solid var(--q-fio-forte)!important;color:var(--ink)!important;
+  font-family:var(--f-body)!important;font-weight:500!important;letter-spacing:.06em;box-shadow:none!important;
+  transition:background .7s var(--ease),color .7s var(--ease),border-color .7s var(--ease)!important}
+.btn:hover,.btn-util:hover,.ghost-light:hover,.linkbtn:hover,.clean-btn:hover,.tres-chips button:hover,.tres-q button:hover,.subtabs button:hover{
+  border-color:var(--q-ouro)!important;color:var(--q-ouro-h)!important;background:rgba(197,160,89,.06)!important}
+.clean-btn:hover{color:var(--q-ouro-h)!important}
+[aria-pressed="true"].seg button,.seg button[aria-pressed="true"],.tres-cid button[aria-pressed="true"],.tres-q button[aria-pressed="true"],
+.subtabs button[aria-pressed="true"],.subtabs button.on,.clean-btn[aria-expanded="true"]{
+  background:var(--q-ouro)!important;color:var(--q-onix)!important;border-color:var(--q-ouro)!important}
+/* ação principal: champagne sólido, texto ônix (contraste AA) */
+.btn-cta,.dq-b,.tres-wa,#btnEntrar{background:var(--q-ouro)!important;color:var(--q-onix)!important;border:1px solid var(--q-ouro)!important;
+  box-shadow:none!important;font-weight:600!important;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px!important;
+  transition:background .7s var(--ease)!important}
+.btn-cta:hover,.dq-b:hover,.tres-wa:hover,#btnEntrar:hover{background:var(--q-ouro-h)!important}
+.dq-b b{color:inherit!important}
+:focus-visible{outline:1px solid var(--q-ouro-h)!important;outline-offset:3px}
+input,select,textarea,.tres-in{background:rgba(10,10,11,.7)!important;border:1px solid var(--q-fio)!important;color:var(--ink)!important}
+input:focus,select:focus,textarea:focus{border-color:var(--q-ouro)!important;outline:0}
+
+/* ---------- topo ---------- */
+.hero{border:1px solid var(--q-fio)!important;background:var(--q-carvao)!important}
+.hero::after{background:linear-gradient(90deg,rgba(10,10,11,.95) 0%,rgba(10,10,11,.8) 45%,rgba(10,10,11,.4) 100%),
+                       linear-gradient(0deg,rgba(10,10,11,.96) 0%,transparent 50%)!important}
+.hero::before{filter:saturate(.6) contrast(1.02)!important;animation-duration:60s!important}
+.hero .thesis{background:rgba(10,10,11,.7)!important;border:1px solid var(--q-fio)!important}
+.hero .waves{display:none!important}
+.sfc-cena{background:var(--q-carvao)!important}
+
+/* ---------- ícones: emoji sai, entra numeração fina ---------- */
+.porta-cards{counter-reset:porta}
+.porta-cards button{background:transparent!important;text-align:left;padding:26px 22px!important;
+  transition:border-color .7s var(--ease),background .7s var(--ease)!important}
+.porta-cards button:hover{border-color:var(--q-ouro)!important;background:rgba(197,160,89,.05)!important;transform:none!important}
+.porta-cards .ic{font-size:0!important;display:block;margin-bottom:18px}
+.porta-cards .ic::before{counter-increment:porta;content:counter(porta,decimal-leading-zero);font:500 13px/1 var(--f-body);letter-spacing:.25em;color:var(--q-ouro)}
+.porta-cards b{font-family:var(--f-display);font-weight:500;font-size:21px;line-height:1.2}
+.nav4 .ic{display:none!important}
+.nav4{background:rgba(10,10,11,.88)!important;border:1px solid var(--q-fio)!important;box-shadow:none!important;backdrop-filter:blur(14px)}
+.nav4 button{background:transparent!important;border:0!important;border-bottom:1px solid transparent!important;color:var(--q-platina)!important;
+  font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:12px!important}
+.nav4 button[aria-pressed="true"],.nav4 button.on,.nav4 button[aria-current]{color:var(--ink)!important;border-bottom-color:var(--q-ouro)!important;background:transparent!important}
+
+/* ---------- movimento lento ---------- */
+.destaque .dq-foto img,.sfc-foto img,.panel img{transition:transform 1s var(--ease)}
+.destaque:hover .dq-foto img{transform:scale(1.03)}
+.sobe,.reveal{transition-duration:.7s!important;transition-timing-function:var(--ease)!important}
+
+/* ---------- seções editoriais claras (linho), para leitura ---------- */
+.q-claro{--ink:var(--q-onix);--muted:var(--q-ardosia);--line:rgba(20,20,22,.14);
+  background:var(--q-linho)!important;color:var(--q-onix)!important;border-color:rgba(20,20,22,.1)!important;backdrop-filter:none!important}
+.q-claro h1,.q-claro h2,.q-claro h3,.q-claro b,.q-claro strong,.q-claro li{color:var(--q-onix)!important}
+.q-claro p,.q-claro .note,.q-claro small,.q-claro .sub,.q-claro .acomp-papel{color:var(--q-ardosia)!important}
+.q-claro .eyebrow,.q-claro .badge,.q-claro .pill,.q-claro .kicker,.q-claro .sfc-k{color:var(--q-ouro-escuro)!important}
+.q-claro h2 i,.q-claro h2 em{color:var(--q-ouro-escuro)}
+.q-claro .card,.q-claro .cards > *,.q-claro .panel{background:#FBFAF7!important;border:1px solid rgba(20,20,22,.1)!important}
+.q-claro .clean-btn,.q-claro .btn:not(.btn-cta),.q-claro .ghost-light{color:var(--q-onix)!important;border-color:rgba(20,20,22,.35)!important}
+.q-claro .clean-btn:hover,.q-claro .btn:not(.btn-cta):hover{color:var(--q-ouro-escuro)!important;border-color:var(--q-ouro-escuro)!important;background:transparent!important}
+.q-claro .clean-btn[aria-expanded="true"]{background:var(--q-onix)!important;color:var(--q-linho)!important;border-color:var(--q-onix)!important}
+.q-claro .acomp-foto{background:var(--q-onix)!important;color:var(--q-ouro)!important}
+.q-claro .acomp-como li::before{color:var(--q-ouro-escuro)!important}
+.q-claro .btn-cta{background:var(--q-onix)!important;color:var(--q-linho)!important;border-color:var(--q-onix)!important}
+.q-claro .btn-cta:hover{background:#2A2A2E!important}
+
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+@media print{html,body{background:#fff!important}}
+
+/* faixa clara do "O que você procura?" */
+.porta.q-claro{padding:72px 56px 64px!important;margin:72px 0 64px!important;border:1px solid rgba(20,20,22,.08)}
+.porta.q-claro .porta-cards button{background:#FBFAF7!important;border:1px solid rgba(20,20,22,.12)!important}
+.porta.q-claro .porta-cards button:hover{border-color:var(--q-ouro-escuro)!important;background:#fff!important}
+.porta.q-claro .porta-cards .ic::before{color:var(--q-ouro-escuro)}
+.porta.q-claro .porta-cards small{color:var(--q-ardosia)!important}
+@media (max-width:760px){.porta.q-claro{padding:44px 20px 36px!important}}
+
+/* ---------- etiqueta do topo (o texto era pintado com degradê) ---------- */
+.eyebrow{-webkit-text-fill-color:currentColor!important;background:none!important;color:var(--q-ouro)!important;display:inline-block;margin-bottom:22px}
+
+/* ---------- paleta sóbria dos gráficos e barras: champagne = imóvel; platina e grafites = comparativos ---------- */
+html:root,html:root[data-theme="light"],html:root[data-theme="dark"]{
+  --c-itapema:#C5A059; --c-bc:#8E9AAF; --c-floripa:#A79FB8; --c-brasil:#6E6E76;
+  --c-cdi:#C9C6BD; --c-ipca:#A0705F; --c-cub:#8A7A5C; --c-poup:#6F857E;
+}
+.tres-poup .tres-barra i{background:linear-gradient(180deg,#8FA39C,#4E5F59)!important}
+.tres-cdi .tres-barra i{background:linear-gradient(180deg,#D9D6CE,#8A8880)!important}
+.tres-imo .tres-barra i{background:linear-gradient(180deg,#E3CF9F,#C5A059 55%,#8C6E35)!important}
+.tres-cols > *{background:rgba(10,10,11,.72)!important}
+
+/* ---------- WhatsApp flutuante: carvão com fio champagne, sem verde ---------- */
+.wa{background:rgba(10,10,11,.92)!important;color:var(--ink)!important;border:1px solid var(--q-fio-forte)!important;box-shadow:none!important;
+  letter-spacing:.06em;font-weight:500!important;backdrop-filter:blur(10px)}
+.wa svg{color:var(--q-ouro);fill:currentColor}
+.wa:hover{border-color:var(--q-ouro)!important;transform:none!important}
+.wa::before,.wa::after{display:none!important}
+
+/* ---------- contador de avisos: discreto ---------- */
+.av-badge{background:transparent!important;color:var(--q-ouro)!important;border:1px solid var(--q-fio-forte)!important;border-radius:2px!important;
+  font-weight:600;font-size:10px!important;letter-spacing:.08em;box-shadow:none!important;animation:none!important}
+.wa svg path{fill:var(--q-ouro)!important}
+/* barras do quadro do topo (cores vinham no código): imóvel champagne, renda fixa platina/grafite, inflação terracota apagado */
+#thesisBars .bar:nth-child(1) .fill{background:linear-gradient(90deg,#9C7C3C,#C5A059)!important}
+#thesisBars .bar:nth-child(2) .fill{background:#C9C6BD!important}
+#thesisBars .bar:nth-child(3) .fill{background:#8A8880!important}
+#thesisBars .bar:nth-child(4) .fill{background:#A0705F!important}
+#thesisBars .bar:nth-child(5) .fill{background:#6E6E76!important}
+#thesisBars .track{background:rgba(255,255,255,.06)!important;height:3px!important;border-radius:0!important}
+#thesisBars .fill{height:3px!important;border-radius:0!important}
+.chip.live,.chip{background:transparent!important;border:1px solid var(--q-fio-forte)!important;color:var(--q-ouro)!important;border-radius:2px!important}
+.hero .lang,.hero .topbar,.hero .seg{background:transparent!important}
