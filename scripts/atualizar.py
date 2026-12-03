@@ -185,6 +185,8 @@ def atualizar_cub(d):
 # CUB/SC por padrão (R1/R8/R16, normal e alto): PDF oficial "Tabela do CUB/m²" do Sinduscon Grande Florianópolis,
 # gerado pelo portal nacional da CBIC (cub.org.br). O mês pedido é o mês de USO (ex.: tabela de uso em nov/2026 =
 # dados de out/2026). Tenta o mês de uso seguinte e o atual; grava só se os números passarem na conferência.
+# O portal só existe em http (sem https, testado 03/12/2026): por isso o robô só aceita resposta do próprio
+# cub.org.br e confere mês, layout, faixa de valores e variação contra a tabela anterior antes de gravar.
 CUB_CBIC = "http://www.cub.org.br/cub-m2-estadual/SC/"
 CUB_DESCR = {"R1-N": "Casa térrea, padrão normal", "R8-N": "Prédio 8 pav., padrão normal", "R16-N": "Prédio 16 pav., padrão normal",
              "R1-A": "Casa, alto padrão", "R8-A": "Prédio 8 pav., alto padrão", "R16-A": "Prédio 16 pav., alto padrão"}
@@ -199,13 +201,19 @@ def cub_pdf(mes_uso):
     from pypdf import PdfReader
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     op.addheaders = list(UA.items())
-    html = op.open(CUB_CBIC, timeout=60).read().decode("utf-8", "ignore")
+    r = op.open(CUB_CBIC, timeout=60)
+    if urllib.parse.urlsplit(r.geturl()).hostname != "www.cub.org.br":
+        raise RuntimeError(f"CUB: resposta veio de outro endereço ({r.geturl()})")
+    html = r.read().decode("utf-8", "ignore")
     tok = re.search(r"name='csrfmiddlewaretoken' value='([^']+)'", html).group(1)
     form = {"csrfmiddlewaretoken": tok, "uf": "SC", "sinduscon": "26", "relatorio": "tabela-cub-m2", "ano": str(mes_uso.year),
             "ano_i": str(mes_uso.year), "ano_f": str(mes_uso.year), "mes": str(mes_uso.month),
             "desoneracao": "sem-desoneracao", "variacao": "com-variacao", "cimento": "", "projeto": ""}
     req = urllib.request.Request(CUB_CBIC, data=urllib.parse.urlencode(form).encode(), headers={"Referer": CUB_CBIC})
-    pdf = op.open(req, timeout=90).read()
+    r = op.open(req, timeout=90)
+    if urllib.parse.urlsplit(r.geturl()).hostname != "www.cub.org.br":
+        raise RuntimeError(f"CUB: resposta veio de outro endereço ({r.geturl()})")
+    pdf = r.read()
     if pdf[:5] != b"%PDF-":
         return None
     return "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(pdf)).pages)
@@ -239,6 +247,10 @@ def atualizar_cub_padroes(d):
         ref, v = lido
         if ref == atual.get("ref"):
             log.append(f"CUB por padrão: nada novo ({ref})"); return
+        antigos = {k: x for k, _, x in atual.get("itens", [])}
+        fora = [k for k in CUB_DESCR if k in antigos and abs(v[k] / antigos[k] - 1) > 0.10]
+        if fora:   # o CUB anda menos de 1% ao mês: salto grande = erro de leitura ou resposta adulterada
+            raise RuntimeError(f"CUB por padrão {ref}: variação acima de 10% em {fora}; mantendo {atual.get('ref')}")
         d["cub"]["padroes"] = {"ref": ref, "uso": mes_uso.strftime("%Y-%m"), "fonte": "Sinduscon Grande Florianópolis (via CBIC)",
                                "itens": [[k, CUB_DESCR[k], v[k]] for k in CUB_DESCR]}
         log.append(f"CUB por padrão {ref}: R8-A R$ {v['R8-A']:.2f}, R16-A R$ {v['R16-A']:.2f}")
