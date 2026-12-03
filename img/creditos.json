@@ -1,0 +1,52 @@
+{
+ "hero": {
+  "autor": "Andreia Reis from São Paulo, Brasil",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Porto_Belo_(5418472677).jpg"
+ },
+ "noite": {
+  "autor": "Javier Eduardo Utgés from Argentina",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Meia_Praia_-_Itapema_-_By_Night_(24955887462).jpg"
+ },
+ "orla": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Meia_Praia_vista_da_Ponte_do_Suspiro_Itapema_SC_(40872082054).jpg"
+ },
+ "v-cafe": {
+  "autor": "CauLeslie",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Porto_Belo_SC.jpg"
+ },
+ "v-praia": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombinhas_Bombinhas_SC_(40919241122).jpg"
+ },
+ "v-ilha": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombinhas_Bombinhas_SC_(39151782420).jpg"
+ },
+ "v-almoco": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombinhas_Bombinhas_SC_(41539989532).jpg"
+ },
+ "v-tarde": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_do_Mariscal_Bombinhas_SC_(39151781020).jpg"
+ },
+ "v-sol": {
+  "autor": "Milene1996",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Porto_Belo-Santa_Catarina-24-03-2019.jpg"
+ },
+ "aerea-bombas": {
+  "autor": "MTur Destinos",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombas_Bombinhas_SC_(40919243302).jpg"
+ }
+}
