@@ -381,7 +381,7 @@ footer b{color:var(--ink)}
 <script>
 (function(){
   'use strict';
-  const CFG={nome:'Santiago Fernandes Costa',primeiro:'Santiago',empresa:'Goya Investimentos Imobiliários',whatsapp:'5547992176060',whatsappTxt:'(47) 99217-6060'};
+  const CFG={nome:'Santiago Fernandes Costa',primeiro:'Santiago',empresa:'',whatsapp:'5547992176060',whatsappTxt:'(47) 99217-6060'};
   const ID=(new URLSearchParams(location.search).get('e')||'oceanhill').replace(/[^a-z0-9-]/g,'');
   const $=s=>document.getElementById(s);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -463,9 +463,7 @@ footer b{color:var(--ink)}
       $('obra').onclick=e=>{const b=e.target.closest('[data-z]'); if(b) zoom(b.dataset.z);};
       $('secObra').hidden=false;
     }
-    // &marca=0 (26/11): aberta pela apresentação do Santiago, sem o nome da imobiliária
-    const semMarca=new URLSearchParams(location.search).get('marca')==='0';
-    $('rod').innerHTML=`<b>${esc(CFG.nome)}</b>${semMarca?'':' · '+esc(CFG.empresa)} · WhatsApp ${esc(CFG.whatsappTxt)}<br>
+    $('rod').innerHTML=`<b>${esc(CFG.nome)}</b>${CFG.empresa?' · '+esc(CFG.empresa):''} · WhatsApp ${esc(CFG.whatsappTxt)}<br>
       Disponibilidade conforme a tabela da incorporadora de ${esc(dataBR(D.tabela))}, sujeita a alteração sem aviso. Imagens ilustrativas.
       Condições em percentual, de referência; preço, correção e condições finais são confirmados na proposta.`;
     // link direto para uma unidade: vitrine.html?e=oceanhill&u=HT-2101

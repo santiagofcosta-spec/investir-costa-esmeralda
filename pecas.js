@@ -63,7 +63,7 @@
   function kitHtml(k){
     const i=lg==='es'?1:0, car=k.carrossel[lg]||k.carrossel.pt||[], LEG=[['pt','Português'],['py','Español · Paraguay'],['ar','Español · Argentina']], lt=k.legendas[leg]||{}, temLeg=Object.keys(k.legendas||{}).length>0;
     return `
-      <p class="note destaque-camp">${L('Material exclusivo da Goya Investimentos Imobiliários (CRECI 9226J). Não repasse os arquivos a outras imobiliárias. Os vídeos vão sem música: escolha uma calma no próprio Instagram.','Material exclusivo de Goya Investimentos Imobiliários (CRECI 9226J). No comparta los archivos con otras inmobiliarias. Los videos van sin música: elija una tranquila en el propio Instagram.')}</p>
+      <p class="note destaque-camp">${L('Material de uso exclusivo do consultor. Os vídeos vão sem música: escolha uma calma no próprio Instagram.','Material de uso exclusivo del consultor. Los videos van sin música: elija una tranquila en el propio Instagram.')}</p>
       <h3 class="camp-h">${L('Vídeos','Videos')}</h3>
       <div class="peca-videos">${k.videos.map(v=>{ const a=v.arq[lg]||v.arq.pt; return `
         <div class="peca-card" data-vid="${esc(v.id)}">

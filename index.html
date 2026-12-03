@@ -283,10 +283,9 @@ textarea{width:100%;min-height:170px;border:1px solid var(--line);border-radius:
 .pp-loc img{width:100%;border-radius:6px;display:block}.pp-loc.dois{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}
 .pp .pp-inc{font-size:10.5px;color:#4f625d;margin:2px 0 0}
 .pp-rod{margin-top:14px;border-top:1px solid #d6e2df;padding-top:8px;font-size:10.5px;color:#4f625d}
-/* marca da Goya em todas as páginas do PDF (proposta.js, marcarPaginas) */
-.pp-goya{position:relative;overflow:hidden}
-.pp-goya>*{position:relative;z-index:1}
-.pp-goya>.pp-marca{position:absolute;z-index:0;left:50%;top:50%;width:82%;max-width:620px;height:auto;transform:translate(-50%,-50%);pointer-events:none}
+/* cabeçalho e rodapé em todas as páginas do PDF (proposta.js, marcarPaginas) */
+.pp-marcada{position:relative;overflow:hidden}
+.pp-marcada>*{position:relative;z-index:1}
 .pp .pp-topo{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e3ece9;padding-bottom:7px;margin-bottom:12px}
 .pp .pp-topo img{height:46px;width:auto}
 .pp .pp-topo span{font-size:9.5px;color:#7a8b87}
@@ -387,7 +386,6 @@ textarea{width:100%;min-height:170px;border:1px solid var(--line);border-radius:
 .pp-pdf .pz{min-height:1075px;box-sizing:border-box}
 .pp .pz-escura{background:radial-gradient(120% 90% at 80% 0%,#134238 0%,#0B231F 55%,#071613 100%)!important}
 .pp .pz-escura p,.pp .pz-escura td,.pp .pz-escura b,.pp .pz-escura span,.pp .pz-escura div,.pp .pz-escura h1{color:#EEE8DA}
-.pp .pz-escura .pp-marca{display:none}
 .pp .pz-escura .pp-topo{border-color:rgba(212,175,55,.25)}
 .pp .pz-escura .pp-topo span,.pp .pz-escura .pp-excl{color:#8FA39B!important;border-color:rgba(212,175,55,.2)}
 .pp .pz-kick{font-size:10px;letter-spacing:.28em!important;text-transform:uppercase;color:#D4AF37!important;font-weight:600}
@@ -415,7 +413,6 @@ textarea{width:100%;min-height:170px;border:1px solid var(--line);border-radius:
 .pp .pz-escura .pz-wm,.pp .pz-fecho .pz-wm,.pp .pz-topo-capa .pz-wm{color:#EEE8DA!important}
 .pp .pz-escura .pz-wm i,.pp .pz-fecho .pz-wm i,.pp .pz-topo-capa .pz-wm i{color:#D4AF37!important}
 .pp .pz-fio{display:block;width:1px;height:30px;background:#D4AF37;opacity:.75}
-.pp .pz-goya{height:32px;width:auto}
 .pp .pz .pp-topo{border-color:#E3DBC6}
 .pp .pp-prisma{background:#F7F4EC!important}
 .pp .pp-prisma h1{font-weight:400;font-size:28px;color:#0B231F;line-height:1.2}
@@ -543,7 +540,7 @@ tr.sel td{background:var(--surface2);font-weight:600}
 tr.total td{border-top:2px solid var(--ink);font-weight:700}
 </style>
 <style>
-/* ===================== V2 · identidade Goya (Outfit, grafite + dourado) ===================== */
+/* ===================== V2 · identidade visual (Outfit, grafite + dourado) ===================== */
 :root{
   --bg:#f4f5f7; --surface:#ffffff; --surface2:#f1f2f4; --ink:#1E212C; --muted:#595E61; --line:#e1e4e8;
   --sea:#1E212C; --sea-deep:#111416; --sea-ink:#ffffff; --sand:#D4AF37;

@@ -1,4 +1,4 @@
-"""Login por corretor na Área restrita: cria, troca e remove o acesso de cada corretor da Goya.
+"""Login por corretor na Área restrita: cria, troca e remove o acesso de cada corretor.
 
 Uso: dois cliques em costa-esmeralda-docs\\privado\\CADASTRAR-CORRETORES.bat
 
@@ -67,7 +67,7 @@ def pagina(novas):
     linhas = []
     for c, s in novas:
         primeiro = c["nome"].split()[0]
-        msg = (f"Olá, {primeiro}! Seu acesso à Área restrita do site Investir na Costa Esmeralda (Goya):\n"
+        msg = (f"Olá, {primeiro}! Seu acesso à Área restrita do site Investir na Costa Esmeralda:\n"
                f"{SITE}\n\nE-mail: {c['email']}\nSenha: {s}\n\n"
                "No site, digite o seu e-mail e a senha (pode digitar com ou sem os espaços). As propostas em PDF saem com o seu nome"
                f"{', CRECI' if c.get('creci') else ''} e WhatsApp. Não compartilhe a senha.")

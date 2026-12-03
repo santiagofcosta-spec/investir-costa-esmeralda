@@ -10,15 +10,15 @@
 
   const txt=s=>{ const t=document.createElement('textarea'); t.innerHTML=String(s??''); return t.value; };
   const norm=s=>txt(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
-  const LINHAS=[['prisma','Prisma Esmeralda | Goya'],['goya','Goya']];
+  const LINHAS=[['alto',L('Alto padrão','Alto estándar')],['geral',L('Linha geral','Línea general')]];
   const PAISES=[['BR',L('Brasil','Brasil')],['PY',L('Paraguai','Paraguay')],['AR',L('Argentina','Argentina')]];
   const PIL={1:L('Residencial de elite','Residencial de élite'),2:L('Finanças e negócios','Finanzas y negocios'),3:L('Saúde, estética e bem-estar','Salud, estética y bienestar'),4:L('Lazer, mobilidade e tradição','Ocio, movilidad y tradición')};
-  const COR={1:'#D4AF37',2:'#4FA3A5',3:'#C98BB9',4:'#7FB069'}, GOYA='#2F6FDB', EXC='#C0392B';
-  const corDe=p=>p.acao==='excluir'?EXC:p.linha==='goya'?GOYA:COR[p.pilar];
+  const COR={1:'#D4AF37',2:'#4FA3A5',3:'#C98BB9',4:'#7FB069'}, GERAL='#2F6FDB', EXC='#C0392B';
+  const corDe=p=>p.acao==='excluir'?EXC:p.linha==='geral'?GERAL:COR[p.pilar];
   const dia=s=>{ const [a,m,d]=String(s||'').split('-'); return d?`${d}/${m}/${a}`:''; };
   const idadeDias=s=>(Date.now()-new Date(s+'T12:00:00'))/864e5;
   // "Solicitar mapeamento" e "Sei onde fica" vão SEMPRE para o WhatsApp do Santiago (pedido dele, 20/11/2026);
-  // o pedido de atualização usa o contato da página (com ?origem=goya, o comercial da Goya)
+  // o pedido de atualização usa o contato da página (com ?origem=<parceiro>, o contato do parceiro)
   const waNum=n=>String(n).replace(/\D/g,'');
   const wa=msg=>`https://wa.me/${waNum(CONTATO_PADRAO.whatsapp)}?text=${encodeURIComponent(msg)}`;
   const waSantiago=msg=>`https://wa.me/${waNum(SITE_CONFIG.whatsappNumero)}?text=${encodeURIComponent(msg)}`;
@@ -27,7 +27,7 @@
   const SANTIAGO='santiago-fernandes-costa', ehSantiago=()=>USUARIO?.id===SANTIAGO;
   // o comando é só um atalho (não é segredo); o nome entra limpo: sem quebra de linha, sem "|" e símbolos, até 80 caracteres
   const limpaArg=s=>txt(s).replace(/[^\p{L}\p{N} .,'()\-]/gu,' ').replace(/\s+/g,' ').trim().slice(0,80);
-  const comando=(cidade,linha,extra='')=>`/mapear-praca ${limpaArg(cidade)} | ${linha==='goya'?'goya':'prisma'}${extra}`;
+  const comando=(cidade,linha,extra='')=>`/mapear-praca ${limpaArg(cidade)} | ${linha==='geral'?'geral':'alto'}${extra}`;
   const caixaCmd=c=>ehSantiago()?`<div class="camp-cmd"><span class="note">${L('Comando para o Claude:','Comando para Claude:')}</span><code>${esc(c)}</code><button class="btn ghost mini" type="button" data-copiar="${esc(c)}">${L('Copiar comando','Copiar comando')}</button></div>`:'';
 
   let modoAtual='emp', PK=null, MERC=null, pais='BR', sel=null, aberto=null /* [pracaId, linha] */, prio='A', mapa=null, erro='';
@@ -120,7 +120,7 @@
   function material(p,linha){
     const d=p.dados, st=p[linha], velha=idadeDias(st.desde)>183, todos=pinosDe(p,linha);
     const conferir=(d.pinos||[]).filter(x=>x.status!=='ok'&&x.linha===linha);
-    const titulos=linha==='prisma'?(d.perfil?.titulos||[]):[];
+    const titulos=linha==='alto'?(d.perfil?.titulos||[]):[];
     const blocos=conjuntos(p,linha).map((c,i)=>`<div class="camp-bloco"><h4>${L('Conjunto','Conjunto')} ${i+1}: ${c.t}</h4>
       <p class="note">${L('Idioma do público:','Idioma del público:')} <b>${c.idioma}</b> · ${c.inc.filter(okPrio).length} ${L('locais','lugares')} · ${c.exc.length} ${L('exclusões','exclusiones')}</p>
       ${blocoCopiar(L('Locais','Lugares'),c.inc.filter(okPrio),'inc')}${blocoCopiar(L('Exclusões','Exclusiones'),c.exc,'exc')}</div>`).join('');
@@ -129,20 +129,20 @@
         <p class="note">${L('Conferida em','Verificada el')} ${dia(st.desde)} · ${L('pesquisa de','investigación del')} ${d.pesquisado_em||''}</p></div>
         ${velha?`<div><a class="btn ghost" target="_blank" rel="noopener" href="${wa(`Pedido de atualização: ${txt(p.titulo)}, linha ${LINHAS.find(x=>x[0]===linha)[1]}. Solicitado por ${quem()}.\n\nComando para o Claude: ${comando(txt(p.titulo),linha,' (atualização)')}`)}">${L('Pesquisa antiga: solicitar atualização','Investigación antigua: solicitar actualización')}</a>${caixaCmd(comando(txt(p.titulo),linha,' (atualização)'))}</div>`:''}</div>
       <div class="camp-mapa" id="campMapa" role="img" aria-label="${L('Mapa dos pinos','Mapa de los pines')}"></div>
-      <div class="camp-leg">${linha==='prisma'?Object.entries(PIL).map(([k,n])=>`<span style="--c:${COR[k]}">${n}</span>`).join(''):''}<span style="--c:${GOYA}">Goya</span><span style="--c:${EXC}">${L('Exclusão','Exclusión')}</span></div>
+      <div class="camp-leg">${linha==='alto'?Object.entries(PIL).map(([k,n])=>`<span style="--c:${COR[k]}">${n}</span>`).join(''):''}<span style="--c:${GERAL}">${L('Linha geral','Línea general')}</span><span style="--c:${EXC}">${L('Exclusão','Exclusión')}</span></div>
       <details class="camp-lista"><summary>${L('Lista dos pinos','Lista de los pines')} (${todos.length})</summary><ul>${todos.map(x=>`<li><span class="sw" style="background:${corDe(x)}"></span><b>${x.nome}</b> · ${x.cidade} · ${String(x.raio_km).replace('.',',')} km${x.prioridade?' · '+x.prioridade:''}${x.acao==='excluir'?' · '+L('exclusão','exclusión'):''}</li>`).join('')}</ul></details>
 
       <h4 class="camp-h">${L('Montar no Gerenciador de Anúncios','Armar en el Administrador de Anuncios')}</h4>
       <div class="camp-prio"><span class="note">${L('Quais locais copiar:','Qué lugares copiar:')}</span><div class="seg" role="group">${[['A',L('Só prioridade A (comece por aqui)','Solo prioridad A (empiece aquí)')],['AB',L('A e B','A y B')],['todas',L('Todas','Todas')]].map(([k,n])=>`<button type="button" data-prio="${k}" aria-pressed="${prio===k}">${n}</button>`).join('')}</div></div>
       ${blocos}
-      <ul class="camp-check">${[L('CRECI 9226J visível na peça','CRECI 9226J visible en la pieza'),L('Idioma do público igual ao do conjunto','Idioma del público igual al del conjunto'),L('Exclusões coladas em "excluir locais"','Exclusiones pegadas en "excluir lugares"'),L('Testei antes colando só 2 coordenadas','Probé antes pegando solo 2 coordenadas')].map(t=>`<li><label><input type="checkbox"> ${t}</label></li>`).join('')}</ul>
+      <ul class="camp-check">${[L('Seu nome e WhatsApp visíveis na peça','Su nombre y WhatsApp visibles en la pieza'),L('Idioma do público igual ao do conjunto','Idioma del público igual al del conjunto'),L('Exclusões coladas em "excluir locais"','Exclusiones pegadas en "excluir lugares"'),L('Testei antes colando só 2 coordenadas','Probé antes pegando solo 2 coordenadas')].map(t=>`<li><label><input type="checkbox"> ${t}</label></li>`).join('')}</ul>
       <p class="note camp-aviso">${L('A Meta não documenta a colagem de várias coordenadas de uma vez: teste com 2 antes. Se não aceitar, cole cada coordenada na busca de local e use "Soltar pino". Confirme também que a categoria especial de habitação não se aplica a esta praça.','Meta no documenta pegar varias coordenadas a la vez: pruebe con 2 antes. Si no acepta, pegue cada coordenada en la búsqueda de lugar y use "Soltar pin". Confirme también que la categoría especial de vivienda no aplica a esta plaza.')}</p>
 
       <h4 class="camp-h">${L('Material da campanha','Material de campaña')}</h4>
-      ${linha==='prisma'?`<div class="destaque-camp"><b>${L('Argumento central','Argumento central')}.</b> ${d.perfil?.argumento||''} <button class="btn ghost mini" type="button" data-copiar="${d.perfil?.argumento||''}">${L('Copiar','Copiar')}</button></div>`
-        :`<div class="destaque-camp"><b>${L('Público','Público')}.</b> ${d.goya?.publico||''}<br><b>${L('Argumento','Argumento')}.</b> ${d.goya?.argumento||''} <button class="btn ghost mini" type="button" data-copiar="${d.goya?.argumento||''}">${L('Copiar','Copiar')}</button></div>`}
+      ${linha==='alto'?`<div class="destaque-camp"><b>${L('Argumento central','Argumento central')}.</b> ${d.perfil?.argumento||''} <button class="btn ghost mini" type="button" data-copiar="${d.perfil?.argumento||''}">${L('Copiar','Copiar')}</button></div>`
+        :`<div class="destaque-camp"><b>${L('Público','Público')}.</b> ${d.geral?.publico||''}<br><b>${L('Argumento','Argumento')}.</b> ${d.geral?.argumento||''} <button class="btn ghost mini" type="button" data-copiar="${d.geral?.argumento||''}">${L('Copiar','Copiar')}</button></div>`}
       ${titulos.length?`<div class="tblwrap"><table class="camp-tit"><thead><tr><th>${L('Português','Portugués')}</th><th>${L('Espanhol','Español')}</th></tr></thead><tbody>${titulos.map(t=>`<tr><td>${t.pt} <button class="btn ghost mini" type="button" data-copiar="${t.pt}">${L('Copiar','Copiar')}</button></td><td>${t.es} <button class="btn ghost mini" type="button" data-copiar="${t.es}">${L('Copiar','Copiar')}</button></td></tr>`).join('')}</tbody></table></div>`:''}
-      <p class="note">${linha==='prisma'?L('Peça: modelo Prisma do Manual de Comunicação (pág. 8): feed 1080×1350 ou stories 1080×1920.','Pieza: modelo Prisma del Manual de Comunicación (pág. 8): feed 1080×1350 o stories 1080×1920.'):L('Peça: modelo Goya do Manual de Comunicação (pág. 9). Títulos Goya: banco da pág. 7.','Pieza: modelo Goya del Manual de Comunicación (pág. 9). Títulos Goya: banco de la pág. 7.')}</p>
+      <p class="note">${linha==='alto'?L('Peça: linha de alto padrão: feed 1080×1350 ou stories 1080×1920.','Pieza: línea de alto estándar: feed 1080×1350 o stories 1080×1920.'):L('Peça: linha geral: feed 1080×1350 ou stories 1080×1920.','Pieza: línea general: feed 1080×1350 o stories 1080×1920.')}</p>
 
       <div class="actions camp-down">
         <button class="btn" type="button" data-baixar="ficha">${L('Baixar ficha (PDF)','Descargar ficha (PDF)')}</button>

@@ -10,7 +10,7 @@ let imprimindo = false;
 const SITE_CONFIG = {
   consultorNome: 'Santiago Fernandes Costa',
   primeiroNome: 'Santiago',
-  imobiliaria: 'Goya Investimentos Imobiliários',
+  imobiliaria: '',            // nome da empresa na assinatura (vazio = só o nome do consultor)
   creci: '',
   whatsappNumero: '5547992176060',
   whatsappTxt: '(47) 99217-6060',
@@ -41,9 +41,10 @@ const SITE_CONFIG = {
     honorInventario: 5
   }
 };
-/* origem do visitante: ?origem=goya (botão flutuante do site oficial da Goya, 18/11/2026). O contato do site vira o da
-   imobiliária e a aba Restrita fica à mostra (sem os avisos internos do ?modo=corretor). Vale até fechar a aba. */
-const ORIGENS={goya:{nome:'Goya Investimentos Imobiliários',primeiroNome:'Goya',creci:'9226J',whatsapp:'5547991621026',whatsappTxt:'(47) 99162-1026',empresa:true}};
+/* origem do visitante: ?origem=<parceiro> troca o contato do site pelo do parceiro listado aqui e mostra a aba Restrita
+   (vale até fechar a aba). Nenhum parceiro cadastrado: o site é 100% do Santiago. Formato de um item:
+   chave:{nome,primeiroNome,creci,whatsapp,whatsappTxt,empresa:true} */
+const ORIGENS={};
 const origemOk=k=>typeof k==='string'&&Object.prototype.hasOwnProperty.call(ORIGENS,k);   // só as origens listadas (nada de 'constructor' etc.)
 const ORIGEM=(()=>{ const q=new URLSearchParams(location.search).get('origem'); try{ if(origemOk(q)) sessionStorage.setItem('origem',q); const s=sessionStorage.getItem('origem'); return origemOk(s)?s:''; }catch{ return origemOk(q)?q:''; } })();
 const CONTATO = { nome:SITE_CONFIG.consultorNome, primeiroNome:SITE_CONFIG.primeiroNome, whatsapp:SITE_CONFIG.whatsappNumero, whatsappTxt:SITE_CONFIG.whatsappTxt, creci:SITE_CONFIG.creci, imobiliaria:SITE_CONFIG.imobiliaria };
@@ -944,7 +945,7 @@ const STATUS={disponivel:L('Disponível','Disponible'),reservado:L('Reservado','
 const fmtMesAno=k=>k?NOMES_MES[+k.slice(5,7)-1]+'/'+k.slice(0,4):'—';
 function renderCorretor(){
   $('formLogin').hidden=!!TAB; $('areaCorretor').hidden=!TAB;
-  // apresentação completa sem a marca Goya (26/11/2026): só no login do Santiago
+  // apresentação completa da região e do empreendimento: só no login do Santiago
   { const ap=$('apresBox'); if(ap) ap.hidden=!(TAB&&USUARIO&&USUARIO.id==='santiago-fernandes-costa'); }
   if(!TAB){ prepararLogin(); return; }
   const emps=TAB.empreendimentos;
@@ -1415,7 +1416,7 @@ function linkPublico(id){ const q=new URLSearchParams(); if(ES) q.set('lang','es
 
 function initV2(){
   // Área restrita só no modo corretor
-  const tc=document.querySelector('.tabs [data-tab="corretor"]'); if(tc) tc.hidden=!(MODO_CORRETOR||ORIGEM);   // ?origem=goya também mostra a aba
+  const tc=document.querySelector('.tabs [data-tab="corretor"]'); if(tc) tc.hidden=!(MODO_CORRETOR||ORIGEM);   // ?origem=<parceiro> também mostra a aba
   document.body.classList.toggle('modo-corretor',MODO_CORRETOR);
   // botões "Link do argumento"
   document.querySelectorAll('[data-objecao]').forEach(sec=>{
