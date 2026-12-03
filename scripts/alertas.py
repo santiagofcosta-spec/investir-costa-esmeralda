@@ -11,6 +11,7 @@ import datetime as dt
 import email.utils
 import json
 import os
+import re
 import sys
 import unicodedata
 import urllib.parse
@@ -149,8 +150,10 @@ def falhas_do_robo():
     if not arq.exists():
         return []
     out = []
-    for linha in json.loads(arq.read_text(encoding="utf-8")):
-        fonte = linha.split(":", 1)[0].strip()
+    for bruto in json.loads(arq.read_text(encoding="utf-8")):
+        # a mensagem de erro pode trazer texto vindo do site lido: tira crases, @ (menções), quebras e corta
+        linha = re.sub(r"[`@\r\n<>]", " ", str(bruto))[:300]
+        fonte = re.sub(r"[^\w çãõáéíóúâêô/-]", "", linha.split(":", 1)[0]).strip()[:40] or "fonte"
         out.append({"titulo": f"Robô não conseguiu ler: {fonte}",
                     "corpo": f"Na rodada de {HOJE.strftime('%d/%m/%Y')} o robô não conseguiu atualizar **{fonte}**.\n\n"
                              f"```\n{linha}\n```\n\nO site continua no ar com o último valor bom (nada errado foi publicado). "
