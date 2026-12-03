@@ -182,6 +182,70 @@ def atualizar_cub(d):
     log.append(f"CUB {chave}: R$ {valor:.2f}")
 
 
+# CUB/SC por padrão (R1/R8/R16, normal e alto): PDF oficial "Tabela do CUB/m²" do Sinduscon Grande Florianópolis,
+# gerado pelo portal nacional da CBIC (cub.org.br). O mês pedido é o mês de USO (ex.: tabela de uso em nov/2026 =
+# dados de out/2026). Tenta o mês de uso seguinte e o atual; grava só se os números passarem na conferência.
+CUB_CBIC = "http://www.cub.org.br/cub-m2-estadual/SC/"
+CUB_DESCR = {"R1-N": "Casa térrea, padrão normal", "R8-N": "Prédio 8 pav., padrão normal", "R16-N": "Prédio 16 pav., padrão normal",
+             "R1-A": "Casa, alto padrão", "R8-A": "Prédio 8 pav., alto padrão", "R16-A": "Prédio 16 pav., alto padrão"}
+# ordem dos 11 valores residenciais no PDF (três colunas: baixo | normal | alto, lidas linha a linha)
+CUB_ORDEM = ["R1-B", "R1-N", "R1-A", "PP4-B", "PP4-N", "R8-A", "R8-B", "R8-N", "R16-A", "PIS", "R16-N"]
+CUB_ROT = ["R-1", "R-1", "R-1", "PP-4", "PP-4", "R-8", "R-8", "R-8", "R-16", "PIS", "R-16"]
+
+
+def cub_pdf(mes_uso):
+    import http.cookiejar
+    import urllib.parse
+    from pypdf import PdfReader
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    op.addheaders = list(UA.items())
+    html = op.open(CUB_CBIC, timeout=60).read().decode("utf-8", "ignore")
+    tok = re.search(r"name='csrfmiddlewaretoken' value='([^']+)'", html).group(1)
+    form = {"csrfmiddlewaretoken": tok, "uf": "SC", "sinduscon": "26", "relatorio": "tabela-cub-m2", "ano": str(mes_uso.year),
+            "ano_i": str(mes_uso.year), "ano_f": str(mes_uso.year), "mes": str(mes_uso.month),
+            "desoneracao": "sem-desoneracao", "variacao": "com-variacao", "cimento": "", "projeto": ""}
+    req = urllib.request.Request(CUB_CBIC, data=urllib.parse.urlencode(form).encode(), headers={"Referer": CUB_CBIC})
+    pdf = op.open(req, timeout=90).read()
+    if pdf[:5] != b"%PDF-":
+        return None
+    return "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(pdf)).pages)
+
+
+def ler_cub_padroes(txt, mes_uso):
+    """devolve (ref, {codigo: valor}) ou None se o PDF não for do mês pedido ou os números não fizerem sentido."""
+    t = sem_acento(txt).lower()
+    m = re.search(r"dados de ([a-z]+)/(\d{4}), para ser usado em ([a-z]+)/(\d{4})", t)
+    if not m or m.group(3) not in MESES or (int(m.group(4)), MESES.index(m.group(3)) + 1) != (mes_uso.year, mes_uso.month):
+        return None
+    res = txt[txt.upper().find("RESIDENCIA"):]
+    pares = re.findall(r"([A-Z][A-Z0-9-]*[0-9A-Z])\s*\n\s*(\d\.\d{3},\d{2})", res)[:len(CUB_ORDEM)]
+    if [c for c, _ in pares] != CUB_ROT:
+        raise RuntimeError(f"layout do PDF do CUB mudou: {[c for c, _ in pares]}")
+    v = {cod: num_br(val) for cod, (_, val) in zip(CUB_ORDEM, pares)}
+    if not all(1500 < v[k] < 9000 for k in CUB_DESCR) or not all(v[f"{x}-A"] > v[f"{x}-N"] for x in ("R1", "R8", "R16")):
+        raise RuntimeError(f"valores do CUB fora do esperado: {v}")
+    mes_d = m.group(1)
+    return f"{mes_d}/{m.group(2)} (uso {m.group(3)[:3]}/{m.group(4)})".replace("marco", "março"), v
+
+
+def atualizar_cub_padroes(d):
+    atual = d["cub"].get("padroes", {})
+    seguinte = (HOJE.replace(day=1) + dt.timedelta(days=32)).replace(day=1)
+    for mes_uso in (seguinte, HOJE.replace(day=1)):
+        txt = cub_pdf(mes_uso)
+        lido = txt and ler_cub_padroes(txt, mes_uso)
+        if not lido:
+            continue
+        ref, v = lido
+        if ref == atual.get("ref"):
+            log.append(f"CUB por padrão: nada novo ({ref})"); return
+        d["cub"]["padroes"] = {"ref": ref, "uso": mes_uso.strftime("%Y-%m"), "fonte": "Sinduscon Grande Florianópolis (via CBIC)",
+                               "itens": [[k, CUB_DESCR[k], v[k]] for k in CUB_DESCR]}
+        log.append(f"CUB por padrão {ref}: R8-A R$ {v['R8-A']:.2f}, R16-A R$ {v['R16-A']:.2f}")
+        return
+    log.append(f"CUB por padrão: tabela nova ainda não saiu, mantendo {atual.get('ref')}")
+
+
 # ---------------------------------------------------------------- Soja (Grão Direto)
 GD = "https://www.graodireto.com.br"
 
@@ -472,7 +536,7 @@ def main():
     d = json.loads(ARQ_JSON.read_text(encoding="utf-8"))
     antes = json.dumps(d, sort_keys=True)
     fontes = (("Soja", atualizar_soja),) if so_soja else (
-        ("Banco Central", atualizar_bcb), ("FipeZap", atualizar_fipezap), ("CUB", atualizar_cub), ("Soja", atualizar_soja))
+        ("Banco Central", atualizar_bcb), ("FipeZap", atualizar_fipezap), ("CUB", atualizar_cub), ("CUB por padrão", atualizar_cub_padroes), ("Soja", atualizar_soja))
     for nome, fn in fontes:
         try:
             fn(d)

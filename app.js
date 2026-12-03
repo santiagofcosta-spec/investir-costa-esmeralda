@@ -223,6 +223,10 @@ function countUp(el,to,fmt,ms=1300){
 const kpiHTML=kp=>kp.map(([l,v,n,c])=>`<div class="kpi"><div class="lb">${l}</div><div class="v ${c||''}">${v}</div><div class="n">${n}</div></div>`).join('');
 
 /* ---------- herói ---------- */
+// nomes de mês em português -> espanhol (ex.: "novembro/2026 (uso dez/2026)")
+const MES_ES={janeiro:'enero',fevereiro:'febrero','março':'marzo',maio:'mayo',junho:'junio',julho:'julio',setembro:'septiembre',outubro:'octubre',novembro:'noviembre',dezembro:'diciembre',
+  fev:'feb',abr:'abr',mai:'may',ago:'ago',set:'sep',out:'oct',dez:'dic'};
+const mesesES=s=>String(s).replace(/[a-zç]+/g,w=>MES_ES[w]||w);
 function status(){
   const dt=D.atualizado.split('-').reverse().join('/');
   $('stamp').innerHTML=`<span class="chip ${bcbAoVivo?'live':''}">${bcbAoVivo?L('● Banco Central ao vivo','● Banco Central en vivo'):L('Banco Central: dados salvos em ','Banco Central: datos guardados el ')+dt}</span> FipeZap ${fmtMes(LASTKEY)} · CUB/SC ${fmtMes(cubFimKey)}. ${L('Imóvel sem contar o aluguel recebido.','Inmueble sin contar el alquiler recibido.')}`;
@@ -307,7 +311,7 @@ function renderWhy(){
     `</tbody><caption class="note">${L('Imóveis: só a valorização do preço, sem somar o aluguel. Poupança pela regra atual (0,5% ao mês + TR com Selic acima de 8,5%, ou 70% da Selic abaixo disso).','Inmuebles: solo la valorización del precio, sin sumar el alquiler. Poupança según la regla actual (0,5% mensual + TR con Selic arriba de 8,5%, o 70% de la Selic por debajo).')}</caption>`;
   draw('chCub',{type:'line',data:{labels:CUB.serie.map(x=>fmtCurto(x[0])),datasets:[ds('CUB/SC',CUB.serie.map(x=>x[1]),css('--c-cub'),{fill:true,backgroundColor:css('--c-cub')+'26',borderWidth:3})]},
     options:baseOpts(v=>'R$ '+v.toLocaleString('pt-BR',{maximumFractionDigits:0}),{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>brl2(c.parsed.y)}}}})});
-  $('cubRef').textContent=L(`R$/m², valores de ${CUB.padroes.ref}`,`R$/m², valores de ${CUB.padroes.ref.replace('maio','mayo')}`);
+  $('cubRef').textContent=L(`R$/m², valores de ${CUB.padroes.ref}`,`R$/m², valores de ${mesesES(CUB.padroes.ref)}`);
   const tipoES={'Casa térrea, padrão normal':'Casa de una planta, estándar normal','Prédio 8 pav., padrão normal':'Edificio 8 pisos, estándar normal','Prédio 16 pav., padrão normal':'Edificio 16 pisos, estándar normal','Casa, alto padrão':'Casa, alto estándar','Prédio 8 pav., alto padrão':'Edificio 8 pisos, alto estándar','Prédio 16 pav., alto padrão':'Edificio 16 pisos, alto estándar'};
   $('tblCubPad').innerHTML=`<thead><tr><th>${L('Padrão','Tipo')}</th><th style="text-align:left">${L('Tipo','Descripción')}</th><th>R$/m²</th></tr></thead><tbody>`+CUB.padroes.itens.map(([c,d,v])=>`<tr><td><b>${c}</b></td><td style="text-align:left">${ES?(tipoES[d]||d):d}</td><td>${brl2(v)}</td></tr>`).join('')+'</tbody>';
   $('cubCallout').innerHTML=L(`Construir um prédio alto padrão (R8-A) custa <b>${brl2(r8)}/m²</b> só de obra, sem terreno, projeto, elevador, impostos e lucro do incorporador. O m² médio vendido em Itapema é <b>${brl(it[LAST])}</b>.`,`Construir un edificio de alto estándar (R8-A) cuesta <b>${brl2(r8)}/m²</b> solo de obra, sin terreno, proyecto, ascensor, impuestos ni ganancia del desarrollador. El m² medio vendido en Itapema es <b>${brl(it[LAST])}</b>.`);
