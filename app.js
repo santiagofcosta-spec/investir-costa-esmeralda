@@ -234,7 +234,7 @@ const MES_ES={janeiro:'enero',fevereiro:'febrero','março':'marzo',maio:'mayo',j
 const mesesES=s=>String(s).replace(/[a-zç]+/g,w=>MES_ES[w]||w);
 function status(){
   const dt=D.atualizado.split('-').reverse().join('/');
-  $('stamp').innerHTML=`<span class="chip ${bcbAoVivo?'live':''}">${bcbAoVivo?L('● Banco Central ao vivo','● Banco Central en vivo'):L('Banco Central: dados salvos em ','Banco Central: datos guardados el ')+dt}</span> FipeZap ${fmtMes(LASTKEY)} · CUB/SC ${fmtMes(cubFimKey)}. ${L('Imóvel sem contar o aluguel recebido.','Inmueble sin contar el alquiler recibido.')}`;
+  $('stamp').innerHTML=`<span class="chip ${bcbAoVivo?'live':''}">${bcbAoVivo?L('● Banco Central ao vivo','● Banco Central en vivo'):L('Banco Central: dados salvos em ','Banco Central: datos guardados el ')+dt}</span> FipeZap ${fmtMes(LASTKEY)} · CUB/SC ${fmtMes(cubFimKey)} · Selic ${D.bcb.selicMeta.toLocaleString("pt-BR",{maximumFractionDigits:2})}%${(REFS.soja&&REFS.soja.hoje&&REFS.soja.hoje.v)?` · ${L('Soja','Soja')} R$ ${REFS.soja.hoje.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}/sc (Cepea ${REFS.soja.hoje.data.slice(0,5)})`:''}. ${L('Imóvel sem contar o aluguel recebido.','Inmueble sin contar el alquiler recibido.')}`;
 }
 function hero(animar=true){
   const ratio=it[LAST]/it[0];

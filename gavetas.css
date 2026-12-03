@@ -1,0 +1,51 @@
+/* Gavetas (gavetas.js): só o destaque à vista; o resto em botões que abrem e fecham. */
+.gav-fechado{display:none!important}
+
+/* topo enxuto: marca à esquerda, idioma à direita */
+.gav-topo{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 4px 22px;
+  border-bottom:1px solid var(--q-fio,rgba(197,160,89,.22));margin-bottom:34px}
+.gav-marca{font:500 11px/1.6 var(--q-sans,'Plus Jakarta Sans',system-ui,sans-serif);letter-spacing:.25em;text-transform:uppercase;color:var(--q-ouro,#C5A059)}
+.gav-topo .lang{position:relative!important;top:auto!important;right:auto!important;margin:0}
+
+/* lista de botões */
+.gav-lista{margin:56px 0 24px;border-top:1px solid var(--q-fio,rgba(197,160,89,.22))}
+.gav-item{border-bottom:1px solid var(--q-fio,rgba(197,160,89,.22))}
+.gav-btn{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:56px 1fr 40px;align-items:center;gap:8px;
+  padding:26px 8px;transition:background .7s cubic-bezier(.2,.7,.2,1)}
+.gav-btn:hover,.gav-btn:focus-visible{background:rgba(197,160,89,.05)}
+.gav-btn:focus-visible{outline:1px solid var(--q-ouro,#C5A059);outline-offset:-1px}
+.gav-n{font:500 12px var(--q-sans,'Plus Jakarta Sans',sans-serif);letter-spacing:.2em;color:var(--q-ouro,#C5A059);font-variant-numeric:tabular-nums}
+.gav-tx{display:flex;flex-direction:column;gap:6px;min-width:0}
+.gav-t{font:400 clamp(22px,2.6vw,30px)/1.15 var(--q-serif,'Cormorant Garamond',Georgia,serif);color:var(--ink,#F5F3EE)}
+.gav-s{font:400 13.5px/1.5 var(--q-sans,'Plus Jakarta Sans',sans-serif);color:var(--q-platina,#9A9AA2)}
+/* sinal de + que vira − */
+.gav-ic{position:relative;width:18px;height:18px;justify-self:end}
+.gav-ic::before,.gav-ic::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--q-ouro,#C5A059);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.gav-ic::after{transform:rotate(90deg)}
+.gav-btn[aria-expanded="true"] .gav-ic::after{transform:rotate(0)}
+.gav-btn[aria-expanded="true"] .gav-t{color:var(--q-ouro,#C5A059)}
+
+/* conteúdo aberto: entra suave e com respiro */
+.gav-lista > :not(.gav-item):not(.gav-fechado){margin-top:8px;margin-bottom:40px;animation:gav-in .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes gav-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.gav-cenas{margin-top:8px!important}
+
+/* rodapé: Área restrita e SFC Assessor lado a lado */
+.gav-rodape{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0 8px}
+.gav-rodape .sfc-area{margin:0}
+
+@media (max-width:640px){
+  .gav-btn{grid-template-columns:40px 1fr 28px;padding:22px 4px}
+  .gav-topo{padding:18px 2px 16px;margin-bottom:22px}
+  .gav-lista{margin-top:36px}
+}
+@media (prefers-reduced-motion:reduce){.gav-lista > *{animation:none!important}.gav-ic::before,.gav-ic::after,.gav-btn{transition:none}}
+
+/* impressão / PDF: tudo à vista, sem os botões */
+html.gav-tudo .gav-fechado{display:revert!important}
+html.gav-tudo .gav-fechado[hidden]{display:none!important}
+@media print{
+  .gav-fechado{display:revert!important}
+  .gav-fechado[hidden]{display:none!important}
+  .gav-btn,.gav-item,.gav-topo,.gav-rodape{display:none!important}
+}
