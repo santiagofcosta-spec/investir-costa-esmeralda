@@ -166,20 +166,34 @@ def atualizar_cub(d):
     html = baixar("https://sinduscon-fpolis.org.br/").decode("utf-8", "ignore")
     txt = sem_acento(re.sub(r"<[^>]+>", " ", html))
     txt = " ".join(txt.split())
-    m = re.search(r"residencial medio de santa catarina (?:chega a|fica em|e de|atinge|alcanca|sobe para|cai para) r\$ ?(\d\.\d{3},\d{2}) em ([a-z]+)", txt)
-    if not m or m.group(2) not in MESES:
-        log.append("CUB: texto não encontrado no site do Sinduscon, mantendo dado antigo")
-        return
-    valor, mes = num_br(m.group(1)), MESES.index(m.group(2)) + 1
-    ano = HOJE.year if mes <= HOJE.month + 1 else HOJE.year - 1
+    # a série usa o MÊS DE USO como chave (ex.: "2026-12" = dados de nov/2026, para ser usado em dez/2026)
+    # formato atual da página inicial (desde ~nov/2026): "para ser usado em: dezembro/2026 ... residencial medio r$3.195,36"
+    m = re.search(r"para ser usado em:? ([a-z]+)/(\d{4}).{0,400}?residencial medio r\$ ?(\d\.\d{3},\d{2})", txt.lower())
+    if m and m.group(1) in MESES:
+        valor, mes, ano = num_br(m.group(3)), MESES.index(m.group(1)) + 1, int(m.group(2))
+        v12 = None
+    else:   # formato antigo das notícias: "residencial médio de Santa Catarina chega a R$ X em <mês>"
+        m = re.search(r"residencial medio de santa catarina (?:chega a|fica em|e de|atinge|alcanca|sobe para|cai para) r\$ ?(\d\.\d{3},\d{2}) em ([a-z]+)", txt)
+        if not m or m.group(2) not in MESES:
+            raise RuntimeError("texto do CUB médio não encontrado no site do Sinduscon (o formato da página mudou?)")
+        valor, mes = num_br(m.group(1)), MESES.index(m.group(2)) + 1
+        ano = HOJE.year if mes <= HOJE.month + 1 else HOJE.year - 1
+        v12 = re.search(r"(\d+,\d+)% em 12 meses", txt[m.start() - 300 : m.end() + 400])
     chave = f"{ano}-{mes:02d}"
-    v12 = re.search(r"(\d+,\d+)% em 12 meses", txt[m.start() - 300 : m.end() + 400])
     serie = dict(map(tuple, d["cub"]["serie"]))
+    ant = serie.get(max(k for k in serie if k < chave)) if any(k < chave for k in serie) else None
+    if not 1500 < valor < 9000 or (ant and abs(valor / ant - 1) > 0.05):
+        raise RuntimeError(f"CUB médio {chave} R$ {valor:.2f} fora do esperado (anterior R$ {ant}); mantendo dado antigo")
     serie[chave] = valor
     d["cub"]["serie"] = [[k, serie[k]] for k in sorted(serie)]
-    if v12 and chave == max(serie):
-        d["cub"]["v12m"] = num_br(v12.group(1))
-    log.append(f"CUB {chave}: R$ {valor:.2f}")
+    if chave == max(serie):
+        a, mm = divmod(ano * 12 + mes - 1 - 12, 12)
+        k12 = f"{a}-{mm + 1:02d}"
+        if v12:
+            d["cub"]["v12m"] = num_br(v12.group(1))
+        elif k12 in serie:
+            d["cub"]["v12m"] = round((valor / serie[k12] - 1) * 100, 2)
+    log.append(f"CUB {chave}: R$ {valor:.2f} (12 meses: {d['cub']['v12m']}%)")
 
 
 # CUB/SC por padrão (R1/R8/R16, normal e alto): PDF oficial "Tabela do CUB/m²" do Sinduscon Grande Florianópolis,
