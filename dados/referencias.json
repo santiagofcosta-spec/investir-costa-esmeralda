@@ -120,11 +120,11 @@
   ]
  },
  "orlaItapema": {
-  "custo": "~R$ 60 milhões",
+  "custo": "R$ 55,5 milhões (edital)",
   "km": "4,75 km",
-  "largura": "até 60 m",
-  "txt": "Prefeitura de Itapema e Governo de SC, conforme NSC Total e Portas",
-  "atualizado": "2026-11-13",
+  "largura": "~20 m em média",
+  "txt": "Prefeitura de Itapema (edital, propostas em 22/12/2026); parecer técnico estadual e decisão da 2ª Vara Cível de Itapema, conforme Correio Braziliense, Diarinho e Visor Notícias",
+  "atualizado": "2026-12-04",
   "validadeDias": 120,
   "nome": "Obra da orla de Itapema"
  },
@@ -463,5 +463,113 @@
     "conferido": false
    }
   ]
+ },
+ "linhaTempo": {
+  "nome": "Linha do tempo das obras e projetos (Porto Belo e Itapema)",
+  "atualizado": "2026-12-04",
+  "validadeDias": 90,
+  "_sobre": "Só fatos com data e fonte. 'quando' é ano (e mês, se houver). status: feito | obra | previsto | depende. 'previsto' e 'depende' são previsões de terceiros, não garantia.",
+  "cidades": {
+   "portobelo": {
+    "nome": "Porto Belo",
+    "itens": [
+     {
+      "quando": "2023-06",
+      "status": "feito",
+      "pt": "Molhes dos rios Perequê e Perequezinho: começa a obra",
+      "es": "Escolleras de los ríos Perequê y Perequezinho: empieza la obra",
+      "det_pt": "Três molhes interligados, 805 m no total. É a base da nova orla do Balneário Perequê.",
+      "det_es": "Tres escolleras conectadas, 805 m en total. Es la base de la nueva costanera del Balneario Perequê.",
+      "fonte": "NSC Total"
+     },
+     {
+      "quando": "hoje",
+      "status": "obra",
+      "pt": "Masterplan do Perequê, em 5 etapas",
+      "es": "Masterplan del Perequê, en 5 etapas",
+      "det_pt": "Prefeitura + ACIP (construtoras de Porto Belo): nova orla e avenidas revitalizadas, prazo informado de até 36 meses.",
+      "det_es": "Municipio + ACIP (constructoras de Porto Belo): nueva costanera y avenidas renovadas, plazo informado de hasta 36 meses.",
+      "fonte": "NSC Total, MySide"
+     },
+     {
+      "quando": "hoje",
+      "status": "feito",
+      "pt": "VivaPark recebe os primeiros moradores",
+      "es": "VivaPark recibe a los primeros residentes",
+      "det_pt": "Bairro planejado às margens da BR-101, até 30 mil moradores previstos.",
+      "det_es": "Barrio planificado junto a la BR-101, hasta 30 mil residentes previstos.",
+      "fonte": "NSC Total, MySide"
+     },
+     {
+      "quando": "2027",
+      "status": "depende",
+      "pt": "Ecossistema Neymar Jr. · Porto Belo Lagos",
+      "es": "Ecosistema Neymar Jr. · Porto Belo Lagos",
+      "det_pt": "Em licenciamento. A previsão de 2027 é da empresa e depende das licenças.",
+      "det_es": "En licenciamiento. La previsión de 2027 es de la empresa y depende de las licencias.",
+      "fonte": "NSC Total, Diário do Litoral"
+     },
+     {
+      "quando": "2028",
+      "status": "previsto",
+      "pt": "Rafa Nadal Tennis Center (All Resort)",
+      "es": "Rafa Nadal Tennis Center (All Resort)",
+      "det_pt": "O campo de golfe iluminado já está pronto; o centro de tênis tem previsão para 2028.",
+      "det_es": "La cancha de golf iluminada ya está lista; el centro de tenis está previsto para 2028.",
+      "fonte": "Panrotas, InfoMoney, NSC Total"
+     }
+    ]
+   },
+   "itapema": {
+    "nome": "Itapema",
+    "itens": [
+     {
+      "quando": "2025-07",
+      "status": "obra",
+      "pt": "Nova orla da Meia Praia: 1ª fase em obra",
+      "es": "Nueva costanera de Meia Praia: 1ª fase en obra",
+      "det_pt": "Requalificação da orla da Meia Praia.",
+      "det_es": "Recalificación de la costanera de Meia Praia.",
+      "fonte": "Prefeitura de Itapema"
+     },
+     {
+      "quando": "2025-12",
+      "status": "feito",
+      "pt": "Píer Oporto abre ao público",
+      "es": "El Muelle Oporto abre al público",
+      "det_pt": "Polo de gastronomia e lazer sobre o mar, na foz do Rio Perequê, divisa com Porto Belo.",
+      "det_es": "Polo gastronómico y de ocio sobre el mar, en la desembocadura del río Perequê, límite con Porto Belo.",
+      "fonte": "NSC Total"
+     },
+     {
+      "quando": "2026-04",
+      "status": "feito",
+      "pt": "Alargamento da Meia Praia: licença ambiental de instalação",
+      "es": "Ensanche de Meia Praia: licencia ambiental de instalación",
+      "det_pt": "O IMA-SC emite a licença que libera a licitação.",
+      "det_es": "El IMA-SC emite la licencia que libera la licitación.",
+      "fonte": "NSC Total"
+     },
+     {
+      "quando": "2026-12",
+      "status": "obra",
+      "pt": "Alargamento: licitação de R$ 55,5 milhões",
+      "es": "Ensanche: licitación de R$ 55,5 millones",
+      "det_pt": "Abertura das propostas em 22/12/2026. Uma decisão judicial só permite contrato e obra depois da autorização da União (SPU).",
+      "det_es": "Apertura de propuestas el 22/12/2026. Una decisión judicial solo permite contrato y obra después de la autorización de la Unión (SPU).",
+      "fonte": "Correio Braziliense, Diarinho, Visor Notícias"
+     },
+     {
+      "quando": "2027",
+      "status": "depende",
+      "pt": "Alargamento: execução da obra",
+      "es": "Ensanche: ejecución de la obra",
+      "det_pt": "180 dias a partir da ordem de serviço, que depende da licitação e da autorização da União. A faixa deve ganhar cerca de 20 m em média, segundo o parecer técnico estadual.",
+      "det_es": "180 días desde la orden de servicio, que depende de la licitación y de la autorización de la Unión. La franja ganaría cerca de 20 m en promedio, según el dictamen técnico estatal.",
+      "fonte": "Correio Braziliense, Visor Notícias"
+     }
+    ]
+   }
+  }
  }
 }

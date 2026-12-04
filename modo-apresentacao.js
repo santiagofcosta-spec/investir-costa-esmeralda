@@ -1,6 +1,6 @@
 /* Modo apresentação + painel "terminal" dos indicadores + projeção Focus (04/12/2026).
    Usa só os dados do site (dados/dados.js, Banco Central, FipeZap, CUB, Focus): nada digitado à mão.
-   Ideias adaptadas (sem copiar) das fotos da Masterclass: 1 juro × imóvel com dado real; 2 três cenários;
+   Ideias adaptadas (sem copiar) das fotos da Masterclass (5 e 6 vêm de cidade-tempo.js): 1 juro × imóvel com dado real; 2 três cenários;
    3 rendimento do banco hoje × quando o juro cair; 4 números públicos com fonte; 7 roteiro do corretor (oculto);
    8 por que este imóvel / esta condição / agora. Toda projeção aparece como simulação ilustrativa, com premissa à vista. */
 (function(){
@@ -127,6 +127,22 @@
       ${roteiro(L('Comece pelo cenário pessimista. Se mesmo nele o imóvel fica perto do CDI, o resto é vantagem — e ainda tem o aluguel, que aqui nem entrou.','Empiece por el escenario pesimista. Si aun en él el inmueble queda cerca del CDI, lo demás es ventaja — y todavía está el alquiler, que aquí ni entró.'))}
     </section>`);
 
+  const CT = window.__cidadeTempo;
+  if(CT){
+    S_.push(() => `<section class="apr-s">
+      <div class="apr-k">${L('Por que este imóvel','Por qué este inmueble')}</div>
+      <h2>${L('Dois motores: a cidade e o juro','Dos motores: la ciudad y el interés')}</h2>
+      ${CT.motoresHTML()}
+      ${roteiro(L('Pergunte qual dos dois motores ele acha mais forte hoje. Se ele duvidar do juro, o motor da cidade continua girando; se duvidar da cidade, mostre os números do IBGE.','Pregunte cuál de los dos motores le parece más fuerte hoy. Si duda del interés, el motor de la ciudad sigue girando; si duda de la ciudad, muestre los números del IBGE.'))}
+    </section>`);
+    if(REFS.linhaTempo) S_.push(() => `<section class="apr-s apr-lt">
+      <div class="apr-k">${L('Por que agora','Por qué ahora')}</div>
+      <h2>${L('Linha do tempo da cidade','Línea de tiempo de la ciudad')}</h2>
+      ${CT.linhaBloco('apr')}
+      ${roteiro(L('Mostre primeiro o que já está pronto, depois o que está previsto. O que depende de licença ou autorização, diga que depende: o cliente confia mais em quem fala do risco.','Muestre primero lo que ya está listo, después lo previsto. Lo que depende de licencia o autorización, diga que depende: el cliente confía más en quien habla del riesgo.'))}
+    </section>`);
+  }
+
   S_.push(() => `<section class="apr-s apr-fim">
       <div class="apr-k">${L('Próximo passo','Próximo paso')}</div>
       <h2>${L('Vamos olhar a unidade certa para você','Veamos la unidad correcta para usted')}</h2>
@@ -214,6 +230,7 @@
       <div class="apr-palco">${S_.map(f => f()).join('')}</div>
       <div class="apr-nav"><button type="button" class="apr-ant" aria-label="${L('Anterior','Anterior')}">‹</button><div class="apr-prog"><i></i></div><button type="button" class="apr-prox" aria-label="${L('Próximo','Siguiente')}">›</button></div>`;
     document.body.append(ov);
+    if(window.__cidadeTempo){ const lt = ov.querySelector('.apr-lt'); if(lt) window.__cidadeTempo.ligarAbas(lt); }
     ov.querySelector('.apr-x').onclick = sair;
     ov.querySelector('.apr-ant').onclick = () => ir(atual - 1);
     ov.querySelector('.apr-prox').onclick = () => ir(atual + 1);

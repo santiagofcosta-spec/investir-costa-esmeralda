@@ -1,0 +1,56 @@
+/* Dois motores + Linha do tempo da cidade (04/12/2026) */
+.dm{display:grid;grid-template-columns:1fr 150px 1fr;gap:22px;align-items:stretch;margin-top:14px}
+.dm-m{border:1px solid rgba(197,160,89,.28);border-radius:14px;padding:22px 22px 16px;background:rgba(197,160,89,.04)}
+.dm-h{display:flex;gap:14px;align-items:center}
+.dm-h svg{width:42px;height:42px;color:#C5A059;flex:none;animation:dm-gira 18s linear infinite}
+.dm-m + .dm-c + .dm-m .dm-h svg{animation-direction:reverse}
+@keyframes dm-gira{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.dm-h svg{animation:none}}
+.dm-n{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#C5A059}
+.dm-h h3{margin:2px 0 0;font-family:var(--f-display,Georgia,serif);font-size:1.6rem;font-weight:500}
+.dm-p{margin:12px 0 10px;line-height:1.55;opacity:.9}
+.dm-l{list-style:none;margin:0;padding:0}
+.dm-l li{padding:10px 0;border-top:1px solid rgba(197,160,89,.16);line-height:1.45}
+.dm-l li small{display:block;font-size:.74rem;opacity:.62;margin-top:2px}
+.dm-l b{color:#D8B773;font-weight:600}
+.dm-c{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px}
+.dm-c span{font-family:var(--f-display,Georgia,serif);font-size:1.7rem;color:#D8B773}
+.dm-c i{display:block;width:100%;height:2px;background:linear-gradient(90deg,transparent,#C5A059 20%,#C5A059 80%,transparent);position:relative}
+.dm-c i::before,.dm-c i::after{content:"";position:absolute;top:-4px;border:5px solid transparent}
+.dm-c i::before{left:calc(50% - 22px);border-right-color:#C5A059;transform:translateX(-50%) rotate(180deg)}
+.dm-c i::after{right:calc(50% - 22px);border-left-color:#C5A059;transform:translateX(50%) rotate(180deg)}
+.dm-c small{font-size:.76rem;opacity:.7;max-width:130px}
+.dm-nota{font-size:.82rem;opacity:.72;margin:14px 0 0;line-height:1.5}
+@media (max-width:860px){.dm{grid-template-columns:1fr;gap:12px}.dm-c{flex-direction:row;gap:12px}.dm-c i{width:40px}.dm-c small{max-width:none}}
+
+.lt-tabs{display:flex;gap:8px;margin:12px 0 18px;flex-wrap:wrap}
+.lt-tab{font:inherit;font-size:.86rem;padding:8px 18px;border-radius:999px;border:1px solid rgba(197,160,89,.4);background:transparent;color:inherit;cursor:pointer}
+.lt-tab[aria-selected="true"]{background:#C5A059;color:#141416;border-color:#C5A059;font-weight:600}
+.lt{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:0;overflow-x:auto;padding-bottom:6px}
+.lt-i{display:grid;grid-template-rows:auto 26px 1fr;padding-right:16px}
+.lt-q{font-family:var(--f-display,Georgia,serif);font-size:1.25rem;color:#D8B773;padding-bottom:6px}
+.lt-p{position:relative}
+.lt-p::before{content:"";position:absolute;left:0;right:-16px;top:12px;height:1px;background:rgba(197,160,89,.45)}
+.lt-i:last-child .lt-p::before{right:30%;background:linear-gradient(90deg,rgba(197,160,89,.45),transparent)}
+.lt-p::after{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;border:2px solid #C5A059;background:#141416;box-sizing:border-box}
+.lt-feito .lt-p::after{background:#C5A059}
+.lt-obra .lt-p::after{background:radial-gradient(circle,#C5A059 0 3px,#141416 4px)}
+.lt-depende .lt-p::after{border-style:dashed;border-color:rgba(197,160,89,.7)}
+.lt-b h4{margin:6px 0 6px;font-size:.98rem;line-height:1.35;font-weight:600}
+.lt-b p{margin:0 0 8px;font-size:.84rem;line-height:1.5;opacity:.85}
+.lt-s{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#C5A059}
+.lt-depende .lt-s,.lt-previsto .lt-s{opacity:.75}
+.lt-f{font-size:.72rem;opacity:.55}
+@media (max-width:760px){
+  .lt{grid-auto-flow:row;grid-auto-columns:auto}
+  .lt-i{grid-template-columns:22px 1fr;grid-template-rows:auto auto;column-gap:12px;padding:0 0 18px}
+  .lt-q{grid-column:2;grid-row:1;padding:0}
+  .lt-p{grid-column:1;grid-row:1/3}
+  .lt-p::before{left:6px;right:auto;top:18px;bottom:-18px;width:1px;height:auto}
+  .lt-i:last-child .lt-p::before{display:none}
+  .lt-b{grid-column:2}
+}
+/* no modo apresentação (overlay escuro) */
+#aprModo .dm,#aprModo .lt{text-align:left}
+#aprModo .dm-nota{max-width:900px}
+@media print{.dm-h svg{animation:none}.lt{grid-auto-flow:row}}
