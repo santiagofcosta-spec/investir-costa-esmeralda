@@ -107,7 +107,7 @@
   }
 
   /* ---------- plano ---------- */
-  let st = {praca:'costa', perfil:'invest', diaria:150, mes:''};
+  let st = {praca:'costa', perfil:'invest', diaria:150, vista:'campanha'};
   const mesTag = () => { const d = new Date(); return String(d.getMonth() + 1).padStart(2,'0') + d.getFullYear(); };
   const link = (p, conj, c) => URL_SITE + '?' + new URLSearchParams({analise:'1', utm_source:'meta', utm_medium:'pago',
     utm_campaign:`${p.id}-${st.perfil}-${mesTag()}`, utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(st.perfil === 'private' ? {perfil:'private'} : {}), ...(c.lang === 'es' ? {lang:'es'} : {})}).toString();
@@ -161,14 +161,15 @@
     alertas.push('<b>Categoria especial.</b> Ao criar a campanha, se a Meta pedir a categoria "Habitação", aceite: ela limita idade, gênero e raio (mínimo de ~25 km) e alguns interesses. Nesse caso use o C2 (aberto) como principal.');
     if(!p.conferida) alertas.push('<b>Praça ainda não conferida bairro a bairro.</b> Aqui a geolocalização é por cidade + raio. Para pinos por bairro nobre, condomínio e clube, faça o mapeamento como nas praças de Foz, Asunción e BH.');
     box.innerHTML = `
-      <div class="mc-head"><div><div class="mc-k">Área restrita · tráfego pago</div><h2>Montar campanha</h2>
-        <p class="note">Escolha a praça, o perfil e o orçamento: sai a campanha pronta para montar no Gerenciador de Anúncios da Meta, com conjuntos, copies (números do site, com fonte) e links que já abrem a "Solicitar análise".</p></div></div>
+      <div class="mc-head"><div><div class="mc-k">Área restrita · tráfego pago</div><h2>${st.vista === 'roteiros' ? 'Roteiros de Reels e TikTok' : 'Montar campanha'}</h2>
+        ${st.vista === 'roteiros' ? '<p class="note">Escolha a praça e o perfil: saem os roteiros de vídeo curto prontos para gravar, com os números do site.</p>' : `<p class="note">Escolha a praça, o perfil e o orçamento: sai a campanha pronta para montar no Gerenciador de Anúncios da Meta, com conjuntos, copies (números do site, com fonte) e links que já abrem a "Solicitar análise".</p>`}</div></div>
       <div class="mc-form">
         <label>Praça<select id="mcPraca">${PRACAS.map(x => `<option value="${x.id}" ${x.id === st.praca ? 'selected' : ''}>${esc(x.nome)}${x.conferida ? ' ✓' : ''}</option>`).join('')}</select></label>
         <label>Perfil<select id="mcPerfil"><option value="invest" ${st.perfil === 'invest' ? 'selected' : ''}>Investidor (até R$ 3 mi)</option><option value="private" ${st.perfil === 'private' ? 'selected' : ''}>Private (R$ 3 mi+)</option></select></label>
-        <label>Orçamento por dia (R$)<input id="mcDiaria" type="number" min="30" step="10" value="${st.diaria}"></label>
+        ${st.vista === 'campanha' ? `<label>Orçamento por dia (R$)<input id="mcDiaria" type="number" min="30" step="10" value="${st.diaria}"></label>` : ''}
       </div>
-      <div class="mc-alertas">${alertas.map(a => `<p>${a}</p>`).join('')}</div>
+      <div class="seg mc-vista" role="group" aria-label="O que montar">${[['campanha','Campanha (Meta)'],['roteiros','Roteiros Reels / TikTok']].map(([k,t]) => `<button type="button" data-vista="${k}" aria-pressed="${st.vista === k}">${t}</button>`).join('')}</div>
+      ${st.vista === 'roteiros' ? '<div id="rtBox"></div>' : `<div class="mc-alertas">${alertas.map(a => `<p>${a}</p>`).join('')}</div>
       <div class="mc-bloco"><div class="mc-k">Campanha</div><div class="mc-camp">${esc(P.nomeCamp)}</div>
         <ul class="mc-lista"><li>Objetivo: <b>Cadastros (Leads)</b>, conversão no site, evento <b>Lead</b> (o formulário "Solicitar análise").</li>
         <li>Orçamento: <b>R$ ${st.diaria}/dia</b> (≈ R$ ${(st.diaria*30).toLocaleString('pt-BR')}/mês), dividido nos conjuntos abaixo.</li>
@@ -182,7 +183,11 @@
           <div class="mc-adt">${esc(c.titulo)}</div><div class="mc-adx">${esc(c.texto).replace(/\n/g, '<br>')}</div>
           <div class="mc-adf">Fonte: ${esc(c.fonte)}</div>
           <div class="mc-adb"><button type="button" class="btn ghost" data-copiar="${i}">Copiar texto</button><button type="button" class="btn ghost" data-link="${i}">Copiar link</button></div></div>`).join('')}</div></div>
-      <div class="mc-acoes"><button type="button" class="btn btn-cta" id="mcTudo">Copiar a campanha inteira</button><button type="button" class="btn" id="mcCsv">Baixar planilha dos anúncios</button><span class="note" id="mcMsg" aria-live="polite"></span></div>`;
+      <div class="mc-acoes"><button type="button" class="btn btn-cta" id="mcTudo">Copiar a campanha inteira</button><button type="button" class="btn" id="mcCsv">Baixar planilha dos anúncios</button><span class="note" id="mcMsg" aria-live="polite"></span></div>`}`;
+    box.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { st.vista = b.dataset.vista; pintar(); });
+    if(st.vista === 'roteiros'){ document.getElementById('mcPraca').onchange = e => { st.praca = e.target.value; pintar(); };
+      document.getElementById('mcPerfil').onchange = e => { st.perfil = e.target.value; pintar(); };
+      if(window.pintarRoteiros) window.pintarRoteiros(document.getElementById('rtBox'), p, st.perfil, numeros()); return; }
     const msg = t => { const m = document.getElementById('mcMsg'); if(m){ m.textContent = t; setTimeout(() => { if(m.textContent === t) m.textContent = ''; }, 2500); } };
     const copiar = t => navigator.clipboard.writeText(t).then(() => msg('Copiado.'), () => msg('Não consegui copiar: selecione e copie à mão.'));
     document.getElementById('mcPraca').onchange = e => { st.praca = e.target.value; pintar(); };
@@ -203,5 +208,5 @@
   const orig = renderCorretor;
   renderCorretor = function(){ orig(); render(); };
   renders.corretor = renderCorretor;
-  window.__campanhaGerador = {PRACAS, plano, textoPlano, csv, link, st};
+  window.__campanhaGerador = {PRACAS, plano, textoPlano, csv, link, st, numeros};
 })();
