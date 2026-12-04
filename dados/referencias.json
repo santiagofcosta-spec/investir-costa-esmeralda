@@ -428,5 +428,40 @@
     }
    }
   }
+ },
+ "internacionalPrime": {
+  "atualizado": "2026-12-04",
+  "validadeDias": 180,
+  "nome": "US$/m² prime internacional (Private Desk)",
+  "itens": [
+   {
+    "nome": "Mônaco",
+    "ref": 62500,
+    "faixa": "≈ US$ 62.500",
+    "txt": "US$ 1 milhão compra ~16 m² de imóvel prime (Knight Frank, The Wealth Report 2026, dado do 4º tri/2025)",
+    "conferido": true
+   },
+   {
+    "nome": "Miami (condomínios de luxo)",
+    "ref": 11200,
+    "faixa": "US$ 6.600 a 11.200",
+    "txt": "mediana US$ 1.040/pé² no 1º tri/2026 (Condo Black Book)",
+    "conferido": true
+   },
+   {
+    "nome": "Punta del Este (obra nova premium)",
+    "ref": 9000,
+    "faixa": "US$ 6.000 a 9.000",
+    "txt": "obra nova premium (El Cronista, 2026)",
+    "conferido": true
+   },
+   {
+    "nome": "Dubai (prime)",
+    "ref": null,
+    "faixa": "a conferir",
+    "txt": "sem fonte conferida: não aparece no comparativo até o Santiago confirmar um número com fonte",
+    "conferido": false
+   }
+  ]
  }
 }

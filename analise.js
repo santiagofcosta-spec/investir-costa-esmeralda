@@ -163,8 +163,13 @@
   });
 
   function botao(txt, ctx, cls){ const b = document.createElement('button'); b.type = 'button'; b.className = cls || 'btn btn-cta an-btn'; b.setAttribute('data-analise', ctx); b.textContent = txt; return b; }
+  // tráfego ultra high ticket vai para o ambiente separado (Private Desk)
+  if(new URLSearchParams(location.search).get('ticket') === 'ultra' && !/private-desk-trofeus/.test(location.pathname)){ location.replace('private-desk-trofeus.html' + location.search + location.hash); return; }
   function iniciar(){
     aviso();
+    const ct = document.querySelector('section.contato');
+    if(ct && !document.getElementById('pdLink')){ const a = document.createElement('a'); a.id = 'pdLink'; a.href = 'private-desk-trofeus.html'; a.className = 'pd-entrada';
+      a.textContent = L('Private Desk · ativos troféu acima de R$ 8 milhões →','Private Desk · activos trofeo de más de R$ 8 millones →'); ct.after(a); }
     const wb = document.getElementById('waBox'); if(wb) wb.before(botao(L('Solicitar análise personalizada','Solicitar análisis personalizado'), L('seção de contato','sección de contacto')));
     const aw = document.getElementById('acompWA'); if(aw) aw.after(botao(L('Solicitar análise personalizada','Solicitar análisis personalizado'), L('apresentação do consultor','presentación del consultor'), 'btn an-btn an-btn2'));
     const q = new URLSearchParams(location.search);

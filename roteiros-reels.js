@@ -12,8 +12,8 @@
   function roteiros(praca, perfil, n){
     const es = praca.idioma.includes('es') && !praca.idioma.includes('pt');
     const bil = praca.idioma.includes('es') && praca.idioma.includes('pt');
-    const priv = perfil === 'private', agro = praca.id === 'agro';
-    const base = priv ? 5e6 : 1e6;
+    const priv = perfil !== 'invest', agro = praca.id === 'agro' || praca.segmento === 'mega-agro-pecuaria';
+    const base = perfil === 'ultra' ? 20e6 : priv ? 5e6 : 1e6;
     const r0 = rendaMes(base, n.selic), r1 = n.focusSelic != null ? rendaMes(base, n.focusSelic) : null;
     const soja = (typeof REFS !== 'undefined' && REFS.soja && REFS.soja.hoje && REFS.soja.hoje.v) || null;
     const CTA = {visual:'Você olhando para a câmera, na varanda ou na orla. Texto grande na tela.', tela:'Comente ANÁLISE', fala:'Quer essa conta feita para o seu caso, com o imóvel e o valor reais? Comenta ANÁLISE ou toca no link: eu te mando a análise personalizada, sem compromisso.'};

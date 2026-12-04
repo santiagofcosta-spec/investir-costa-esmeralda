@@ -47,11 +47,24 @@
       gancho:'mineiro que já escolheu SC'}
   ];
 
+  PRACAS.push(
+    {id:'uhnw', nome:'Nichos UHNW · São Paulo e interior', idioma:['pt'], conferida:false, ultra:true,
+      quem:'Family offices, acionistas e executivos: private banking (Itaim/Faria Lima), condomínios horizontais de luxo, golfe, haras e marinas.',
+      locais:[['Itaim Bibi / Faria Lima, São Paulo (SP) · private banking',-23.5845,-46.68,2],['Jardins, São Paulo (SP)',-23.5667,-46.665,2],['Porto Feliz (SP) · condomínios de golfe e haras',-23.2147,-47.5238,8],
+              ['Itu (SP) · condomínios horizontais e hípica',-23.2642,-47.2992,8],['Angra dos Reis (RJ) · marinas',-23.0067,-44.3181,10]],
+      gancho:'quem já tem tudo e coleciona o que não se repete'},
+    {id:'megaagro', nome:'Mega-agro e grande pecuária (MT, MS, GO, BA, PR, Paraguai)', idioma:['pt','es'], conferida:false, ultra:true, segmento:'mega-agro-pecuaria',
+      quem:'Grandes produtores (lavoura e pecuária) e famílias do agro: diversificação do excedente, solidez patrimonial e base familiar no litoral.',
+      locais:[['Sorriso (MT)',-12.5425,-55.7211,30],['Rondonópolis (MT)',-16.4673,-54.6372,25],['Campo Grande (MS)',-20.4697,-54.6201,20],['Dourados (MS)',-22.2231,-54.812,25],
+              ['Rio Verde (GO)',-17.7923,-50.9192,25],['Luís Eduardo Magalhães (BA)',-12.0961,-45.7866,25],['Cascavel (PR)',-24.9555,-53.4552,20],['Santa Rita (PY)',-25.7917,-55.0858,25]],
+      gancho:'quem converte safra em patrimônio'});
+
   /* ---------- interesses (nomes como aparecem na Meta; ela muda a lista: confira na hora de montar) ---------- */
   const INTERESSES = {
     invest: ['Investimento imobiliário','Imóveis','Investimentos','Mercado financeiro','Planejamento financeiro','Viagens de praia'],
     private: ['Iate','Golfe','Hipismo','Aviação executiva','Vinho','Viagens de luxo','Porsche','Rolex'],
     agro: ['Agronegócio','Agricultura','Soja','Máquinas agrícolas','Pecuária'],
+    ultra: ['Family office','Private banking','Iate','Golfe','Hipismo','Aviação executiva','Arte contemporânea','Relógios de luxo'],
     comportamentos: ['Viajantes frequentes','Viajantes internacionais frequentes','Administradores de páginas de negócios']
   };
 
@@ -67,7 +80,28 @@
   }
 
   /* ---------- copies ---------- */
+  function copiesUltra(p, n){
+    const usd = (D.bcb.series.usd || []).filter(x => x != null).at(-1) || 5.5, mon = ((REFS.internacionalPrime || {}).itens || []).find(x => /M[oô]naco/.test(x.nome) && x.conferido);
+    const u45 = Math.round(45000 / usd / 100) * 100, agro = p.segmento === 'mega-agro-pecuaria';
+    const cta = 'Solicite o dossiê confidencial', ctaES = 'Solicite el dossier confidencial';
+    const PT = agro ? [
+      {g:'escassez', v:1, titulo:'O excedente da safra, convertido em patrimônio que não se replica', texto:`Uma fração do excedente da operação, não do capital de giro, alocada em residência de primeira linha frente mar na Costa Esmeralda. Diversificação fora do clima, da commodity e da logística, e uma base para a família fora do calendário de safra.\n\n${cta}.`, fonte:'tese patrimonial; simulador no Private Desk com premissas editáveis'},
+      {g:'retorno', v:1, titulo:'Quanto do seu excedente cabe em um ativo troféu?', texto:`No Private Desk, informe hectares ou cabeças, margem e a fatia do excedente: o estudo mostra o percentual comprometido, os ciclos para quitar e o ativo em dólar e em sacas.\n\n${cta}.`, fonte:'Simulador mega-agro e grande pecuária (ilustrativo)'},
+      {g:'oportunidade', v:1, titulo:'Aquisição no calendário da colheita', texto:`Ativos de R$ 8 a 50 milhões com pagamento atrelado aos ciclos de safra, sem descapitalizar a fazenda. Estudo reservado, com câmbio e preço da saca atualizados.\n\n${cta}.`, fonte:'condição de pagamento em safra: confirmar por empreendimento'}
+    ] : [
+      {g:'escassez', v:1, titulo:'Primeira linha não se fabrica.', texto:`Entre Porto Belo e Balneário Camboriú, a faixa de frente mar tem extensão fixa. Residências de uma por andar, vista definitiva e assinatura arquitetônica: ativos de coleção, com público próprio na revenda.\n\n${cta}.`, fonte:'escassez estrutural (geografia). Atributos: só os que constam do memorial do ativo apresentado.'},
+      {g:'oportunidade', v:1, titulo:`R$ 45 mil/m² = US$ ${u45.toLocaleString('pt-BR')}/m²`, texto:`Em moeda forte, a primeira linha do litoral catarinense está a uma fração das praças globais de frente mar${mon ? `: em Mônaco, US$ 1 milhão compra cerca de 16 m²` : ''}. Diversificação patrimonial em ativo físico, precificado em reais.\n\n${cta}.`, fonte:`Banco Central (dólar)${mon ? ' e Knight Frank, The Wealth Report 2026' : ''}`},
+      {g:'retorno', v:1, titulo:'Patrimônio para atravessar gerações', texto:`Estudo sucessório reservado: pessoa física ou holding familiar, ITCMD, inventário e governança, aplicados a um ativo troféu de R$ 10 a 50 milhões.\n\n${cta}.`, fonte:'simulação ilustrativa; decisão com contador e advogado'}
+    ];
+    const ES = [
+      {g:'escassez', v:1, titulo:'La primera línea no se fabrica.', texto:`Entre Porto Belo y Balneário Camboriú (Brasil), el frente al mar tiene extensión fija. Residencias de una por piso, vista definitiva y firma arquitectónica: activos de colección.\n\n${ctaES}.`, fonte:'escasez estructural'},
+      {g:'oportunidade', v:1, titulo:`R$ 45 mil/m² = US$ ${u45.toLocaleString('es-PY')}/m²`, texto:`En moneda fuerte, la primera línea del litoral de Santa Catarina está a una fracción de las plazas globales frente al mar. Diversificación patrimonial en activo físico.\n\n${ctaES}.`, fonte:'Banco Central de Brasil (dólar)'}
+    ];
+    return [...(p.idioma.includes('pt') ? PT.map(c => ({...c, lang:'pt'})) : []), ...(p.idioma.includes('es') ? ES.map(c => ({...c, lang:'es'})) : [])];
+  }
+
   function copies(p, perfil, n){
+    if(perfil === 'ultra') return copiesUltra(p, n);
     const priv = perfil === 'private', agro = p.id === 'agro';
     const cta = 'Solicite sua análise personalizada', ctaES = 'Solicite su análisis personalizado';
     const PT = [
@@ -109,13 +143,16 @@
   /* ---------- plano ---------- */
   let st = {praca:'costa', perfil:'invest', diaria:150, vista:'campanha'};
   const mesTag = () => { const d = new Date(); return String(d.getMonth() + 1).padStart(2,'0') + d.getFullYear(); };
-  const link = (p, conj, c) => URL_SITE + '?' + new URLSearchParams({analise:'1', utm_source:'meta', utm_medium:'pago',
+  const link = (p, conj, c) => st.perfil === 'ultra'
+    ? URL_SITE + 'private-desk-trofeus.html?' + new URLSearchParams({perfil:'private', ticket:'ultra', utm_source:'meta', utm_medium:'pago', utm_campaign: p.segmento ? 'private-desk-' + p.segmento : 'private-desk',
+        utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(p.segmento ? {segmento:p.segmento} : {})}).toString() + '#desk'
+    : URL_SITE + '?' + new URLSearchParams({analise:'1', utm_source:'meta', utm_medium:'pago',
     utm_campaign:`${p.id}-${st.perfil}-${mesTag()}`, utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(st.perfil === 'private' ? {perfil:'private'} : {}), ...(c.lang === 'es' ? {lang:'es'} : {})}).toString();
 
   function conjuntos(p){
-    const priv = st.perfil === 'private', agro = p.id === 'agro';
-    const ints = [...(agro ? INTERESSES.agro : []), ...(priv ? INTERESSES.private : INTERESSES.invest)];
-    const idade = priv ? '40 a 65+' : '32 a 65+';
+    const priv = st.perfil !== 'invest', ultra = st.perfil === 'ultra', agro = p.id === 'agro' || p.segmento === 'mega-agro-pecuaria';
+    const ints = [...(agro ? INTERESSES.agro : []), ...(ultra ? INTERESSES.ultra : priv ? INTERESSES.private : INTERESSES.invest)];
+    const idade = ultra ? '45 a 65+' : priv ? '40 a 65+' : '32 a 65+';
     return [
       {id:'c1', nome:'C1 · Frio · região + interesses', pct:35, quem:`Pessoas que moram nos locais da praça, ${idade} anos, com pelo menos um destes interesses: ${ints.join(', ')}. Comportamento: ${INTERESSES.comportamentos.slice(0, 2).join(', ')}.`,
         obs:'Público principal. Se ficar menor que ~200 mil pessoas, aumente o raio.'},
@@ -132,7 +169,7 @@
     const p = PRACAS.find(x => x.id === st.praca), n = numeros(), cs = conjuntos(p), cps = copies(p, st.perfil, n);
     const cfg = window.RASTREIO_CONFIG || {}, pixel = /^\d{8,20}$/.test(String(cfg.metaPixel || ''));
     const creci = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.creci) || '';
-    const nomeCamp = `SFC | ${p.nome} | ${st.perfil === 'private' ? 'Private R$3mi+' : 'Investidor'} | Leads | ${mesTag().slice(0,2)}/${mesTag().slice(2)}`;
+    const nomeCamp = `SFC | ${p.nome} | ${({invest:'Investidor', private:'Private R$3mi+', ultra:'Private Desk R$8mi+'})[st.perfil]} | Leads | ${mesTag().slice(0,2)}/${mesTag().slice(2)}`;
     const mapaConj = {oportunidade:['c1','c2','c3'], escassez:['c4','c1'], retorno:['c4','c2','c3']};
     return {p, n, cs, cps, pixel, creci, nomeCamp, mapaConj};
   }
@@ -165,7 +202,7 @@
         ${st.vista === 'roteiros' ? '<p class="note">Escolha a praça e o perfil: saem os roteiros de vídeo curto prontos para gravar, com os números do site.</p>' : `<p class="note">Escolha a praça, o perfil e o orçamento: sai a campanha pronta para montar no Gerenciador de Anúncios da Meta, com conjuntos, copies (números do site, com fonte) e links que já abrem a "Solicitar análise".</p>`}</div></div>
       <div class="mc-form">
         <label>Praça<select id="mcPraca">${PRACAS.map(x => `<option value="${x.id}" ${x.id === st.praca ? 'selected' : ''}>${esc(x.nome)}${x.conferida ? ' ✓' : ''}</option>`).join('')}</select></label>
-        <label>Perfil<select id="mcPerfil"><option value="invest" ${st.perfil === 'invest' ? 'selected' : ''}>Investidor (até R$ 3 mi)</option><option value="private" ${st.perfil === 'private' ? 'selected' : ''}>Private (R$ 3 mi+)</option></select></label>
+        <label>Perfil<select id="mcPerfil"><option value="invest" ${st.perfil === 'invest' ? 'selected' : ''}>Investidor (até R$ 3 mi)</option><option value="private" ${st.perfil === 'private' ? 'selected' : ''}>Private (R$ 3 a 8 mi)</option><option value="ultra" ${st.perfil === 'ultra' ? 'selected' : ''}>Private Desk · ultra (R$ 8 mi+)</option></select></label>
         ${st.vista === 'campanha' ? `<label>Orçamento por dia (R$)<input id="mcDiaria" type="number" min="30" step="10" value="${st.diaria}"></label>` : ''}
       </div>
       <div class="seg mc-vista" role="group" aria-label="O que montar">${[['campanha','Campanha (Meta)'],['roteiros','Roteiros Reels / TikTok']].map(([k,t]) => `<button type="button" data-vista="${k}" aria-pressed="${st.vista === k}">${t}</button>`).join('')}</div>
