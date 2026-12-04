@@ -72,6 +72,8 @@ def atualizar_focus(d):
     if not linhas:
         raise RuntimeError("Focus sem dados")
     ultima = max(l["Data"] for l in linhas)
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(ultima)):
+        raise RuntimeError(f"Focus: data fora do formato: {ultima!r}")
     out = {"data": ultima, "fonte": "Boletim Focus · Banco Central (mediana do mercado)", "selic": {}, "ipca": {}}
     for l in linhas:
         if l["Data"] != ultima:

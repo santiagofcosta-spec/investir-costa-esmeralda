@@ -7,8 +7,8 @@
   if(typeof D === 'undefined' || !D.bcb) return;
   const F = D.focus || null;
   const nf = (v,d=2) => Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
-  const dataBR = iso => iso ? iso.split('-').reverse().join('/') : '';
-  const anosFocus = F ? Object.keys(F.selic).sort() : [];
+  const dataBR = iso => /^\d{4}-\d{2}-\d{2}$/.test(String(iso)) ? iso.split('-').reverse().join('/') : '';
+  const anosFocus = F ? Object.keys(F.selic).filter(a => /^\d{4}$/.test(a) && isFinite(F.selic[a])).sort() : [];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
   /* ---------------- painel terminal (Índices) ---------------- */
