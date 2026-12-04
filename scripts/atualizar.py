@@ -59,6 +59,37 @@ def sem_acento(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
 
 
+# ---------------------------------------------------------------- Boletim Focus (expectativa do mercado, Banco Central)
+FOCUS_URL = ("https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais"
+             "?$top=40&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana,numeroRespondentes"
+             "&$filter=(Indicador%20eq%20'Selic'%20or%20Indicador%20eq%20'IPCA')%20and%20baseCalculo%20eq%200")
+
+
+def atualizar_focus(d):
+    """Mediana do mercado para a Selic e o IPCA de fim de ano (este ano e os próximos), da última pesquisa Focus.
+    Só informativo nos cenários: nenhuma conta do site muda por causa disso."""
+    linhas = json.loads(baixar(FOCUS_URL, timeout=40))["value"]
+    if not linhas:
+        raise RuntimeError("Focus sem dados")
+    ultima = max(l["Data"] for l in linhas)
+    out = {"data": ultima, "fonte": "Boletim Focus · Banco Central (mediana do mercado)", "selic": {}, "ipca": {}}
+    for l in linhas:
+        if l["Data"] != ultima:
+            continue
+        ano, v = str(l["DataReferencia"]), float(l["Mediana"])
+        if not ano.isdigit() or int(ano) < HOJE.year:
+            continue
+        chave = "selic" if l["Indicador"] == "Selic" else "ipca"
+        lim = (2, 30) if chave == "selic" else (-2, 20)   # trava contra número absurdo
+        if not lim[0] <= v <= lim[1]:
+            raise RuntimeError(f"Focus {chave} {ano} fora da faixa: {v}")
+        out[chave][ano] = round(v, 2)
+    if len(out["selic"]) < 2:
+        raise RuntimeError("Focus: menos de 2 anos de Selic")
+    d["focus"] = out
+    log.append(f"Focus: pesquisa de {ultima} · Selic " + " · ".join(f"{a}: {v}%" for a, v in sorted(out['selic'].items())))
+
+
 # ---------------------------------------------------------------- Banco Central
 def atualizar_bcb(d):
     series = {"selic": 4189, "cdi": 4391, "ipca": 433, "igpm": 189, "incc": 192, "ivgr": 21340, "usd": 3698}
@@ -562,7 +593,7 @@ def main():
     d = json.loads(ARQ_JSON.read_text(encoding="utf-8"))
     antes = json.dumps(d, sort_keys=True)
     fontes = (("Soja", atualizar_soja),) if so_soja else (
-        ("Banco Central", atualizar_bcb), ("FipeZap", atualizar_fipezap), ("CUB", atualizar_cub), ("CUB por padrão", atualizar_cub_padroes), ("Soja", atualizar_soja))
+        ("Banco Central", atualizar_bcb), ("FipeZap", atualizar_fipezap), ("CUB", atualizar_cub), ("CUB por padrão", atualizar_cub_padroes), ("Focus", atualizar_focus), ("Soja", atualizar_soja))
     for nome, fn in fontes:
         try:
             fn(d)
