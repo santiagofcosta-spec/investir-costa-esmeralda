@@ -19,6 +19,9 @@ h3{font-size:22px;line-height:1.2}
 .pd-sep{width:28px;height:1px;background:var(--ln2)}
 .pd-link{margin-left:auto;background:none;border:1px solid var(--ln2);color:var(--tx);font:600 10.5px var(--sa);letter-spacing:.18em;text-transform:uppercase;padding:11px 16px;cursor:pointer;transition:border-color .4s}
 .pd-link:hover{border-color:var(--au)}
+.pd-lang{margin-left:auto;font:500 11px var(--sa);letter-spacing:.14em;text-transform:uppercase;color:var(--pl);text-decoration:none;padding:11px 4px}
+.pd-lang:hover{color:var(--au2)}
+.pd-lang+.pd-link{margin-left:8px}
 .pd-hero{padding:clamp(60px,12vh,140px) 0 50px}
 .pd-lead{font-size:clamp(16px,1.5vw,19px);max-width:60ch;color:var(--tx2)}
 .pd-tick{display:grid;grid-template-columns:repeat(4,1fr);margin-top:46px;border-top:1px solid var(--ln2);border-bottom:1px solid var(--ln)}

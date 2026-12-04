@@ -145,7 +145,7 @@
   const mesTag = () => { const d = new Date(); return String(d.getMonth() + 1).padStart(2,'0') + d.getFullYear(); };
   const link = (p, conj, c) => st.perfil === 'ultra'
     ? URL_SITE + 'private-desk-trofeus.html?' + new URLSearchParams({perfil:'private', ticket:'ultra', utm_source:'meta', utm_medium:'pago', utm_campaign: p.segmento ? 'private-desk-' + p.segmento : 'private-desk',
-        utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(p.segmento ? {segmento:p.segmento} : {})}).toString() + '#desk'
+        utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(p.segmento ? {segmento:p.segmento} : {}), ...(c.lang === 'es' ? {lang:'es'} : {})}).toString() + '#desk'
     : URL_SITE + '?' + new URLSearchParams({analise:'1', utm_source:'meta', utm_medium:'pago',
     utm_campaign:`${p.id}-${st.perfil}-${mesTag()}`, utm_content:`${conj}-${c.g}-v${c.v}${c.lang === 'es' ? '-es' : ''}`, praca:p.id, ...(st.perfil === 'private' ? {perfil:'private'} : {}), ...(c.lang === 'es' ? {lang:'es'} : {})}).toString();
 
