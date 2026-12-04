@@ -5,7 +5,7 @@
      para saber de qual anúncio/praça o lead veio.
    - Pixel da Meta e Google: só se configurados em rastreio-config.js E aceitos no aviso de cookies.
      Eventos sem dado pessoal: PageView, ViewContent, Contact (clique no WhatsApp) e Lead (análise enviada).
-   - Abre sozinho com ?analise=1 ou #analise (link de destino dos anúncios). ?perfil=private pré-seleciona R$ 3 mi+. */
+   - Abre sozinho com ?analise=1 ou #analise (link de destino dos anúncios). ?perfil=private pré-seleciona acima de R$ 8 mi. */
 (function(){
   const ES = new URLSearchParams(location.search).get('lang') === 'es';
   const L = (pt, es) => ES ? es : pt;
@@ -85,7 +85,7 @@
   function montar(){
     dlg = document.createElement('div'); dlg.id = 'analiseDlg'; dlg.className = 'an-ov'; dlg.hidden = true;
     dlg.setAttribute('role','dialog'); dlg.setAttribute('aria-modal','true'); dlg.setAttribute('aria-labelledby','anTit');
-    const pre = origem.perfil === 'private' ? '3a8' : '';
+    const pre = origem.perfil === 'private' ? '8mais' : '';   // Private Desk = R$ 8 mi+ (04/12/2026)
     dlg.innerHTML = `<div class="an-box">
       <button type="button" class="an-x" aria-label="${L('Fechar','Cerrar')}">×</button>
       <div class="an-passo" data-p="1">
