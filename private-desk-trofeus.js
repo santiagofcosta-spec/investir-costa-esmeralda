@@ -286,7 +286,7 @@
     const est = Object.entries(rastro).filter(([k]) => mexeu.has(k)).map(([k, t]) => `• ${NOMES[k]}: ${t}`);
     const msg = [T('Private Desk · pedido de dossiê confidencial', 'Private Desk · pedido de dossier confidencial'), '', `${T('Nome','Nombre')}: ${v('nome')}`, `WhatsApp: ${fone}`, `Perfil: ${rot('perfil')}`, `${T('Alocação','Asignación')}: ${rot('faixa')}`, `${T('Preferência','Preferencia')}: ${rot('pref')}`,
       ...(est.length ? ['', T('Estudos simulados:', 'Estudios simulados:'), ...est] : []), '', `(${T('origem','origen')}: ${origem || T('Private Desk, acesso direto', 'Private Desk, acceso directo')}${ES ? ' · ES' : ''})`].join('\n');
-    if(window.eventoSite) window.eventoSite('lead', {content_name: 'private-desk', faixa: v('faixa'), perfil: v('perfil')});
+    if(window.eventoSite) window.eventoSite('lead', {content_name: 'private-desk'});   // sem faixa nem perfil: dado patrimonial não vai para Meta/Google
     window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     f.innerHTML = `<div class="pd-ok"><div class="pd-k">${T('Pedido registrado', 'Pedido registrado')}</div><h3>${T('Sua mensagem abriu no WhatsApp.', 'Su mensaje se abrió en WhatsApp.')}</h3><p>${T('Basta enviar. O dossiê segue em até um dia útil.', 'Solo tiene que enviarlo. El dossier llega en hasta un día hábil.')}</p><a class="pd-cta" href="https://wa.me/${WA}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">${T('Abrir o WhatsApp', 'Abrir WhatsApp')}</a></div>`;
   }

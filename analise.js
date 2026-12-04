@@ -52,12 +52,13 @@
     }
   }
   const META_EV = {view:'ViewContent', contato:'Contact', lead:'Lead'}, G_EV = {view:'view_item', contato:'contact', lead:'generate_lead'};
-  // dados do evento: nunca nome/telefone; só categoria, faixa e origem
+  // dados do evento: nunca nome/telefone nem faixa de valor (patrimônio); só categoria e origem
   function evento(tipo, dados = {}){
     const d = Object.assign({origem: origemTxt().slice(0, 100)}, dados);
     try{ if(ligado && PIXEL && window.fbq) fbq('track', META_EV[tipo] || tipo, d); }catch{}
     try{ if(ligado && GTAG && window.gtag) gtag('event', G_EV[tipo] || tipo, d); }catch{}
-    try{ (window.dataLayer = window.dataLayer || []).push({event: 'sfc_' + tipo, ...d}); }catch{}
+    // dataLayer (Google Tag Manager) só depois do aceite, como o Pixel
+    try{ if(ligado) (window.dataLayer = window.dataLayer || []).push({event: 'sfc_' + tipo, ...d}); }catch{}
   }
   window.eventoSite = evento;
 
@@ -136,7 +137,7 @@
       '', `(${L('origem','origen')}: ${origemTxt()})`
     ].filter(x => x !== null);
     const url = `https://wa.me/${ctt.whatsapp}?text=${encodeURIComponent(linhas.join('\n'))}`;
-    evento('lead', {objetivo: v('obj'), faixa: v('faixa'), prazo: v('prazo') || 'nd', content_name: 'analise-personalizada'});
+    evento('lead', {objetivo: v('obj'), prazo: v('prazo') || 'nd', content_name: 'analise-personalizada'});   // sem faixa de valor: dado financeiro não vai para Meta/Google
     dlg.querySelector('#anWaDe').href = url;
     dlg.querySelector('[data-p="1"]').hidden = true; dlg.querySelector('[data-p="2"]').hidden = false;
     window.open(url, '_blank', 'noopener');
