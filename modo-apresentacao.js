@@ -132,7 +132,8 @@
       <h2>${L('Vamos olhar a unidade certa para você','Veamos la unidad correcta para usted')}</h2>
       <p>${L('Os números desta apresentação vêm de fontes públicas e se atualizam sozinhos. As projeções são simulações ilustrativas, não promessa de rentabilidade.','Los números de esta presentación vienen de fuentes públicas y se actualizan solos. Las proyecciones son simulaciones ilustrativas, no promesa de rentabilidad.')}</p>
       <div class="apr-acts">
-        <button type="button" class="apr-cta" id="aprResumo">${L('Gerar resumo desta apresentação (PDF)','Generar resumen de esta presentación (PDF)')}</button>
+        <button type="button" class="apr-cta" data-analise="${L('modo apresentação','modo presentación')}">${L('Solicitar análise do meu caso','Solicitar análisis de mi caso')}</button>
+        <button type="button" class="apr-cta apr-cta2" id="aprResumo">${L('Gerar resumo desta apresentação (PDF)','Generar resumen de esta presentación (PDF)')}</button>
         <a class="apr-cta apr-cta2" id="aprWa" target="_blank" rel="noopener" href="#">WhatsApp ${esc(CONTATO.whatsappTxt)}</a>
       </div>
       <div class="apr-ass">${esc(CONTATO.nome)}${CONTATO.creci ? ' · CRECI ' + esc(CONTATO.creci) : ''}</div>
