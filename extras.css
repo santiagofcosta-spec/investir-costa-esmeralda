@@ -242,3 +242,10 @@ html.an-aberto,html.an-aberto body{overflow:hidden!important}
 .tp-esp{height:45vh}
 .pd-entrada{display:block;margin:18px 0 0;font:600 11px var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:var(--q-ouro,#C5A059);text-decoration:none;border-top:1px solid var(--q-fio,rgba(197,160,89,.22));padding-top:16px}
 .pd-entrada:hover{color:var(--q-ouro-h,#D8B773)}
+
+/* Resumo para o cliente: escolher qual simulação enviar (05/12/2026) */
+.res-esc{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.res-esc [data-r][aria-pressed="true"]{border-color:var(--gold,#D4AF37);color:var(--gold-ink,#D4AF37);background:rgba(212,175,55,.14)}
+.res-esc [data-r][aria-pressed="true"]::before{content:"✓ "}
+@media print{.res-esc{display:none}}
+@media (max-width:600px){.res-esc{width:100%;justify-content:stretch}.res-esc .btn-util{flex:1 1 40%;justify-content:center}}

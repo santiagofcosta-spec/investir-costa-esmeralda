@@ -395,37 +395,14 @@ function presets(){
   return P;
 }
 const nomeAlt=(k,p)=>({imovel:L('Imóvel','Inmueble'),cdb:`CDB ${Math.round(p.pctCdi*100)}% ${L('do CDI','del CDI')}`,ipca:`${L('Tesouro','Tesoro')} IPCA+ ${p1(p.spread*100)}`,poup:L('Poupança','Caja de ahorro')})[k];
-function renderSim(){
-  const p=premissas(), r=simular(p), f=r.fim, T=tir(r.fluxos), inv=f.investido, roi=f.imovel/inv-1;
-  const alts=[['imovel','--c-itapema'],['cdb','--c-cdi'],['ipca','--c-floripa'],['poup','--c-poup']].map(([k,c])=>({k,c,n:nomeAlt(k,p),v:f[k]}));
-  const bruto1=p.modo==='temporada'?rendaAno1(p):p.modo==='nenhum'?0:p.aluguel*12;
-  const best=alts.slice(1).reduce((a,b)=>b.v>a.v?b:a), ganha=f.imovel>=best.v, be=empate(p), yb=bruto1/p.valor;
-  if(p.modo==='temporada'){ const alta=p.dA*p.oA*DIAS_MES, baixa=p.dB*p.oB*DIAS_MES;
-    $('tempResumo').textContent=L(`Receita bruta: ${brl(alta)}/mês na alta e ${brl(baixa)}/mês no resto do ano. Total no 1º ano: ${brl(bruto1)} (média ${brl(bruto1/12)}/mês).`,`Ingreso bruto: ${brl(alta)}/mes en temporada alta y ${brl(baixa)}/mes el resto del año. Total del 1er año: ${brl(bruto1)} (promedio ${brl(bruto1/12)}/mes).`); }
-  const noi=r.ano1.aluguel-r.ano1.adm-r.ano1.desp, cf1=r.fluxos.slice(1,13).reduce((a,b)=>a+b,0);
-  const beTxt=isFinite(be)?L(`O imóvel empata com o CDB se valorizar <b>${pct(be,1)} ao ano</b>. Itapema fez ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} ao ano desde 2020.`,`El inmueble empata con el CDB si se valoriza <b>${pct(be,1)} al año</b>. Itapema hizo ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} anual desde 2020.`):(be<0?L('O imóvel supera o CDB mesmo sem valorização.','El inmueble supera al CDB incluso sin valorización.'):L('Nem com 30% ao ano de valorização o imóvel supera o CDB neste cenário.','Ni con 30% anual de valorización el inmueble supera al CDB en este escenario.'));
-  $('verdict').className='verdict '+(ganha?'good':'bad');
-  $('verdict').innerHTML=(ganha?L(`<b>Em ${p.anos} anos o imóvel rende mais: ${brl(f.imovel)} contra ${brl(best.v)} em ${best.n}.</b>`,`<b>En ${p.anos} años el inmueble rinde más: ${brl(f.imovel)} contra ${brl(best.v)} en ${best.n}.</b>`):L(`<b>Em ${p.anos} anos ${best.n} rende mais: ${brl(best.v)} contra ${brl(f.imovel)} no imóvel.</b>`,`<b>En ${p.anos} años ${best.n} rinde más: ${brl(best.v)} contra ${brl(f.imovel)} en el inmueble.</b>`))+`<span>${beTxt}</span>`;
-  $('kpis').innerHTML=kpiHTML([[L('TIR do imóvel','TIR del inmueble'),isFinite(T)?pct(T):'—',L('retorno anual do seu dinheiro','retorno anual de su dinero')],['ROI total',pct(roi,1),L(`lucro de ${brl(f.imovel-inv)}`,`ganancia de ${brl(f.imovel-inv)}`)],[L('Desembolso total','Desembolso total'),brl(inv),L(`${brl(r.C0)} na compra + ${brl(r.aportes)} em aportes`,`${brl(r.C0)} en la compra + ${brl(r.aportes)} en aportes`)],
-    [L('Yield bruto','Rentabilidad bruta'),pct(yb),L('aluguel anual ÷ valor','alquiler anual ÷ valor')],[L('Cap rate líquido','Cap rate neto'),pct(noi/p.valor),L('após ocupação, adm. e despesas','tras ocupación, adm. y gastos')],[L('Imóvel na venda','Inmueble en la venta'),brl(f.vI),L(`${pct(p.valoriz,1)} ao ano por ${p.anos} anos`,`${pct(p.valoriz,1)} anual por ${p.anos} años`)]]);
-  renderVantagemCDI(p,f); renderTicket(p.valor);
-  $('tblComp').innerHTML=`<thead><tr><th>${L('Alternativa','Alternativa')}</th><th>${L('Patrimônio final','Patrimonio final')}</th><th>${L('Lucro','Ganancia')}</th><th>${L('Retorno total','Retorno total')}</th><th>${L('Equivalente ao ano','Equivalente anual')}</th></tr></thead><tbody>`+
-    alts.slice().sort((a,b)=>b.v-a.v).map(a=>{const l=a.v-inv, eq=a.k==='imovel'?T:tir(fluxAlt(r,a.v)); return `<tr><td><span class="dot" style="background:var(${a.c})"></span>${a.n}</td><td>${brl(a.v)}</td><td class="${l>=0?'pos':'neg'}">${brl(l)}</td><td>${pct(a.v/inv-1,1)}</td><td>${isFinite(eq)?pct(eq):'—'}</td></tr>`;}).join('')+'</tbody>';
-  const hs=[5,10,15,20,25];
-  $('tblGanho').innerHTML=`<thead><tr><th>${L('Vendendo em','Vendiendo en')}</th><th>${L('Lucro na venda','Ganancia en la venta')}</th><th>${L('Parte tributada','Parte gravada')}</th><th>${L('IR com a regra atual','Impuesto con la regla actual')}</th><th>${L('Se fosse 15% cheio','Si fuera 15% pleno')}</th><th>${L('Economia','Ahorro')}</th></tr></thead><tbody>`+
-    hs.map(a=>{const rr=simular({...p,anos:a,isento:false}), g=rr.fim.ganho, cheio=g.ganho*0.15; return `<tr${a===p.anos?' class="sel"':''}><td>${a} ${L('anos','años')}</td><td>${brl(g.ganho)}</td><td>${pct(fatorReducao(a*12),0)}</td><td>${brl(g.ir)}</td><td>${brl(cheio)}</td><td class="pos">${brl(cheio-g.ir)}</td></tr>`;}).join('')+
-    `</tbody><caption class="note">${p.isento?L('<b>Marcado: reinvestimento em até 180 dias.</b> Nesse caso o IR sobre o ganho é zero (Lei 11.196/2005, art. 39). ','<b>Marcado: reinversión dentro de 180 días.</b> En ese caso el impuesto sobre la ganancia es cero (Ley 11.196/2005, art. 39). '):''}${L('Fator de redução = 1 ÷ 1,0035 elevado ao número de meses com o imóvel. Lucro = venda menos corretagem, preço pago e custos de compra.','Factor de reducción = 1 ÷ 1,0035 elevado al número de meses con el inmueble. Ganancia = venta menos comisión, precio pagado y costos de compra.')}</caption>`;
-  const vs=[-4,-2,0,2,4].map(d=>Math.round((p.valoriz+d/100)*1000)/1000);
-  let h=`<thead><tr><th>${L('Valorização a.a.','Valorización anual')}</th>${hs.map(a=>`<th>${a} ${L('anos','años')}</th>`).join('')}</tr></thead><tbody>`;
-  for(const vv of vs){ h+=`<tr><td>${pct(vv,1)}</td>`; for(const a of hs){const rr=simular({...p,valoriz:vv,anos:a}), t=tir(rr.fluxos), c=tir(fluxAlt(rr,rr.fim.cdb)); h+=`<td class="${t>=c?'hit':'miss'}${vv===Math.round(p.valoriz*1000)/1000&&a===p.anos?' base':''}">${isFinite(t)?pct(t,1):'—'}</td>`;} h+='</tr>'; }
-  $('tblSens').innerHTML=h+'</tbody>';
-  const a1=r.ano1, mm=x=>brl(x/12);
-  $('tblFluxo').innerHTML=`<tbody><tr><td>${p.modo==='temporada'?L('Diárias recebidas (com ocupação)','Diarias cobradas (con ocupación)'):L('Aluguel recebido (com vacância)','Alquiler cobrado (con vacancia)')}</td><td class="pos">${mm(a1.aluguel)}</td></tr><tr><td>${L('Administração / plataforma','Administración / plataforma')}</td><td class="neg">−${mm(a1.adm)}</td></tr><tr><td>${L('IR sobre aluguel','Impuesto sobre el alquiler')}</td><td class="neg">−${mm(a1.ir)}</td></tr><tr><td>${L('Despesas do proprietário','Gastos del propietario')}</td><td class="neg">−${mm(a1.desp)}</td></tr><tr><td>${L('Parcela do financiamento','Cuota de la financiación')}</td><td class="neg">−${mm(a1.parcela)}</td></tr><tr><td><b>${L('Sobra (ou aporte) por mês','Sobrante (o aporte) por mes')}</b></td><td class="${cf1>=0?'pos':'neg'}"><b>${mm(cf1)}</b></td></tr><tr><td>${L('dos quais juros pagos ao banco','de los cuales intereses al banco')}</td><td>${mm(a1.juros)}</td></tr></tbody>`;
-  const sets=alts.map(a=>ds(a.n,r.anual.map(x=>x[a.k]),css(a.c),a.k==='imovel'?{borderWidth:3.5}:{}));
-  sets.push(ds(L('Dinheiro investido','Dinero invertido'),r.anual.map(x=>x.investido),css('--muted'),{borderDash:[5,4],borderWidth:1.5}));
-  draw('chEvol',{type:'line',data:{labels:r.anual.map(x=>L('Ano ','Año ')+x.ano),datasets:sets},options:baseOpts(brlK,{animation:false})});
+// Resumo para o cliente (05/12/2026): o texto sai do cenário escolhido (mercado ou o seu), não só do que está aberto
+function textoResumoSim(p,auto){
+  const r=simular(p), f=r.fim, T=tir(r.fluxos), inv=f.investido;
+  const bruto1=p.modo==='temporada'?rendaAno1(p):p.modo==='nenhum'?0:p.aluguel*12, yb=bruto1/p.valor;
+  // o link do resumo abre o mesmo cenário do texto
+  const ov=viewAuto, oa=resAberto; viewAuto=auto; resAberto=auto?'auto':'seu'; let lk; try{ lk=linkEstado(); } finally { viewAuto=ov; resAberto=oa; }
   const rendaTxt=p.modo==='nenhum'?L('Perfil: apenas valorização (sem aluguel)','Perfil: solo valorización (sin alquiler)'):p.modo==='temporada'?L(`Temporada: diária ${brl(p.dA)} na alta (${p.mA} meses, ${Math.round(p.oA*100)}% ocupação) e ${brl(p.dB)} no resto do ano (${Math.round(p.oB*100)}%)\nReceita bruta do 1º ano: ${brl(bruto1)} (${pct(yb)} sobre o valor do imóvel)`,`Temporada: diaria ${brl(p.dA)} en temporada alta (${p.mA} meses, ${Math.round(p.oA*100)}% ocupación) y ${brl(p.dB)} el resto del año (${Math.round(p.oB*100)}%)\nIngreso bruto del 1er año: ${brl(bruto1)} (${pct(yb)} sobre el valor del inmueble)`):L(`Aluguel: ${brl(p.aluguel)}/mês (${pct(yb)} ao ano sobre o valor)`,`Alquiler: ${brl(p.aluguel)}/mes (${pct(yb)} anual sobre el valor)`);
-  $('resumo').value=L(`Simulação de investimento – Costa Esmeralda (SC)
+  let t=L(`Simulação de investimento – Costa Esmeralda (SC)
 Imóvel: ${brl(p.valor)} | Entrada: ${brl(p.entrada)}${r.P0>0?` | Financiado: ${brl(r.P0)} (${pct(p.juros,1)} a.a., ${p.prazo} meses, ${p.sistema})`:' (à vista)'}
 ${rendaTxt}${r.custoCompra>0?`\nCustos de escritura (ITBI + registro): ${brl(r.custoCompra)}`:''}${r.mobilia>0?`\nMobília e decoração: ${brl(r.mobilia)}`:''}
 Valorização considerada: ${pct(p.valoriz,1)} ao ano
@@ -460,8 +437,48 @@ Historia real (dic/2020 a ${fmtMes(LASTKEY)}):
 - CDI en el período: +${pct(idxBCB('cdi')[LAST]/100-1,0)} (bruto) | IPCA: +${pct(idxBCB('ipca')[LAST]/100-1,0)} – Banco Central de Brasil
 - CUB/SC hoy: ${brl2(cubFim)}/m² (+${p1(CUB.v12m)} en 12 meses) – Sinduscon
 Tasa Selic hoy: ${p1(D.bcb.selicMeta)}.
-Simulación ilustrativa. Rentabilidad pasada no garantiza rentabilidad futura.`)+`\n\n${L('Veja a simulação completa:','Vea la simulación completa:')} ${linkEstado()}\n${assinatura()}`;
-  if(viewAuto) $('resumo').value=L('[Cenário de mercado: premissas automáticas do site com dados de hoje]\n','[Escenario de mercado: supuestos automáticos del sitio con datos de hoy]\n')+$('resumo').value;
+Simulación ilustrativa. Rentabilidad pasada no garantiza rentabilidad futura.`)+`\n\n${L('Veja a simulação completa:','Vea la simulación completa:')} ${lk}\n${assinatura()}`;
+  const cab=auto?L('[Cenário de mercado: premissas automáticas do site com dados de hoje]','[Escenario de mercado: supuestos automáticos del sitio con datos de hoy]')
+               :L('[Seu cenário: premissas ajustadas por você]','[Su escenario: supuestos ajustados por usted]');
+  t=cab+'\n'+t;
+  return t;
+}
+let RESUMO_SIM={auto:'',seu:''}, resumoEscolha=null;   // null = acompanha o cenário aberto
+function pintarResumoSim(){
+  const k=resumoEscolha||(viewAuto?'auto':'seu');
+  $('resumo').value=RESUMO_SIM[k];
+  document.querySelectorAll('#resumoEsc [data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===k));
+}
+function renderSim(){
+  const p=premissas(), r=simular(p), f=r.fim, T=tir(r.fluxos), inv=f.investido, roi=f.imovel/inv-1;
+  const alts=[['imovel','--c-itapema'],['cdb','--c-cdi'],['ipca','--c-floripa'],['poup','--c-poup']].map(([k,c])=>({k,c,n:nomeAlt(k,p),v:f[k]}));
+  const bruto1=p.modo==='temporada'?rendaAno1(p):p.modo==='nenhum'?0:p.aluguel*12;
+  const best=alts.slice(1).reduce((a,b)=>b.v>a.v?b:a), ganha=f.imovel>=best.v, be=empate(p), yb=bruto1/p.valor;
+  if(p.modo==='temporada'){ const alta=p.dA*p.oA*DIAS_MES, baixa=p.dB*p.oB*DIAS_MES;
+    $('tempResumo').textContent=L(`Receita bruta: ${brl(alta)}/mês na alta e ${brl(baixa)}/mês no resto do ano. Total no 1º ano: ${brl(bruto1)} (média ${brl(bruto1/12)}/mês).`,`Ingreso bruto: ${brl(alta)}/mes en temporada alta y ${brl(baixa)}/mes el resto del año. Total del 1er año: ${brl(bruto1)} (promedio ${brl(bruto1/12)}/mes).`); }
+  const noi=r.ano1.aluguel-r.ano1.adm-r.ano1.desp, cf1=r.fluxos.slice(1,13).reduce((a,b)=>a+b,0);
+  const beTxt=isFinite(be)?L(`O imóvel empata com o CDB se valorizar <b>${pct(be,1)} ao ano</b>. Itapema fez ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} ao ano desde 2020.`,`El inmueble empata con el CDB si se valoriza <b>${pct(be,1)} al año</b>. Itapema hizo ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} anual desde 2020.`):(be<0?L('O imóvel supera o CDB mesmo sem valorização.','El inmueble supera al CDB incluso sin valorización.'):L('Nem com 30% ao ano de valorização o imóvel supera o CDB neste cenário.','Ni con 30% anual de valorización el inmueble supera al CDB en este escenario.'));
+  $('verdict').className='verdict '+(ganha?'good':'bad');
+  $('verdict').innerHTML=(ganha?L(`<b>Em ${p.anos} anos o imóvel rende mais: ${brl(f.imovel)} contra ${brl(best.v)} em ${best.n}.</b>`,`<b>En ${p.anos} años el inmueble rinde más: ${brl(f.imovel)} contra ${brl(best.v)} en ${best.n}.</b>`):L(`<b>Em ${p.anos} anos ${best.n} rende mais: ${brl(best.v)} contra ${brl(f.imovel)} no imóvel.</b>`,`<b>En ${p.anos} años ${best.n} rinde más: ${brl(best.v)} contra ${brl(f.imovel)} en el inmueble.</b>`))+`<span>${beTxt}</span>`;
+  $('kpis').innerHTML=kpiHTML([[L('TIR do imóvel','TIR del inmueble'),isFinite(T)?pct(T):'—',L('retorno anual do seu dinheiro','retorno anual de su dinero')],['ROI total',pct(roi,1),L(`lucro de ${brl(f.imovel-inv)}`,`ganancia de ${brl(f.imovel-inv)}`)],[L('Desembolso total','Desembolso total'),brl(inv),L(`${brl(r.C0)} na compra + ${brl(r.aportes)} em aportes`,`${brl(r.C0)} en la compra + ${brl(r.aportes)} en aportes`)],
+    [L('Yield bruto','Rentabilidad bruta'),pct(yb),L('aluguel anual ÷ valor','alquiler anual ÷ valor')],[L('Cap rate líquido','Cap rate neto'),pct(noi/p.valor),L('após ocupação, adm. e despesas','tras ocupación, adm. y gastos')],[L('Imóvel na venda','Inmueble en la venta'),brl(f.vI),L(`${pct(p.valoriz,1)} ao ano por ${p.anos} anos`,`${pct(p.valoriz,1)} anual por ${p.anos} años`)]]);
+  renderVantagemCDI(p,f); renderTicket(p.valor);
+  $('tblComp').innerHTML=`<thead><tr><th>${L('Alternativa','Alternativa')}</th><th>${L('Patrimônio final','Patrimonio final')}</th><th>${L('Lucro','Ganancia')}</th><th>${L('Retorno total','Retorno total')}</th><th>${L('Equivalente ao ano','Equivalente anual')}</th></tr></thead><tbody>`+
+    alts.slice().sort((a,b)=>b.v-a.v).map(a=>{const l=a.v-inv, eq=a.k==='imovel'?T:tir(fluxAlt(r,a.v)); return `<tr><td><span class="dot" style="background:var(${a.c})"></span>${a.n}</td><td>${brl(a.v)}</td><td class="${l>=0?'pos':'neg'}">${brl(l)}</td><td>${pct(a.v/inv-1,1)}</td><td>${isFinite(eq)?pct(eq):'—'}</td></tr>`;}).join('')+'</tbody>';
+  const hs=[5,10,15,20,25];
+  $('tblGanho').innerHTML=`<thead><tr><th>${L('Vendendo em','Vendiendo en')}</th><th>${L('Lucro na venda','Ganancia en la venta')}</th><th>${L('Parte tributada','Parte gravada')}</th><th>${L('IR com a regra atual','Impuesto con la regla actual')}</th><th>${L('Se fosse 15% cheio','Si fuera 15% pleno')}</th><th>${L('Economia','Ahorro')}</th></tr></thead><tbody>`+
+    hs.map(a=>{const rr=simular({...p,anos:a,isento:false}), g=rr.fim.ganho, cheio=g.ganho*0.15; return `<tr${a===p.anos?' class="sel"':''}><td>${a} ${L('anos','años')}</td><td>${brl(g.ganho)}</td><td>${pct(fatorReducao(a*12),0)}</td><td>${brl(g.ir)}</td><td>${brl(cheio)}</td><td class="pos">${brl(cheio-g.ir)}</td></tr>`;}).join('')+
+    `</tbody><caption class="note">${p.isento?L('<b>Marcado: reinvestimento em até 180 dias.</b> Nesse caso o IR sobre o ganho é zero (Lei 11.196/2005, art. 39). ','<b>Marcado: reinversión dentro de 180 días.</b> En ese caso el impuesto sobre la ganancia es cero (Ley 11.196/2005, art. 39). '):''}${L('Fator de redução = 1 ÷ 1,0035 elevado ao número de meses com o imóvel. Lucro = venda menos corretagem, preço pago e custos de compra.','Factor de reducción = 1 ÷ 1,0035 elevado al número de meses con el inmueble. Ganancia = venta menos comisión, precio pagado y costos de compra.')}</caption>`;
+  const vs=[-4,-2,0,2,4].map(d=>Math.round((p.valoriz+d/100)*1000)/1000);
+  let h=`<thead><tr><th>${L('Valorização a.a.','Valorización anual')}</th>${hs.map(a=>`<th>${a} ${L('anos','años')}</th>`).join('')}</tr></thead><tbody>`;
+  for(const vv of vs){ h+=`<tr><td>${pct(vv,1)}</td>`; for(const a of hs){const rr=simular({...p,valoriz:vv,anos:a}), t=tir(rr.fluxos), c=tir(fluxAlt(rr,rr.fim.cdb)); h+=`<td class="${t>=c?'hit':'miss'}${vv===Math.round(p.valoriz*1000)/1000&&a===p.anos?' base':''}">${isFinite(t)?pct(t,1):'—'}</td>`;} h+='</tr>'; }
+  $('tblSens').innerHTML=h+'</tbody>';
+  const a1=r.ano1, mm=x=>brl(x/12);
+  $('tblFluxo').innerHTML=`<tbody><tr><td>${p.modo==='temporada'?L('Diárias recebidas (com ocupação)','Diarias cobradas (con ocupación)'):L('Aluguel recebido (com vacância)','Alquiler cobrado (con vacancia)')}</td><td class="pos">${mm(a1.aluguel)}</td></tr><tr><td>${L('Administração / plataforma','Administración / plataforma')}</td><td class="neg">−${mm(a1.adm)}</td></tr><tr><td>${L('IR sobre aluguel','Impuesto sobre el alquiler')}</td><td class="neg">−${mm(a1.ir)}</td></tr><tr><td>${L('Despesas do proprietário','Gastos del propietario')}</td><td class="neg">−${mm(a1.desp)}</td></tr><tr><td>${L('Parcela do financiamento','Cuota de la financiación')}</td><td class="neg">−${mm(a1.parcela)}</td></tr><tr><td><b>${L('Sobra (ou aporte) por mês','Sobrante (o aporte) por mes')}</b></td><td class="${cf1>=0?'pos':'neg'}"><b>${mm(cf1)}</b></td></tr><tr><td>${L('dos quais juros pagos ao banco','de los cuales intereses al banco')}</td><td>${mm(a1.juros)}</td></tr></tbody>`;
+  const sets=alts.map(a=>ds(a.n,r.anual.map(x=>x[a.k]),css(a.c),a.k==='imovel'?{borderWidth:3.5}:{}));
+  sets.push(ds(L('Dinheiro investido','Dinero invertido'),r.anual.map(x=>x.investido),css('--muted'),{borderDash:[5,4],borderWidth:1.5}));
+  draw('chEvol',{type:'line',data:{labels:r.anual.map(x=>L('Ano ','Año ')+x.ano),datasets:sets},options:baseOpts(brlK,{animation:false})});
+  RESUMO_SIM={auto:textoResumoSim(autoP(),true),seu:textoResumoSim(premissasSeu(),false)}; pintarResumoSim();
   const perfil={nenhum:L('apenas valorização','solo valorización'),anual:L('locação anual','alquiler anual'),temporada:L('temporada','temporada')}[p.modo];
   const finTxt=r.P0>0?L(`financiado em ${p.prazo} meses`,`financiado en ${p.prazo} meses`):L('à vista','al contado');
   ultimoResumoWA=L(`Olá ${CONTATO.primeiroNome}! Fiz uma simulação no site Investir na Costa Esmeralda:\n• Imóvel: ${brl(p.valor)}\n• Entrada: ${brl(p.entrada)} (${finTxt})\n• Perfil: ${perfil}\n• Horizonte: ${p.anos} anos\n• Retorno projetado: ${isFinite(T)?pct(T):'—'} ao ano (patrimônio final ${brl(f.imovel)} x ${brl(f.cdb)} no CDB)\nQuero conversar sobre isso.`,
@@ -1444,6 +1461,8 @@ function initV2(){
   // checkboxes de custos
   if(typeof Chart!=='undefined') Chart.defaults.font.family='Outfit, system-ui, sans-serif';
   $('incMobilia').nextElementSibling.textContent=L(`Incluir mobília e decoração (${fmtN(SITE_CONFIG.mobiliaPadraoPct,1)}% do valor)`,`Incluir muebles y decoración (${fmtN(SITE_CONFIG.mobiliaPadraoPct,1)}% del valor)`);
+  // escolher qual resumo copiar: cenário de mercado ou o seu
+  $('resumoEsc').addEventListener('click',e=>{ const b=e.target.closest('[data-r]'); if(!b) return; resumoEscolha=b.dataset.r; pintarResumoSim(); $('copyMsg').textContent=''; });
   // copiar resumo
   $('copy').addEventListener('click',e=>{ e.stopImmediatePropagation(); copiarAnimado($('copy'),$('resumo').value); },true);
   // referência de temporada

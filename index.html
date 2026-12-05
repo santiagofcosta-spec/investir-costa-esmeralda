@@ -934,7 +934,7 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
 <link rel="stylesheet" href="cidade-tempo.css?v=1">
 <link rel="stylesheet" href="gavetas.css?v=3">
 <link rel="stylesheet" href="print.css?v=4">
-<link rel="stylesheet" href="extras.css?v=5">
+<link rel="stylesheet" href="extras.css?v=6">
 </head>
 <body>
 <div class="wrap">
@@ -1338,7 +1338,7 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
       <div class="two">
         <div class="panel"><h2 style="margin-bottom:8px" data-es="Flujo del 1er año (promedio mensual)">Fluxo do 1º ano (média por mês)</h2><div class="tblwrap"><table id="tblFluxo"></table></div></div>
         <div class="panel">
-          <div class="ph"><h2 data-es="Resumen para el cliente">Resumo para o cliente</h2><button class="btn-util" id="copy" type="button" data-es="📋 Copiar resumen">📋 Copiar Resumo</button></div>
+          <div class="ph"><h2 data-es="Resumen para el cliente">Resumo para o cliente</h2><div class="res-esc" id="resumoEsc" role="group" aria-label="Qual simulação enviar"><button class="btn-util" type="button" data-r="auto" aria-pressed="false" data-es="Simulación automática">Simulação automática</button><button class="btn-util" type="button" data-r="seu" aria-pressed="false" data-es="Mi escenario">Meu cenário</button><button class="btn-util" id="copy" type="button" data-es="📋 Copiar resumen">📋 Copiar Resumo</button></div></div>
           <p class="note" id="copyMsg" aria-live="polite"></p>
           <textarea id="resumo" readonly></textarea>
         </div>
@@ -1695,7 +1695,7 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
 </a>
 <script src="dados/dados.js"></script>
 <script src="dados/referencias.js?v=20261204q"></script>
-<script src="app.js?v=20261203a"></script>
+<script src="app.js?v=20261205a"></script>
 <script src="v3.js?v=20261118h"></script>
 <script src="avisos.js?v=20261118h"></script>
 <script src="proposta.js?v=20261204a"></script>
