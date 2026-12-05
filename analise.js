@@ -14,7 +14,9 @@
   const GTAG = /^(G|AW)-[A-Z0-9]{4,20}$/i.test(String(CFG.googleTag || '')) ? String(CFG.googleTag) : '';
   // Gravação do lead no banco (etapa 2): só com apiLeads (https) e chavePublica preenchidos em rastreio-config.js.
   const API = /^https:\/\/[a-z0-9.-]+(\/[A-Za-z0-9._\/-]*)?$/.test(String(CFG.apiLeads || '')) ? String(CFG.apiLeads) : '';
-  const CHAVE = /^[A-Za-z0-9._-]{20,400}$/.test(String(CFG.chavePublica || '')) ? String(CFG.chavePublica) : '';
+  // só a chave PUBLICÁVEL (sb_publishable_...). Chave secreta, service_role ou JWT colada por engano é recusada.
+  const CHAVE = /^sb_publishable_[A-Za-z0-9_-]{16,200}$/.test(String(CFG.chavePublica || '')) ? String(CFG.chavePublica) : '';
+  if(CFG.chavePublica && !CHAVE) console.warn('rastreio-config.js: chavePublica recusada (use só a chave sb_publishable_). Gravação desligada.');
   const GRAVA = !!(API && CHAVE);
   window.LEAD_GRAVA = GRAVA;
   const ctt = (typeof CONTATO !== 'undefined') ? CONTATO : {primeiroNome:'Santiago', whatsapp:'5547992176060'};
