@@ -30,6 +30,12 @@ body::after{content:"";position:fixed;top:-25vh;right:-20vw;width:75vw;height:75
   background:radial-gradient(closest-side,rgba(212,175,55,.13) 0%,transparent 100%)}
 /* luz ambiente atrás dos blocos de destaque */
 .pb-hero,.prova,#p-sim .panel:first-of-type,.vantagem{position:relative;isolation:isolate}
+/* 05/12/2026: a regra acima também pegava os quadros "Cenário de mercado" e "Seu cenário" da aba Financiado
+   (primeiro aside e primeiro form da seção) e, com o top:84px deles, os empurrava 84px para baixo sem ocupar
+   espaço: o fim dos campos (IPCA médio, Tesouro IPCA+) ficava sob a tabela de comparação. Volta o posicionamento original. */
+#p-sim .cenarios > .panel.auto{position:sticky}
+#p-sim .cenarios > form.panel.inputs{position:static}
+@media (max-width:860px){#p-sim .cenarios > .panel.auto{position:static}}
 .pb-hero::before,.prova::before,.vantagem::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(closest-side,rgba(212,175,55,.10),transparent 70%)}
 
