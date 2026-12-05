@@ -30,7 +30,9 @@
   })();
   // comPerfil=false: para Meta/Google, que nunca recebem o perfil (regra de 04/12); a mensagem do WhatsApp leva
   const origemTxt = (comPerfil = true) => {
-    const o = origem, partes = [o.utm_source, o.utm_campaign, o.praca && ('praça ' + o.praca), o.utm_content, comPerfil && o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean);
+    // sem perfil, também tira do nome da campanha as marcas de faixa (private, ultra, 8mais...)
+    const semFaixa = t => comPerfil || !t ? t : t.replace(/(^|[-_ ])(private-desk|private|ultra|8mais|3a8|altissimo)(?=$|[-_ ])/gi, '$1x').slice(0, 60);
+    const o = origem, partes = [o.utm_source, semFaixa(o.utm_campaign), o.praca && ('praça ' + o.praca), semFaixa(o.utm_content), comPerfil && o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean);
     return partes.length ? partes.join(' · ') : L('site (acesso direto)','sitio (acceso directo)');
   };
 
