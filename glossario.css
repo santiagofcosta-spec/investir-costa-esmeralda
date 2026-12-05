@@ -1,0 +1,36 @@
+/* Glossário para páginas que não carregam o extras.css (Private Desk). Cópia do bloco de extras.css (05/12/2026). */
+:root{--q-ouro:#C5A059;--q-ouro-h:#D8B773;--q-platina:#9A9AA2;--q-fio:rgba(197,160,89,.22);--q-fio-forte:rgba(197,160,89,.45);
+  --f-display:"Cormorant Garamond",Garamond,Georgia,serif;--f-body:"Plus Jakarta Sans",system-ui,sans-serif}
+/* ---------- glossário ---------- */
+abbr.glo{text-decoration:none;border-bottom:1px dotted var(--q-fio-forte,rgba(197,160,89,.45));cursor:help;color:inherit}
+abbr.glo:hover,abbr.glo:focus-visible{border-bottom-color:var(--q-ouro,#C5A059);color:var(--q-ouro-h,#D8B773);outline:none}
+.glo-pop{position:fixed;z-index:10050;background:#141416;color:#F2F0EA;border:1px solid var(--q-fio-forte,rgba(197,160,89,.45));
+  padding:16px 18px;font-size:13px;line-height:1.55;box-shadow:0 18px 50px rgba(0,0,0,.55);animation:gloIn .18s ease-out}
+.glo-pop p{margin:8px 0 0}
+.glo-pop .glo-p{color:#D9D4C7}
+.glo-k{font-size:10.5px;letter-spacing:.25em;text-transform:uppercase;color:var(--q-ouro,#C5A059);font-weight:600}
+.glo-n{font-family:var(--f-display);font-size:19px;line-height:1.2;margin-top:4px}
+.glo-f{margin-top:10px;font-size:11px;color:var(--q-platina,#9A9AA2)}
+@keyframes gloIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.glo-btn,.apr-btn{position:fixed;left:max(14px,env(safe-area-inset-left));z-index:9000;background:rgba(10,10,11,.88);color:#E9E4D8;
+  border:1px solid var(--q-fio-forte,rgba(197,160,89,.45));padding:9px 14px;font:600 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;
+  cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:border-color .3s,color .3s}
+.glo-btn{bottom:max(14px,env(safe-area-inset-bottom))}
+.apr-btn{bottom:calc(max(14px,env(safe-area-inset-bottom)) + 44px)}
+.glo-btn span,.apr-btn span{color:var(--q-ouro,#C5A059);margin-right:6px;letter-spacing:0}
+.glo-btn:hover,.apr-btn:hover{border-color:var(--q-ouro,#C5A059);color:#fff}
+#glo-drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);z-index:10060;background:#0E0E10;color:#F2F0EA;
+  border-left:1px solid var(--q-fio-forte,rgba(197,160,89,.45));padding:24px 22px;overflow-y:auto;transform:translateX(100%);transition:transform .3s var(--ease,ease)}
+#glo-drawer.on{transform:none}
+.glo-dh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.glo-dh h2{font-size:26px;margin-top:4px}
+.glo-x{background:none;border:0;color:#E9E4D8;font-size:28px;line-height:1;cursor:pointer}
+.glo-busca{width:100%;margin:18px 0 8px;background:transparent;border:0;border-bottom:1px solid var(--q-fio-forte,rgba(197,160,89,.45));color:#F2F0EA;padding:10px 2px;font:14px var(--f-body)}
+#glo-drawer dl{margin:0}
+.glo-it{padding:14px 0;border-bottom:1px solid var(--q-fio,rgba(197,160,89,.22))}
+.glo-it dt{font-weight:700;color:var(--q-ouro-h,#D8B773);font-size:14px}
+.glo-it dt span{display:block;font-weight:400;color:#F2F0EA;font-family:var(--f-display);font-size:17px;margin-top:2px}
+.glo-it dd{margin:6px 0 0;font-size:13px;line-height:1.55;color:#D9D4C7}
+.glo-it em{display:block;font-style:normal;font-size:11px;color:var(--q-platina,#9A9AA2);margin-top:6px}
+
+@media print{.glo-btn,.glo-pop,#glo-drawer{display:none!important}abbr.glo{border:0!important;color:inherit!important}}
