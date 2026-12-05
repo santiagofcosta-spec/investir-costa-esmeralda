@@ -28,8 +28,9 @@
     }catch{}
     return nova;
   })();
-  const origemTxt = () => {
-    const o = origem, partes = [o.utm_source, o.utm_campaign, o.praca && ('praça ' + o.praca), o.utm_content, o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean);
+  // comPerfil=false: para Meta/Google, que nunca recebem o perfil (regra de 04/12); a mensagem do WhatsApp leva
+  const origemTxt = (comPerfil = true) => {
+    const o = origem, partes = [o.utm_source, o.utm_campaign, o.praca && ('praça ' + o.praca), o.utm_content, comPerfil && o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean);
     return partes.length ? partes.join(' · ') : L('site (acesso direto)','sitio (acceso directo)');
   };
 
@@ -54,7 +55,7 @@
   const META_EV = {view:'ViewContent', contato:'Contact', lead:'Lead'}, G_EV = {view:'view_item', contato:'contact', lead:'generate_lead'};
   // dados do evento: nunca nome/telefone nem faixa de valor (patrimônio); só categoria e origem
   function evento(tipo, dados = {}){
-    const d = Object.assign({origem: origemTxt().slice(0, 100)}, dados);
+    const d = Object.assign({origem: origemTxt(false).slice(0, 100)}, dados);
     try{ if(ligado && PIXEL && window.fbq) fbq('track', META_EV[tipo] || tipo, d); }catch{}
     try{ if(ligado && GTAG && window.gtag) gtag('event', G_EV[tipo] || tipo, d); }catch{}
     // dataLayer (Google Tag Manager) só depois do aceite, como o Pixel
