@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "bcb": {
   "start": "2016-01",
   "series": {
@@ -935,7 +935,7 @@
     5.6645
    ]
   },
-  "poup_m": 0.659685,
+  "poup_m": 0.658165,
   "selicMeta": 13.75,
   "cdiAA": 13.65
  },
@@ -1436,7 +1436,7 @@
     ]
    }
   ],
-  "atualizado": "2026-12-04 20:15",
+  "atualizado": "2026-12-05 00:17",
   "fonte": "Grão Direto (graodireto.com.br)",
   "cidades": {
    "comodoro": {
@@ -1742,21 +1742,21 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 121.65,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 126.9,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.55,
@@ -1883,6 +1883,13 @@
      ],
      [
       "2026-12-04",
+      122.1,
+      123.89,
+      125.95,
+      4
+     ],
+     [
+      "2026-12-05",
       122.1,
       123.89,
       125.95,
@@ -2017,21 +2024,21 @@
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 127.35,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 128.45,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 135.5,
@@ -2045,7 +2052,7 @@
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -2377,6 +2384,13 @@
       121.23,
       126.9,
       6
+     ],
+     [
+      "2026-12-05",
+      116.75,
+      121.23,
+      126.9,
+      6
      ]
     ],
     "slug": "campos-de-julio",
@@ -2387,7 +2401,7 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.55,
@@ -2401,21 +2415,21 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.25,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 128.65,
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 119.8,
@@ -2754,6 +2768,13 @@
       120.5,
       126.0,
       6
+     ],
+     [
+      "2026-12-05",
+      116.0,
+      120.5,
+      126.0,
+      6
      ]
     ],
     "slug": "sapezal",
@@ -2764,7 +2785,7 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.55,
@@ -2778,21 +2799,21 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.65,
       "cidade": "Sapezal",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 128.65,
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 119.2,
@@ -3138,6 +3159,13 @@
       120.98,
       125.5,
       7
+     ],
+     [
+      "2026-12-05",
+      117.4,
+      120.98,
+      125.5,
+      7
      ]
     ],
     "slug": "campo-novo-do-parecis",
@@ -3148,7 +3176,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 135.65,
@@ -3162,21 +3190,21 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.8,
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 128.65,
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 118.7,
@@ -3508,6 +3536,13 @@
       129.72,
       132.0,
       2
+     ],
+     [
+      "2026-12-05",
+      127.45,
+      129.72,
+      132.0,
+      2
      ]
     ],
     "slug": "diamantino",
@@ -3518,7 +3553,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.65,
@@ -3532,7 +3567,7 @@
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.95,
@@ -3553,14 +3588,14 @@
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -3892,6 +3927,13 @@
       128.65,
       128.65,
       1
+     ],
+     [
+      "2026-12-05",
+      128.65,
+      128.65,
+      128.65,
+      1
      ]
     ],
     "slug": "nova-mutum",
@@ -3902,14 +3944,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 130.3,
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 139.05,
@@ -3923,7 +3965,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.6,
@@ -3951,7 +3993,7 @@
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -4283,6 +4325,13 @@
       122.4,
       122.4,
       2
+     ],
+     [
+      "2026-12-05",
+      122.4,
+      122.4,
+      122.4,
+      2
      ]
     ],
     "slug": "lucas-do-rio-verde",
@@ -4293,7 +4342,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 145.25,
@@ -4307,14 +4356,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.0,
@@ -4335,7 +4384,7 @@
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -4667,6 +4716,13 @@
       123.5,
       124.6,
       2
+     ],
+     [
+      "2026-12-05",
+      122.4,
+      123.5,
+      124.6,
+      2
      ]
     ],
     "slug": "sorriso",
@@ -4677,7 +4733,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -4691,7 +4747,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.75,
@@ -4705,7 +4761,7 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 118.65,
@@ -5042,6 +5098,13 @@
       134.35,
       145.0,
       4
+     ],
+     [
+      "2026-12-05",
+      122.0,
+      134.35,
+      145.0,
+      4
      ]
     ],
     "slug": "sinop",
@@ -5059,21 +5122,21 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 145.0,
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 128.65,
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.95,
@@ -5354,6 +5417,13 @@
       125.83,
       126.4,
       2
+     ],
+     [
+      "2026-12-05",
+      125.25,
+      125.83,
+      126.4,
+      2
      ]
     ],
     "slug": "querencia",
@@ -5364,7 +5434,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 127.35,
@@ -5385,7 +5455,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 121.15,
@@ -5538,6 +5608,33 @@
       "entrega": null,
       "fob": true,
       "atualizado": "2026-12-03 13:03"
+     },
+     {
+      "cidade": "Campo Verde",
+      "uf": "MT",
+      "preco": 130.3,
+      "comFrete": 128.44,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Itiquira",
+      "uf": "MT",
+      "preco": 132.9,
+      "comFrete": 127.93,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Santa Rita do Trivelato",
+      "uf": "MT",
+      "preco": 128.5,
+      "comFrete": 117.71,
+      "entrega": "2027-06-30",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
      }
     ],
     "historico": [
@@ -5627,21 +5724,21 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 138.7,
-      "cidade": "Barra do Garças",
+      "preco": 132.9,
+      "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
-      "preco": 123.5,
+      "preco": 128.5,
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-01"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 124.4,
@@ -5940,14 +6037,14 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 132.9,
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 128.5,
@@ -6212,6 +6309,13 @@
       120.65,
       124.85,
       10
+     ],
+     [
+      "2026-12-05",
+      117.6,
+      120.65,
+      124.85,
+      10
      ]
     ],
     "slug": "cerejeiras",
@@ -6222,7 +6326,7 @@
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 134.4,
@@ -6243,14 +6347,14 @@
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.15,
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -6448,21 +6552,21 @@
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.15,
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 126.9,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 120.7,
@@ -6476,7 +6580,7 @@
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     }
    },
@@ -6734,14 +6838,14 @@
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 128.45,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 121.6,
@@ -6755,14 +6859,14 @@
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 122.1,
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 124.0,
@@ -6902,7 +7006,7 @@
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 126.3,
@@ -7095,7 +7199,7 @@
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 150.15,
@@ -7340,14 +7444,14 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 127.35,
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -7465,6 +7569,13 @@
      ],
      [
       "2026-12-04",
+      126.2,
+      126.78,
+      127.35,
+      2
+     ],
+     [
+      "2026-12-05",
       126.2,
       126.78,
       127.35,
@@ -7692,7 +7803,7 @@
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 128.25,
@@ -7706,21 +7817,21 @@
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 120.3,
       "cidade": "Tangará da Serra",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 141.0,
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 125.5,
@@ -7838,6 +7949,13 @@
      ],
      [
       "2026-12-04",
+      130.3,
+      134.15,
+      138.0,
+      2
+     ],
+     [
+      "2026-12-05",
       130.3,
       134.15,
       138.0,
@@ -7974,14 +8092,14 @@
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 141.0,
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 128.2,
@@ -7995,14 +8113,14 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 128.5,
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -8085,6 +8203,13 @@
      ],
      [
       "2026-12-04",
+      130.0,
+      136.67,
+      141.0,
+      3
+     ],
+     [
+      "2026-12-05",
       130.0,
       136.67,
       141.0,
@@ -8258,7 +8383,7 @@
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 128.35,
@@ -8286,7 +8411,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 129.55,
@@ -8397,6 +8522,13 @@
      ],
      [
       "2026-12-04",
+      132.9,
+      132.9,
+      132.9,
+      1
+     ],
+     [
+      "2026-12-05",
       132.9,
       132.9,
       132.9,
@@ -8606,7 +8738,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -8620,14 +8752,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 126.1,
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 122.2,
@@ -8752,6 +8884,13 @@
      ],
      [
       "2026-12-04",
+      123.75,
+      130.28,
+      136.1,
+      4
+     ],
+     [
+      "2026-12-05",
       123.75,
       130.28,
       136.1,
@@ -8986,21 +9125,21 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.25,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 126.9,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 117.35,
@@ -9118,6 +9257,13 @@
      ],
      [
       "2026-12-04",
+      117.4,
+      120.07,
+      124.05,
+      3
+     ],
+     [
+      "2026-12-05",
       117.4,
       120.07,
       124.05,
@@ -9345,14 +9491,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 128.5,
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 139.05,
@@ -9366,7 +9512,7 @@
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.9,
@@ -9387,7 +9533,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 115.85,
@@ -9498,6 +9644,13 @@
      ],
      [
       "2026-12-04",
+      128.5,
+      128.5,
+      128.5,
+      1
+     ],
+     [
+      "2026-12-05",
       128.5,
       128.5,
       128.5,
@@ -9725,7 +9878,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.55,
@@ -9739,21 +9892,21 @@
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 121.15,
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.9,
       "cidade": "Tangará da Serra",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -9857,6 +10010,13 @@
      ],
      [
       "2026-12-04",
+      118.9,
+      121.7,
+      125.9,
+      3
+     ],
+     [
+      "2026-12-05",
       118.9,
       121.7,
       125.9,
@@ -9991,28 +10151,28 @@
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.15,
       "cidade": "Cerejeiras",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 128.45,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 122.1,
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -10166,28 +10326,28 @@
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 117.6,
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 139.15,
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 137.4,
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -10466,14 +10626,14 @@
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 117.6,
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 124.65,
@@ -10487,14 +10647,14 @@
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 116.25,
       "cidade": "Porto Velho",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -10602,6 +10762,13 @@
       127.6,
       139.15,
       8
+     ],
+     [
+      "2026-12-05",
+      116.25,
+      127.6,
+      139.15,
+      8
      ]
     ],
     "slug": "porto-velho",
@@ -10658,14 +10825,14 @@
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 128.45,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -10816,7 +10983,7 @@
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 123.45,
@@ -10837,14 +11004,14 @@
       "cidade": "Vilhena",
       "uf": "RO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 128.45,
       "cidade": "São Miguel do Guaporé",
       "uf": "RO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -10948,6 +11115,13 @@
      ],
      [
       "2026-12-04",
+      127.35,
+      127.9,
+      128.45,
+      2
+     ],
+     [
+      "2026-12-05",
       127.35,
       127.9,
       128.45,
@@ -11182,14 +11356,14 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 126.0,
       "cidade": "Sapezal",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 124.7,
@@ -11203,7 +11377,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 113.35,
@@ -11217,7 +11391,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -11742,7 +11916,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 139.05,
@@ -11756,14 +11930,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.2,
@@ -11888,6 +12062,13 @@
      ],
      [
       "2026-12-04",
+      123.15,
+      123.15,
+      123.15,
+      1
+     ],
+     [
+      "2026-12-05",
       123.15,
       123.15,
       123.15,
@@ -12115,14 +12296,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 128.1,
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 138.4,
@@ -12136,7 +12317,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.75,
@@ -12150,7 +12331,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 119.2,
@@ -12268,6 +12449,13 @@
      ],
      [
       "2026-12-04",
+      128.1,
+      128.1,
+      128.1,
+      1
+     ],
+     [
+      "2026-12-05",
       128.1,
       128.1,
       128.1,
@@ -12486,7 +12674,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 145.25,
@@ -12500,7 +12688,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.0,
@@ -12514,7 +12702,7 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 118.35,
@@ -12535,7 +12723,7 @@
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -12639,6 +12827,13 @@
      ],
      [
       "2026-12-04",
+      121.2,
+      122.47,
+      123.75,
+      2
+     ],
+     [
+      "2026-12-05",
       121.2,
       122.47,
       123.75,
@@ -12857,7 +13052,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -12871,7 +13066,7 @@
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.3,
@@ -12885,7 +13080,7 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 118.95,
@@ -13003,6 +13198,13 @@
      ],
      [
       "2026-12-04",
+      122.3,
+      123.25,
+      124.2,
+      2
+     ],
+     [
+      "2026-12-05",
       122.3,
       123.25,
       124.2,
@@ -13212,7 +13414,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -13226,14 +13428,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 126.1,
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.35,
@@ -13761,7 +13963,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 147.45,
@@ -13775,7 +13977,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 122.2,
@@ -13789,7 +13991,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 121.1,
@@ -14067,7 +14269,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -14081,14 +14283,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 126.1,
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 121.85,
@@ -14380,7 +14582,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -14394,14 +14596,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 126.1,
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.95,
@@ -14704,7 +14906,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 145.25,
@@ -14718,14 +14920,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.75,
@@ -14850,6 +15052,13 @@
      ],
      [
       "2026-12-04",
+      117.7,
+      117.7,
+      117.7,
+      1
+     ],
+     [
+      "2026-12-05",
       117.7,
       117.7,
       117.7,
@@ -15084,14 +15293,14 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 126.9,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 123.6,
@@ -15105,7 +15314,7 @@
       "cidade": "Brasnorte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 116.7,
@@ -15126,7 +15335,7 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -15230,6 +15439,13 @@
      ],
      [
       "2026-12-04",
+      116.1,
+      119.07,
+      123.5,
+      6
+     ],
+     [
+      "2026-12-05",
       116.1,
       119.07,
       123.5,
@@ -15372,7 +15588,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 132.3,
@@ -15681,7 +15897,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.7,
@@ -15695,7 +15911,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.8,
@@ -15709,7 +15925,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 117.75,
@@ -15833,7 +16049,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 149.45,
@@ -16052,7 +16268,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 149.45,
@@ -16066,14 +16282,14 @@
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.45,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.6,
@@ -16094,7 +16310,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -16355,7 +16571,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 149.45,
@@ -16369,7 +16585,7 @@
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.85,
@@ -16397,7 +16613,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -16651,7 +16867,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 149.45,
@@ -16665,7 +16881,7 @@
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.55,
@@ -16693,7 +16909,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -16961,7 +17177,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 146.15,
@@ -16975,21 +17191,21 @@
       "cidade": "Sarandi",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.45,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -17147,7 +17363,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -17367,21 +17583,21 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 142.5,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.05,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 137.15,
@@ -17395,7 +17611,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 164.5,
@@ -17496,7 +17712,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 171.7,
@@ -17607,6 +17823,13 @@
      ],
      [
       "2026-12-04",
+      148.0,
+      157.7,
+      167.4,
+      2
+     ],
+     [
+      "2026-12-05",
       148.0,
       157.7,
       167.4,
@@ -17789,7 +18012,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 171.4,
@@ -18047,7 +18270,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 171.4,
@@ -18339,14 +18562,14 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 130.3,
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 134.95,
@@ -18360,7 +18583,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 121.45,
@@ -18374,14 +18597,14 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 128.5,
       "cidade": "Santa Rita do Trivelato",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -18663,7 +18886,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 138.4,
@@ -18677,14 +18900,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 117.6,
@@ -18705,7 +18928,7 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 115.0,
@@ -19001,14 +19224,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 125.4,
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 136.95,
@@ -19036,14 +19259,14 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -19276,14 +19499,14 @@
       "cidade": "Goiás",
       "uf": "GO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 126.2,
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -19297,7 +19520,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 122.5,
@@ -19535,7 +19758,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 120.45,
@@ -19549,7 +19772,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -19811,21 +20034,21 @@
       "cidade": "Rio Verde",
       "uf": "GO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 130.3,
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 126.2,
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 134.15,
@@ -19839,7 +20062,7 @@
       "cidade": "Água Boa",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 123.0,
@@ -20135,7 +20358,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -20149,14 +20372,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 118.8,
@@ -20184,7 +20407,7 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -20473,7 +20696,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 139.05,
@@ -20487,14 +20710,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.45,
@@ -20522,7 +20745,7 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -20779,7 +21002,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -20793,14 +21016,14 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 126.1,
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 120.05,
@@ -21300,7 +21523,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 146.1,
@@ -21314,14 +21537,14 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 119.75,
@@ -21560,7 +21783,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -21792,21 +22015,21 @@
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.65,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.3,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -21896,6 +22119,13 @@
      ],
      [
       "2026-12-04",
+      139.3,
+      141.45,
+      144.4,
+      3
+     ],
+     [
+      "2026-12-05",
       139.3,
       141.45,
       144.4,
@@ -22099,35 +22329,35 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 159.0,
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.45,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.05,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -22217,6 +22447,13 @@
      ],
      [
       "2026-12-04",
+      138.05,
+      140.03,
+      142.6,
+      3
+     ],
+     [
+      "2026-12-05",
       138.05,
       140.03,
       142.6,
@@ -22389,7 +22626,7 @@
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.9,
@@ -22410,7 +22647,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 147.75,
@@ -22679,28 +22916,28 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.05,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.7,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 148.1,
@@ -22797,6 +23034,13 @@
      ],
      [
       "2026-12-04",
+      138.7,
+      147.99,
+      170.0,
+      4
+     ],
+     [
+      "2026-12-05",
       138.7,
       147.99,
       170.0,
@@ -22989,35 +23233,35 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 144.4,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.25,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.85,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 143.55,
@@ -23114,6 +23358,13 @@
      ],
      [
       "2026-12-04",
+      138.85,
+      140.72,
+      143.05,
+      3
+     ],
+     [
+      "2026-12-05",
       138.85,
       140.72,
       143.05,
@@ -23261,7 +23512,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -23558,28 +23809,28 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.8,
       "cidade": "Sarandi",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.4,
       "cidade": "Sarandi",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -23655,6 +23906,13 @@
      ],
      [
       "2026-12-04",
+      139.4,
+      141.37,
+      143.9,
+      3
+     ],
+     [
+      "2026-12-05",
       139.4,
       141.37,
       143.9,
@@ -23831,14 +24089,14 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.5,
       "cidade": "Tapejara",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 155.2,
@@ -23852,14 +24110,14 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.1,
       "cidade": "Tapejara",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -23942,6 +24200,13 @@
      ],
      [
       "2026-12-04",
+      139.1,
+      141.07,
+      143.6,
+      3
+     ],
+     [
+      "2026-12-05",
       139.1,
       141.07,
       143.6,
@@ -24114,28 +24379,28 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 142.5,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 141.4,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 146.55,
@@ -24232,6 +24497,13 @@
      ],
      [
       "2026-12-04",
+      141.4,
+      143.12,
+      145.45,
+      3
+     ],
+     [
+      "2026-12-05",
       141.4,
       143.12,
       145.45,
@@ -24411,28 +24683,28 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.95,
       "cidade": "Carazinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.6,
       "cidade": "Carazinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -24508,6 +24780,13 @@
      ],
      [
       "2026-12-04",
+      139.6,
+      141.55,
+      144.1,
+      3
+     ],
+     [
+      "2026-12-05",
       139.6,
       141.55,
       144.1,
@@ -24610,7 +24889,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 146.45,
@@ -24624,7 +24903,7 @@
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.25,
@@ -24652,7 +24931,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -24893,7 +25172,7 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.3,
@@ -24921,7 +25200,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -25173,7 +25452,7 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.0,
@@ -25194,7 +25473,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -25453,28 +25732,28 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 142.8,
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 141.4,
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -25557,6 +25836,13 @@
      ],
      [
       "2026-12-04",
+      141.4,
+      143.57,
+      146.5,
+      3
+     ],
+     [
+      "2026-12-05",
       141.4,
       143.57,
       146.5,
@@ -25729,28 +26015,28 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.25,
       "cidade": "Passo Fundo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.9,
       "cidade": "Passo Fundo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 148.25,
@@ -25847,6 +26133,13 @@
      ],
      [
       "2026-12-04",
+      139.9,
+      141.85,
+      144.4,
+      3
+     ],
+     [
+      "2026-12-05",
       139.9,
       141.85,
       144.4,
@@ -26023,14 +26316,14 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.05,
       "cidade": "São João da Urtiga",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "disp": {
       "preco": 154.35,
@@ -26044,14 +26337,14 @@
       "cidade": "São João da Urtiga",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -26134,6 +26427,13 @@
      ],
      [
       "2026-12-04",
+      138.7,
+      140.65,
+      143.2,
+      3
+     ],
+     [
+      "2026-12-05",
       138.7,
       140.65,
       143.2,
@@ -26313,28 +26613,28 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 142.2,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 140.8,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -26417,6 +26717,13 @@
      ],
      [
       "2026-12-04",
+      140.8,
+      142.77,
+      145.3,
+      3
+     ],
+     [
+      "2026-12-05",
       140.8,
       142.77,
       145.3,
@@ -26600,14 +26907,14 @@
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.2,
@@ -26894,7 +27201,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.8,
@@ -26915,7 +27222,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -27177,28 +27484,28 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.65,
       "cidade": "Campo Novo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.3,
       "cidade": "Campo Novo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -27281,6 +27588,13 @@
      ],
      [
       "2026-12-04",
+      139.3,
+      141.15,
+      143.5,
+      3
+     ],
+     [
+      "2026-12-05",
       139.3,
       141.15,
       143.5,
@@ -27457,7 +27771,7 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.8,
@@ -27478,7 +27792,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [],
@@ -27659,7 +27973,7 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 138.85,
@@ -27939,7 +28253,7 @@
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.8,
@@ -27960,7 +28274,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -28230,49 +28544,49 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 147.15,
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 143.4,
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 142.0,
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -28369,6 +28683,13 @@
      ],
      [
       "2026-12-04",
+      142.0,
+      144.18,
+      147.15,
+      3
+     ],
+     [
+      "2026-12-05",
       142.0,
       144.18,
       147.15,
@@ -28548,21 +28869,21 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.9,
       "cidade": "Ibirubá",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 140.8,
       "cidade": "Ibirubá",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 138.4,
@@ -28576,7 +28897,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -28659,6 +28980,13 @@
      ],
      [
       "2026-12-04",
+      140.8,
+      142.52,
+      144.85,
+      3
+     ],
+     [
+      "2026-12-05",
       140.8,
       142.52,
       144.85,
@@ -28842,21 +29170,21 @@
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.6,
       "cidade": "Coronel Barros",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 140.5,
       "cidade": "Coronel Barros",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 133.9,
@@ -28870,7 +29198,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -28946,6 +29274,13 @@
      ],
      [
       "2026-12-04",
+      140.5,
+      142.2,
+      144.5,
+      3
+     ],
+     [
+      "2026-12-05",
       140.5,
       142.2,
       144.5,
@@ -29129,7 +29464,7 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.0,
@@ -29157,7 +29492,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -29423,7 +29758,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -29437,28 +29772,28 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 155.9,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 152.65,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 148.4,
@@ -29562,6 +29897,13 @@
      ],
      [
       "2026-12-04",
+      152.65,
+      158.97,
+      168.5,
+      8
+     ],
+     [
+      "2026-12-05",
       152.65,
       158.97,
       168.5,
@@ -29745,7 +30087,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
@@ -29759,35 +30101,35 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 151.8,
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 148.65,
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 147.15,
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -29870,6 +30212,13 @@
      ],
      [
       "2026-12-04",
+      147.15,
+      149.2,
+      151.8,
+      3
+     ],
+     [
+      "2026-12-05",
       147.15,
       149.2,
       151.8,
@@ -30053,7 +30402,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -30067,7 +30416,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 143.3,
@@ -30088,14 +30437,14 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -30368,49 +30717,49 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 147.15,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 143.7,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 142.3,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -30486,6 +30835,13 @@
      ],
      [
       "2026-12-04",
+      142.3,
+      144.38,
+      147.15,
+      3
+     ],
+     [
+      "2026-12-05",
       142.3,
       144.38,
       147.15,
@@ -30669,7 +31025,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -30683,7 +31039,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 143.15,
@@ -30704,14 +31060,14 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -30988,7 +31344,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -31002,35 +31358,35 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 146.85,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 143.1,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 141.7,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -31106,6 +31462,13 @@
      ],
      [
       "2026-12-04",
+      141.7,
+      143.88,
+      146.85,
+      3
+     ],
+     [
+      "2026-12-05",
       141.7,
       143.88,
       146.85,
@@ -31267,21 +31630,21 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 132.25,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 131.25,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 155.0,
@@ -31295,7 +31658,7 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -31580,7 +31943,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -31594,14 +31957,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -31886,7 +32249,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 142.1,
@@ -31900,7 +32263,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.5,
@@ -31914,7 +32277,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 143.5,
@@ -32163,21 +32526,21 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 136.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -32288,6 +32651,13 @@
      ],
      [
       "2026-12-04",
+      143.0,
+      146.5,
+      150.0,
+      2
+     ],
+     [
+      "2026-12-05",
       143.0,
       146.5,
       150.0,
@@ -32475,21 +32845,21 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 136.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [],
@@ -32701,14 +33071,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 136.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -32722,7 +33092,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -32777,6 +33147,13 @@
      ],
      [
       "2026-12-04",
+      130.6,
+      130.8,
+      131.0,
+      2
+     ],
+     [
+      "2026-12-05",
       130.6,
       130.8,
       131.0,
@@ -33000,21 +33377,21 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 136.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -33090,6 +33467,13 @@
      ],
      [
       "2026-12-04",
+      136.4,
+      143.07,
+      156.0,
+      3
+     ],
+     [
+      "2026-12-05",
       136.4,
       143.07,
       156.0,
@@ -33237,21 +33621,21 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 132.25,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 131.25,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 155.0,
@@ -33279,7 +33663,7 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -33327,6 +33711,13 @@
      ],
      [
       "2026-12-04",
+      131.25,
+      132.62,
+      133.75,
+      4
+     ],
+     [
+      "2026-12-05",
       131.25,
       132.62,
       133.75,
@@ -33549,7 +33940,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -33563,14 +33954,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 142.95,
@@ -33818,7 +34209,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -33832,14 +34223,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 146.55,
@@ -33922,6 +34313,13 @@
      ],
      [
       "2026-12-04",
+      140.0,
+      140.0,
+      140.0,
+      1
+     ],
+     [
+      "2026-12-05",
       140.0,
       140.0,
       140.0,
@@ -34136,7 +34534,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -34150,14 +34548,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 146.55,
@@ -34412,7 +34810,7 @@
       "cidade": "Rio Verde",
       "uf": "GO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 135.1,
@@ -34620,7 +35018,7 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 147.5,
@@ -34641,7 +35039,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 141.5,
@@ -34655,7 +35053,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -34790,7 +35188,7 @@
       "cidade": "Ibiá",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -34804,14 +35202,14 @@
       "cidade": "Madre de Deus de Minas",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 131.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -34966,28 +35364,137 @@
       150.14
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 156.0,
+      "comFrete": 149.55,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Conceição das Alagoas",
+      "uf": "MG",
+      "preco": 140.0,
+      "comFrete": 138.61,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-04 06:46"
+     },
+     {
+      "cidade": "Araguari",
+      "uf": "MG",
+      "preco": 150.0,
+      "comFrete": 146.03,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-01 10:14"
+     },
+     {
+      "cidade": "Ibiá",
+      "uf": "MG",
+      "preco": 152.0,
+      "comFrete": 146.31,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-11-29 17:46"
+     },
+     {
+      "cidade": "Barretos",
+      "uf": "SP",
+      "preco": 150.0,
+      "comFrete": 148.51,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-03 14:36"
+     },
+     {
+      "cidade": "Rancharia",
+      "uf": "SP",
+      "preco": 159.0,
+      "comFrete": 148.96,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-01 08:13"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 134.8,
+      "comFrete": 131.29,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 134.6,
+      "comFrete": 131.09,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 136.8,
+      "comFrete": 130.35,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 136.4,
+      "comFrete": 129.95,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 131.0,
+      "comFrete": 121.34,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 130.6,
+      "comFrete": 120.94,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
-      "preco": 156.0,
+      "preco": 159.0,
+      "cidade": "Rancharia",
+      "uf": "SP",
+      "fob": false,
+      "visto": "2026-12-05"
+     },
+     "2027-02": {
+      "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
-     },
-     "2027-02": {
-      "preco": 136.8,
-      "cidade": "Frutal",
-      "uf": "MG",
-      "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
-      "preco": 136.9,
-      "cidade": "Uberaba",
+      "preco": 136.8,
+      "cidade": "Uberlândia",
       "uf": "MG",
-      "fob": true,
-      "visto": "2026-12-04"
+      "fob": false,
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -35066,6 +35573,13 @@
       134.4,
       135.6,
       136.8,
+      2
+     ],
+     [
+      "2026-12-05",
+      134.6,
+      134.7,
+      134.8,
       2
      ]
     ],
@@ -35219,7 +35733,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -35460,7 +35974,7 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 142.1,
@@ -35488,14 +36002,14 @@
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 134.8,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -35662,7 +36176,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -35956,28 +36470,28 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.35,
       "cidade": "São Martinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.0,
       "cidade": "São Martinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -36053,6 +36567,13 @@
      ],
      [
       "2026-12-04",
+      139.0,
+      140.85,
+      143.2,
+      3
+     ],
+     [
+      "2026-12-05",
       139.0,
       140.85,
       143.2,
@@ -36236,7 +36757,7 @@
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.45,
@@ -36257,7 +36778,7 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -36505,14 +37026,14 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 151.8,
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 142.2,
@@ -36799,7 +37320,7 @@
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.4,
@@ -37061,14 +37582,14 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 146.5,
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.8,
@@ -37337,28 +37858,28 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 147.15,
       "cidade": "Santa Maria",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.65,
       "cidade": "Bossoroca",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 139.3,
       "cidade": "Bossoroca",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -37441,6 +37962,13 @@
      ],
      [
       "2026-12-04",
+      139.3,
+      141.08,
+      143.3,
+      3
+     ],
+     [
+      "2026-12-05",
       139.3,
       141.08,
       143.3,
@@ -37613,28 +38141,28 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 145.45,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.75,
       "cidade": "Rolador",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.4,
       "cidade": "Rolador",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -37717,6 +38245,13 @@
      ],
      [
       "2026-12-04",
+      138.4,
+      140.55,
+      143.5,
+      3
+     ],
+     [
+      "2026-12-05",
       138.4,
       140.55,
       143.5,
@@ -37889,14 +38424,14 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 145.3,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 139.45,
@@ -38223,7 +38758,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -38237,14 +38772,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 141.05,
@@ -38348,6 +38883,13 @@
      ],
      [
       "2026-12-04",
+      152.0,
+      152.0,
+      152.0,
+      1
+     ],
+     [
+      "2026-12-05",
       152.0,
       152.0,
       152.0,
@@ -38468,7 +39010,7 @@
       "cidade": "Ipaussu",
       "uf": "SP",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -38727,21 +39269,21 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 134.8,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 134.6,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -38892,7 +39434,7 @@
       "cidade": "Paranaguá",
       "uf": "PR",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -40305,7 +40847,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -40319,14 +40861,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 142.9,
@@ -40582,7 +41124,7 @@
       "cidade": "Sinop",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 139.05,
@@ -40596,21 +41138,21 @@
       "cidade": "Nova Mutum",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 124.6,
       "cidade": "Sorriso",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 128.1,
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -40703,7 +41245,7 @@
       "cidade": "Inhumas",
       "uf": "GO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -40786,6 +41328,13 @@
      ],
      [
       "2026-12-04",
+      130.0,
+      130.0,
+      130.0,
+      1
+     ],
+     [
+      "2026-12-05",
       130.0,
       130.0,
       130.0,
@@ -41092,14 +41641,14 @@
       "cidade": "Rio Verde",
       "uf": "GO",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 132.9,
       "cidade": "Itiquira",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 137.25,
@@ -41256,21 +41805,21 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 136.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -41406,6 +41955,15 @@
       "atualizado": "2026-12-04 17:45"
      },
      {
+      "cidade": "Unaí",
+      "uf": "MG",
+      "preco": 147.0,
+      "comFrete": 145.13,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-04 22:08"
+     },
+     {
       "cidade": "Ibiá",
       "uf": "MG",
       "preco": 152.0,
@@ -41475,7 +42033,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -41489,14 +42047,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -41587,7 +42145,7 @@
       "cidade": "Inhumas",
       "uf": "GO",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -41858,14 +42416,14 @@
       "cidade": "Querência",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 125.25,
       "cidade": "Querência",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 117.65,
@@ -42031,7 +42589,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -42052,14 +42610,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 105.95,
@@ -42303,7 +42861,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -42317,14 +42875,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 141.85,
@@ -42490,7 +43048,7 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -42566,6 +43124,13 @@
      ],
      [
       "2026-12-04",
+      155.0,
+      155.0,
+      155.0,
+      1
+     ],
+     [
+      "2026-12-05",
       155.0,
       155.0,
       155.0,
@@ -42729,35 +43294,35 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 170.0,
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 151.8,
       "cidade": "Pelotas",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -42950,21 +43515,21 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -42978,7 +43543,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 150.3,
@@ -43098,21 +43663,21 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-07": {
       "preco": 161.0,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 158.3,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2026-12": {
       "preco": 165.0,
@@ -43126,7 +43691,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 150.3,
@@ -43324,7 +43889,7 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-01": {
       "preco": 120.1,
@@ -43338,14 +43903,14 @@
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 121.65,
       "cidade": "Campos de Júlio",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 117.4,
@@ -43443,7 +44008,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 126.9,
@@ -43457,7 +44022,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 122.15,
@@ -43585,7 +44150,7 @@
       "cidade": "Ipaussu",
       "uf": "SP",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 150.2,
@@ -43726,7 +44291,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -43747,14 +44312,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -43788,6 +44353,13 @@
      ],
      [
       "2026-12-04",
+      150.0,
+      150.0,
+      150.0,
+      1
+     ],
+     [
+      "2026-12-05",
       150.0,
       150.0,
       150.0,
@@ -43836,14 +44408,14 @@
       "cidade": "Ibiá",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 135.0,
       "cidade": "Madre de Deus de Minas",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -43918,14 +44490,14 @@
       "cidade": "Ibiá",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 135.0,
       "cidade": "Madre de Deus de Minas",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -43959,6 +44531,13 @@
      ],
      [
       "2026-12-04",
+      110.0,
+      110.0,
+      110.0,
+      1
+     ],
+     [
+      "2026-12-05",
       110.0,
       110.0,
       110.0,
@@ -44102,14 +44681,14 @@
       "cidade": "Erechim",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 146.5,
       "cidade": "Júlio de Castilhos",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [],
@@ -44146,14 +44725,14 @@
       "cidade": "Ribeirão das Neves",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 135.0,
       "cidade": "Madre de Deus de Minas",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -44180,6 +44759,13 @@
      ],
      [
       "2026-12-04",
+      135.0,
+      135.0,
+      135.0,
+      1
+     ],
+     [
+      "2026-12-05",
       135.0,
       135.0,
       135.0,
@@ -44255,28 +44841,28 @@
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 150.5,
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 147.1,
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 133.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -44303,6 +44889,13 @@
      ],
      [
       "2026-12-04",
+      147.1,
+      150.22,
+      153.05,
+      3
+     ],
+     [
+      "2026-12-05",
       147.1,
       150.22,
       153.05,
@@ -44486,7 +45079,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.6,
@@ -44500,14 +45093,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -44534,6 +45127,13 @@
      ],
      [
       "2026-12-04",
+      150.0,
+      150.0,
+      150.0,
+      1
+     ],
+     [
+      "2026-12-05",
       150.0,
       150.0,
       150.0,
@@ -44600,7 +45200,7 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 148.15,
@@ -44628,14 +45228,14 @@
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 134.8,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -44662,6 +45262,13 @@
      ],
      [
       "2026-12-04",
+      159.0,
+      159.0,
+      159.0,
+      1
+     ],
+     [
+      "2026-12-05",
       159.0,
       159.0,
       159.0,
@@ -44853,7 +45460,7 @@
       "cidade": "Cascavel",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 149.45,
@@ -44867,21 +45474,21 @@
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 140.25,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 138.85,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -44908,6 +45515,13 @@
      ],
      [
       "2026-12-04",
+      139.0,
+      146.67,
+      159.0,
+      3
+     ],
+     [
+      "2026-12-05",
       139.0,
       146.67,
       159.0,
@@ -44983,28 +45597,28 @@
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 150.5,
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-04": {
       "preco": 147.1,
       "cidade": "Barcarena",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 133.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -45024,6 +45638,13 @@
      ],
      [
       "2026-12-04",
+      133.0,
+      133.17,
+      133.25,
+      3
+     ],
+     [
+      "2026-12-05",
       133.0,
       133.17,
       133.25,
@@ -45140,7 +45761,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 121.75,
@@ -45154,7 +45775,7 @@
       "cidade": "Matupá",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-03": {
       "preco": 117.25,
@@ -45168,7 +45789,7 @@
       "cidade": "Novo Horizonte do Norte",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -45320,7 +45941,7 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-05": {
       "preco": 138.7,
@@ -45341,14 +45962,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -45361,6 +45982,13 @@
      ],
      [
       "2026-12-04",
+      140.0,
+      140.0,
+      140.0,
+      1
+     ],
+     [
+      "2026-12-05",
       140.0,
       140.0,
       140.0,
@@ -45490,7 +46118,7 @@
       "cidade": "Rancharia",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-06": {
       "preco": 143.5,
@@ -45518,14 +46146,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      },
      "2027-02": {
       "preco": 136.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-04"
+      "visto": "2026-12-05"
      }
     },
     "historico": [
@@ -45542,9 +46170,135 @@
       150.0,
       150.0,
       1
+     ],
+     [
+      "2026-12-05",
+      150.0,
+      150.0,
+      150.0,
+      1
      ]
     ],
     "slug": "barretos",
+    "ordem": 99
+   },
+   "mg-unai": {
+    "nome": "Unaí",
+    "uf": "MG",
+    "regiao": "Noroeste de Minas",
+    "serie": [
+     [
+      "2026-11-20",
+      148.21
+     ],
+     [
+      "2026-11-23",
+      148.92
+     ],
+     [
+      "2026-11-24",
+      149.87
+     ],
+     [
+      "2026-11-25",
+      150.13
+     ],
+     [
+      "2026-11-26",
+      150.08
+     ],
+     [
+      "2026-11-27",
+      149.34
+     ],
+     [
+      "2026-11-30",
+      146.26
+     ],
+     [
+      "2026-12-01",
+      145.06
+     ],
+     [
+      "2026-12-02",
+      142.61
+     ],
+     [
+      "2026-12-03",
+      146.58
+     ]
+    ],
+    "ofertas": [
+     {
+      "cidade": "Unaí",
+      "uf": "MG",
+      "preco": 147.0,
+      "comFrete": 146.46,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-04 22:08"
+     },
+     {
+      "cidade": "Inhumas",
+      "uf": "GO",
+      "preco": 150.0,
+      "comFrete": 139.95,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-11-30 10:21"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 131.0,
+      "comFrete": 122.3,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 130.6,
+      "comFrete": 121.9,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-04 17:45"
+     }
+    ],
+    "ultimas": {
+     "disp": {
+      "preco": 150.0,
+      "cidade": "Inhumas",
+      "uf": "GO",
+      "fob": false,
+      "visto": "2026-12-05"
+     },
+     "2027-02": {
+      "preco": 131.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-05"
+     },
+     "2027-03": {
+      "preco": 130.6,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-05"
+     }
+    },
+    "historico": [
+     [
+      "2026-12-05",
+      147.0,
+      147.0,
+      147.0,
+      1
+     ]
+    ],
+    "slug": "unai",
     "ordem": 99
    }
   },
@@ -45684,16 +46438,16 @@
       "tipo": "Soja Disponível"
      },
      {
-      "nome": "Norte Mato-grossense",
-      "preco": 133.02,
-      "var": 0.51,
+      "nome": "Sudeste MT",
+      "preco": 142.05,
+      "var": 0.19,
       "data": "2026-12-03",
       "tipo": "Soja Disponível"
      },
      {
-      "nome": "Sudeste MT",
-      "preco": 142.05,
-      "var": 0.19,
+      "nome": "Norte Mato-grossense",
+      "preco": 133.02,
+      "var": 0.51,
       "data": "2026-12-03",
       "tipo": "Soja Disponível"
      },
@@ -45707,9 +46461,9 @@
     ],
     "cidades": [
      {
-      "nome": "Água Boa",
-      "preco": 135.71,
-      "var": -1.31,
+      "nome": "Campo Novo do Parecis",
+      "preco": 135.32,
+      "var": 0.21,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45721,9 +46475,9 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Campo Novo do Parecis",
-      "preco": 135.32,
-      "var": 0.21,
+      "nome": "Água Boa",
+      "preco": 135.71,
+      "var": -1.31,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45763,6 +46517,13 @@
       "tipo": "Soja FOB"
      },
      {
+      "nome": "Rondonópolis",
+      "preco": 142.16,
+      "var": 0.01,
+      "data": "2026-12-03",
+      "tipo": "Soja FOB"
+     },
+     {
       "nome": "Querência",
       "preco": 134.94,
       "var": -0.4,
@@ -45780,13 +46541,6 @@
       "nome": "Sorriso",
       "preco": 134.14,
       "var": -0.16,
-      "data": "2026-12-03",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Rondonópolis",
-      "preco": 142.16,
-      "var": 0.01,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      }
@@ -45833,16 +46587,16 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Sidrolândia",
-      "preco": 151.81,
-      "var": -0.2,
+      "nome": "São Gabriel do Oeste",
+      "preco": 149.2,
+      "var": -1.56,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "São Gabriel do Oeste",
-      "preco": 149.2,
-      "var": -1.56,
+      "nome": "Sidrolândia",
+      "preco": 151.81,
+      "var": -0.2,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      }
@@ -45868,9 +46622,9 @@
     ],
     "cidades": [
      {
-      "nome": "Buritis",
-      "preco": 145.29,
-      "var": 2.1,
+      "nome": "Frutal",
+      "preco": 146.6,
+      "var": 1.23,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45882,16 +46636,9 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Patos de Minas",
-      "preco": 147.06,
-      "var": -0.04,
-      "data": "2026-12-03",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Frutal",
-      "preco": 146.6,
-      "var": 1.23,
+      "nome": "Buritis",
+      "preco": 145.29,
+      "var": 2.1,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45910,9 +46657,9 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Unaí",
-      "preco": 146.45,
-      "var": 1.1,
+      "nome": "Patos de Minas",
+      "preco": 147.06,
+      "var": -0.04,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45920,6 +46667,13 @@
       "nome": "Uberlândia",
       "preco": 140.93,
       "var": 2.15,
+      "data": "2026-12-03",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Unaí",
+      "preco": 146.45,
+      "var": 1.1,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      }
@@ -45955,16 +46709,16 @@
     ],
     "cidades": [
      {
-      "nome": "Cascavel",
-      "preco": 154.85,
-      "var": 0.89,
+      "nome": "Guarapuava",
+      "preco": 155.17,
+      "var": 0.26,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Guarapuava",
-      "preco": 155.17,
-      "var": 0.26,
+      "nome": "Cascavel",
+      "preco": 154.85,
+      "var": 0.89,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -45983,16 +46737,16 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Ponta Grossa",
-      "preco": 161.18,
-      "var": 0.44,
+      "nome": "Umuarama",
+      "preco": 150.74,
+      "var": 1.47,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Umuarama",
-      "preco": 150.74,
-      "var": 1.47,
+      "nome": "Ponta Grossa",
+      "preco": 161.18,
+      "var": 0.44,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      }
@@ -46095,16 +46849,16 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Paranapanema",
-      "preco": 155.99,
-      "var": -0.02,
+      "nome": "Itapeva",
+      "preco": 156.74,
+      "var": -0.03,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Itapeva",
-      "preco": 156.74,
-      "var": -0.03,
+      "nome": "Paranapanema",
+      "preco": 155.99,
+      "var": -0.02,
       "data": "2026-12-03",
       "tipo": "Soja FOB"
      },
@@ -71391,43 +72145,43 @@
   "acompanhar": {
    "ms|rio-verde-de-mato-grosso": "2026-12-03",
    "ms|sao-gabriel-do-oeste": "2026-12-04",
-   "mt|agua-boa": "2026-12-04",
-   "mt|campo-verde": "2026-12-04",
-   "mt|cuiaba": "2026-12-04",
-   "mt|itiquira": "2026-12-04",
-   "mt|matupa": "2026-12-04",
-   "mt|pontes-e-lacerda": "2026-12-04",
-   "mt|santa-rita-do-trivelato": "2026-12-04",
-   "mt|tangara-da-serra": "2026-12-04",
+   "mt|agua-boa": "2026-12-05",
+   "mt|campo-verde": "2026-12-05",
+   "mt|cuiaba": "2026-12-05",
+   "mt|itiquira": "2026-12-05",
+   "mt|matupa": "2026-12-05",
+   "mt|pontes-e-lacerda": "2026-12-05",
+   "mt|santa-rita-do-trivelato": "2026-12-05",
+   "mt|tangara-da-serra": "2026-12-05",
    "ro|cacoal": "2026-12-04",
    "ro|candeias-do-jamari": "2026-12-04",
    "ro|colorado-do-oeste": "2026-12-04",
-   "ro|porto-velho": "2026-12-04",
+   "ro|porto-velho": "2026-12-05",
    "ro|sao-francisco-do-guapore": "2026-12-04",
-   "ro|sao-miguel-do-guapore": "2026-12-04",
+   "ro|sao-miguel-do-guapore": "2026-12-05",
    "mt|juina": "2026-12-04",
    "mt|castanheira": "2026-12-04",
-   "mt|campos-de-julio": "2026-12-04",
-   "mt|sapezal": "2026-12-04",
-   "mt|campo-novo-do-parecis": "2026-12-04",
-   "mt|tapurah": "2026-12-04",
-   "mt|novo-horizonte-do-norte": "2026-12-04",
-   "mt|nova-mutum": "2026-12-04",
-   "mt|lucas-do-rio-verde": "2026-12-04",
-   "mt|sorriso": "2026-12-04",
-   "mt|nova-ubirata": "2026-12-04",
-   "mt|sinop": "2026-12-04",
-   "mt|vera": "2026-12-04",
+   "mt|campos-de-julio": "2026-12-05",
+   "mt|sapezal": "2026-12-05",
+   "mt|campo-novo-do-parecis": "2026-12-05",
+   "mt|tapurah": "2026-12-05",
+   "mt|novo-horizonte-do-norte": "2026-12-05",
+   "mt|nova-mutum": "2026-12-05",
+   "mt|lucas-do-rio-verde": "2026-12-05",
+   "mt|sorriso": "2026-12-05",
+   "mt|nova-ubirata": "2026-12-05",
+   "mt|sinop": "2026-12-05",
+   "mt|vera": "2026-12-05",
    "mt|claudia": "2026-12-04",
-   "mt|querencia": "2026-12-04",
-   "ro|vilhena": "2026-12-04",
-   "ro|cerejeiras": "2026-12-04",
+   "mt|querencia": "2026-12-05",
+   "ro|vilhena": "2026-12-05",
+   "ro|cerejeiras": "2026-12-05",
    "ms|maracaju": "2026-12-04",
    "mt|guaranta-do-norte": "2026-12-04",
    "mt|novo-mundo": "2026-12-04",
    "mt|nova-canaa-do-norte": "2026-12-04",
-   "mt|ipiranga-do-norte": "2026-12-04",
-   "mt|brasnorte": "2026-12-04",
+   "mt|ipiranga-do-norte": "2026-12-05",
+   "mt|brasnorte": "2026-12-05",
    "ms|amambai": "2026-12-04",
    "mt|paranaita": "2026-12-04",
    "pr|toledo": "2026-11-18",
@@ -71437,14 +72191,14 @@
    "pr|porto-barreiro": "2026-12-04",
    "pr|prudentopolis": "2026-12-04",
    "pr|renascenca": "2026-12-04",
-   "pr|paranagua": "2026-12-04",
+   "pr|paranagua": "2026-12-05",
    "pr|castro": "2026-12-04",
    "pr|arapoti": "2026-12-04",
    "mt|paranatinga": "2026-12-04",
    "mt|comodoro": "2026-12-04",
    "mt|porto-dos-gauchos": "2026-12-04",
    "mt|juara": "2026-12-04",
-   "mt|diamantino": "2026-12-04",
+   "mt|diamantino": "2026-12-05",
    "mt|rondonopolis": "2026-12-04",
    "ro|chupinguaia": "2026-12-04",
    "mt|nova-xavantina": "2026-12-04",
@@ -71456,68 +72210,68 @@
    "mt|lambari-d-oeste": "2026-12-04",
    "mt|feliz-natal": "2026-12-04",
    "pr|campo-mourao": "2026-11-28",
-   "rs|boa-vista-das-missoes": "2026-12-04",
-   "rs|nonoai": "2026-12-04",
+   "rs|boa-vista-das-missoes": "2026-12-05",
+   "rs|nonoai": "2026-12-05",
    "rs|palmeira-das-missoes": "2026-12-04",
-   "rs|erechim": "2026-12-04",
-   "rs|tenente-portela": "2026-12-04",
+   "rs|erechim": "2026-12-05",
+   "rs|tenente-portela": "2026-12-05",
    "pr|ventania": "2026-12-04",
-   "rs|sarandi": "2026-12-04",
-   "rs|tapejara": "2026-12-04",
-   "rs|cruz-alta": "2026-12-04",
-   "rs|carazinho": "2026-12-04",
+   "rs|sarandi": "2026-12-05",
+   "rs|tapejara": "2026-12-05",
+   "rs|cruz-alta": "2026-12-05",
+   "rs|carazinho": "2026-12-05",
    "pr|vere": "2026-12-04",
    "rs|panambi": "2026-12-04",
    "rs|bozano": "2026-12-04",
-   "rs|julio-de-castilhos": "2026-12-04",
-   "rs|passo-fundo": "2026-12-04",
-   "rs|sao-joao-da-urtiga": "2026-12-04",
-   "rs|tio-hugo": "2026-12-04",
+   "rs|julio-de-castilhos": "2026-12-05",
+   "rs|passo-fundo": "2026-12-05",
+   "rs|sao-joao-da-urtiga": "2026-12-05",
+   "rs|tio-hugo": "2026-12-05",
    "rs|coronel-bicaco": "2026-12-04",
    "rs|humaita": "2026-12-04",
-   "rs|campo-novo": "2026-12-04",
+   "rs|campo-novo": "2026-12-05",
    "rs|mato-castelhano": "2026-11-16",
    "rs|sao-borja": "2026-12-04",
    "rs|tupancireta": "2026-12-04",
-   "rs|santa-maria": "2026-12-04",
-   "rs|ibiruba": "2026-12-04",
-   "rs|coronel-barros": "2026-12-04",
+   "rs|santa-maria": "2026-12-05",
+   "rs|ibiruba": "2026-12-05",
+   "rs|coronel-barros": "2026-12-05",
    "rs|soledade": "2026-12-04",
-   "rs|rio-grande": "2026-12-04",
-   "rs|pelotas": "2026-12-04",
+   "rs|rio-grande": "2026-12-05",
+   "rs|pelotas": "2026-12-05",
    "rs|bage": "2026-12-04",
-   "rs|pantano-grande": "2026-12-04",
+   "rs|pantano-grande": "2026-12-05",
    "rs|dom-pedrito": "2026-12-04",
-   "rs|sao-gabriel": "2026-12-04",
+   "rs|sao-gabriel": "2026-12-05",
    "go|silvania": "2026-11-16",
-   "go|rio-verde": "2026-12-04",
+   "go|rio-verde": "2026-12-05",
    "go|catalao": "2026-12-01",
    "go|itumbiara": "2026-11-30",
    "ba|luis-eduardo-magalhaes": "2026-12-04",
-   "mg|uberlandia": "2026-12-04",
-   "mg|coromandel": "2026-12-04",
+   "mg|uberlandia": "2026-12-05",
+   "mg|coromandel": "2026-12-05",
    "mt|primavera-do-leste": "2026-12-04",
    "ro|cabixi": "2026-12-04",
-   "ba|barreiras": "2026-12-04",
+   "ba|barreiras": "2026-12-05",
    "mg|nova-ponte": "2026-11-20",
-   "mg|conceicao-das-alagoas": "2026-12-04",
+   "mg|conceicao-das-alagoas": "2026-12-05",
    "mg|uberaba": "2026-12-04",
    "go|jatai": "2026-12-04",
    "sp|jaboticabal": "2026-12-04",
    "mg|abaete": "2026-11-28",
-   "mg|frutal": "2026-12-04",
+   "mg|frutal": "2026-12-05",
    "pr|apucarana": "2026-11-28",
    "sp|macatuba": "2026-11-20",
    "pr|wenceslau-braz": "2026-12-04",
-   "rs|sao-martinho": "2026-12-04",
+   "rs|sao-martinho": "2026-12-05",
    "rs|tres-de-maio": "2026-12-04",
    "rs|nova-palma": "2026-12-04",
    "rs|itacurubi": "2026-12-04",
    "rs|sao-luiz-gonzaga": "2026-12-04",
-   "rs|bossoroca": "2026-12-04",
-   "rs|rolador": "2026-12-04",
+   "rs|bossoroca": "2026-12-05",
+   "rs|rolador": "2026-12-05",
    "rs|sananduva": "2026-12-04",
-   "mg|ibia": "2026-12-04",
+   "mg|ibia": "2026-12-05",
    "pr|santa-mariana": "2026-12-04",
    "ms|tres-lagoas": "2026-11-18",
    "pr|curiuva": "2026-12-04",
@@ -71535,7 +72289,7 @@
    "ma|sao-domingos-do-azeitao": "2026-12-04",
    "mg|sacramento": "2026-11-24",
    "mt|nova-maringa": "2026-11-25",
-   "go|goias": "2026-12-04",
+   "go|goias": "2026-12-05",
    "to|barra-do-ouro": "2026-12-04",
    "to|goiatins": "2026-12-04",
    "mt|alto-araguaia": "2026-11-28",
@@ -71546,7 +72300,7 @@
    "mt|confresa": "2026-12-04",
    "go|goiania": "2026-11-28",
    "mg|monte-alegre-de-minas": "2026-11-28",
-   "sp|ipaussu": "2026-12-04",
+   "sp|ipaussu": "2026-12-05",
    "rs|cachoeira-do-sul": "2026-11-28",
    "rs|capao-do-leao": "2026-11-28",
    "rs|capivari-do-sul": "2026-11-28",
@@ -71554,25 +72308,26 @@
    "ro|pimenteiras-do-oeste": "2026-12-04",
    "pa|novo-progresso": "2026-11-28",
    "pr|ribeirao-claro": "2026-12-01",
-   "go|inhumas": "2026-12-04",
+   "go|inhumas": "2026-12-05",
    "mg|tres-coracoes": "2026-12-03",
-   "mg|ribeirao-das-neves": "2026-12-04",
+   "mg|ribeirao-das-neves": "2026-12-05",
    "rs|santa-rosa": "2026-11-30",
-   "mg|madre-de-deus-de-minas": "2026-12-04",
-   "pa|barcarena": "2026-12-04",
-   "mg|araguari": "2026-12-04",
-   "sp|rancharia": "2026-12-04",
+   "mg|madre-de-deus-de-minas": "2026-12-05",
+   "pa|barcarena": "2026-12-05",
+   "mg|araguari": "2026-12-05",
+   "sp|rancharia": "2026-12-05",
    "pa|santana-do-araguaia": "2026-12-04",
-   "pr|cascavel": "2026-12-04",
-   "pa|belem": "2026-12-04",
+   "pr|cascavel": "2026-12-05",
+   "pa|belem": "2026-12-05",
    "mt|nova-monte-verde": "2026-12-04",
-   "go|acreuna": "2026-12-04",
-   "sp|barretos": "2026-12-04"
+   "go|acreuna": "2026-12-05",
+   "sp|barretos": "2026-12-05",
+   "mg|unai": "2026-12-05"
   },
   "varredura": {
-   "pos": 132,
+   "pos": 152,
    "voltas": 1,
-   "dia": "2026-12-04"
+   "dia": "2026-12-05"
   }
  },
  "focus": {
