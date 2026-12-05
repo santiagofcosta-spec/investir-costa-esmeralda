@@ -33,6 +33,9 @@
     'ROI': {nome:L('Retorno sobre o investimento','Retorno sobre la inversión'), fonte:L('cálculo do simulador','cálculo del simulador'),
       oque:L('Quanto o dinheiro aplicado rendeu, em %, depois dos custos.','Cuánto rindió el dinero invertido, en %, después de los costos.'),
       pratica:L('No simulador: (valor de venda líquido + aluguel − tudo o que foi pago) ÷ tudo o que foi pago.','En el simulador: (venta neta + alquiler − todo lo pagado) ÷ todo lo pagado.')},
+    'TIR': {nome:L('Taxa Interna de Retorno','Tasa Interna de Retorno'), fonte:L('cálculo do simulador','cálculo del simulador'),
+      oque:L('Quanto o seu dinheiro rendeu por ano, em média, levando em conta quando cada valor saiu e quando voltou para você.','Cuánto rindió su dinero por año, en promedio, teniendo en cuenta cuándo salió cada valor y cuándo volvió a usted.'),
+      pratica:L('No simulador entram, mês a mês: entrada e custos de compra, parcelas, aluguel líquido e, no fim, a venda já sem dívida, corretagem e imposto. Dá para comparar direto com o CDI ao ano.','En el simulador entran, mes a mes: anticipo y costos de compra, cuotas, alquiler neto y, al final, la venta ya sin deuda, comisión e impuesto. Se puede comparar directo con el CDI anual.')},
     'ITBI': {nome:L('Imposto sobre Transmissão de Bens Imóveis','Impuesto sobre Transmisión de Inmuebles'), fonte:L('prefeitura','municipalidad'),
       oque:L('Imposto municipal pago por quem compra, na transferência da escritura.','Impuesto municipal que paga el comprador al transferir la escritura.'),
       pratica:L('No simulador entra junto com cartório e registro (cerca de 3,5% do valor).','En el simulador entra junto con escribanía y registro (cerca del 3,5% del valor).')},
@@ -64,7 +67,7 @@
   // apelidos -> chave
   const ALIAS = {'CUB':'CUB/SC','cub':'CUB/SC','SELIC':'Selic','Fipezap':'FipeZap','FIPEZAP':'FipeZap','Holding':'holding','custo de oportunidade':'Custo de oportunidade','Custo de Oportunidade':'Custo de oportunidade','saca de 60 kg':'Saca 60 kg','saca 60 kg':'Saca 60 kg','Saca 60kg':'Saca 60 kg','saca 60kg':'Saca 60 kg'};
   const chave = t => GLOSS[t] ? t : ALIAS[t];
-  const RX = /(CUB\/SC|IGP-M|IVG-R|FipeZap|Fipezap|Custo de [Oo]portunidade|custo de oportunidade|[Ss]aca (?:de )?60 ?kg|\b(?:CUB|IPCA|CDI|Selic|SELIC|INCC|PTAX|VGV|ROI|ITBI|ITCMD|Focus|Copom|[Hh]olding)\b)/g;
+  const RX = /(CUB\/SC|IGP-M|IVG-R|FipeZap|Fipezap|Custo de [Oo]portunidade|custo de oportunidade|[Ss]aca (?:de )?60 ?kg|\b(?:CUB|IPCA|CDI|Selic|SELIC|INCC|PTAX|VGV|ROI|TIR|ITBI|ITCMD|Focus|Copom|[Hh]olding)\b)/g;
   const PULA = 'SCRIPT,STYLE,NOSCRIPT,TEXTAREA,INPUT,SELECT,OPTION,BUTTON,A,CANVAS,SVG,TITLE,LABEL,ABBR,CODE,PRE,H1';
   const PULA_SEL = '.glo-pop,#glo-drawer,.glo-btn,#aprModo,[contenteditable],.no-glo,nav,.tabs,.nav4,#bloqueio';
 
