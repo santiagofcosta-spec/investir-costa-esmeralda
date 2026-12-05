@@ -12,6 +12,11 @@
   const CFG = window.RASTREIO_CONFIG || {};
   const PIXEL = /^\d{8,20}$/.test(String(CFG.metaPixel || '')) ? String(CFG.metaPixel) : '';
   const GTAG = /^(G|AW)-[A-Z0-9]{4,20}$/i.test(String(CFG.googleTag || '')) ? String(CFG.googleTag) : '';
+  // Gravação do lead no banco (etapa 2): só com apiLeads (https) e chavePublica preenchidos em rastreio-config.js.
+  const API = /^https:\/\/[a-z0-9.-]+(\/[A-Za-z0-9._\/-]*)?$/.test(String(CFG.apiLeads || '')) ? String(CFG.apiLeads) : '';
+  const CHAVE = /^[A-Za-z0-9._-]{20,400}$/.test(String(CFG.chavePublica || '')) ? String(CFG.chavePublica) : '';
+  const GRAVA = !!(API && CHAVE);
+  window.LEAD_GRAVA = GRAVA;
   const ctt = (typeof CONTATO !== 'undefined') ? CONTATO : {primeiroNome:'Santiago', whatsapp:'5547992176060'};
   const limpa = s => String(s || '').replace(/[<>"'`\\]/g, '').trim().slice(0, 80);
 
@@ -28,11 +33,14 @@
     }catch{}
     return nova;
   })();
-  // comPerfil=false: para Meta/Google, que nunca recebem o perfil (regra de 04/12); a mensagem do WhatsApp leva
-  const origemTxt = (comPerfil = true) => {
-    // sem perfil, também tira do nome da campanha as marcas de faixa (private, ultra, 8mais...)
-    const semFaixa = t => comPerfil || !t ? t : t.replace(/(^|[-_ ])(private-desk|private|ultra|8mais|3a8|altissimo)(?=$|[-_ ])/gi, '$1x').slice(0, 60);
-    const o = origem, partes = [o.utm_source, semFaixa(o.utm_campaign), o.praca && ('praça ' + o.praca), semFaixa(o.utm_content), comPerfil && o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean);
+  // completo = mensagem do WhatsApp. Para Meta/Google (completo=false) vai só uma lista fechada: fonte e praça,
+  // com caracteres limitados. Campanha, anúncio e perfil ficam de fora (a Meta e o Google já sabem a campanha).
+  const seguro = t => String(t || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+  const origemTxt = (completo = true) => {
+    const o = origem;
+    const partes = completo
+      ? [o.utm_source, o.utm_campaign, o.praca && ('praça ' + o.praca), o.utm_content, o.perfil && ('perfil ' + o.perfil), !o.utm_source && o.clique].filter(Boolean)
+      : [seguro(o.utm_source), o.praca && ('praça ' + seguro(o.praca)), !o.utm_source && seguro(o.clique)].filter(Boolean);
     return partes.length ? partes.join(' · ') : L('site (acesso direto)','sitio (acceso directo)');
   };
 
@@ -64,6 +72,24 @@
     try{ if(ligado) (window.dataLayer = window.dataLayer || []).push({event: 'sfc_' + tipo, ...d}); }catch{}
   }
   window.eventoSite = evento;
+
+  /* ---------- gravar o lead (etapa 2) ----------
+     Não espera a resposta: o WhatsApp abre na hora, como sempre. Se o servidor falhar, nada muda para o visitante.
+     Só é chamado depois da autorização marcada. */
+  function gravarLead(dados){
+    if(!GRAVA) return;
+    try{
+      const ctl = new AbortController(); setTimeout(() => ctl.abort(), 8000);
+      fetch(API, {method:'POST', mode:'cors', credentials:'omit', keepalive:true, signal:ctl.signal,
+        headers:{'content-type':'application/json', apikey: CHAVE},
+        body: JSON.stringify(Object.assign({idioma: ES ? 'es' : 'pt', origem, origemTexto: origemTxt()}, dados))}).catch(() => {});
+    }catch{}
+  }
+  window.gravarLead = gravarLead;
+  // texto da autorização: quando grava no banco, diz que guarda os dados (LGPD). Texto a revisar pelo Santiago antes de ligar.
+  const autorizacao = (pt, es) => GRAVA ? L(
+      `Autorizo ${ctt.primeiroNome} a guardar estes dados e a falar comigo pelo WhatsApp sobre esta análise. Posso pedir para apagar quando quiser.`,
+      `Autorizo a ${ctt.primeiroNome} a guardar estos datos y a contactarme por WhatsApp sobre este análisis. Puedo pedir que se borren cuando quiera.`) : L(pt, es);
 
   function aviso(){
     if(!(PIXEL || GTAG)) return;
@@ -103,10 +129,11 @@
           <label>${L('Objetivo principal','Objetivo principal')}<select name="obj" required><option value="">${L('Escolha','Elija')}</option>${opts(OBJ)}</select></label>
           <label>${L('Quanto pretende investir','Cuánto piensa invertir')}<select name="faixa" required><option value="">${L('Escolha','Elija')}</option>${opts(FAIXA, pre)}</select></label>
           <label>${L('Quando','Cuándo')}<select name="prazo"><option value="">${L('Escolha','Elija')}</option>${opts(PRAZO)}</select></label>
-          <label class="an-ck"><input type="checkbox" name="ok" required> <span>${L(`Autorizo ${ctt.primeiroNome} a falar comigo pelo WhatsApp sobre esta análise.`,`Autorizo a ${ctt.primeiroNome} a contactarme por WhatsApp sobre este análisis.`)}</span></label>
+          <label class="an-ck"><input type="checkbox" name="ok" required> <span class="an-aut">${autorizacao(`Autorizo ${ctt.primeiroNome} a falar comigo pelo WhatsApp sobre esta análise.`,`Autorizo a ${ctt.primeiroNome} a contactarme por WhatsApp sobre este análisis.`)}</span></label>
+          <label class="an-hp" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
           <p class="an-err" role="alert" hidden></p>
           <button type="submit" class="an-cta">${L('Solicitar minha análise','Solicitar mi análisis')}</button>
-          <p class="an-lgpd">${L('Seus dados vão só para o WhatsApp do consultor, na mensagem que você mesmo envia. Não ficam salvos neste site.','Sus datos van solo al WhatsApp del consultor, en el mensaje que usted mismo envía. No quedan guardados en este sitio.')}</p>
+          <p class="an-lgpd">${GRAVA ? L('Seus dados ficam guardados com segurança, só para o consultor responder você. Nada vai para anúncios. Para apagar, é só pedir pelo WhatsApp.','Sus datos quedan guardados con seguridad, solo para que el consultor le responda. Nada va a anuncios. Para borrarlos, basta pedirlo por WhatsApp.') : L('Seus dados vão só para o WhatsApp do consultor, na mensagem que você mesmo envia. Não ficam salvos neste site.','Sus datos van solo al WhatsApp del consultor, en el mensaje que usted mismo envía. No quedan guardados en este sitio.')}</p>
         </form>
       </div>
       <div class="an-passo" data-p="2" hidden>
@@ -140,6 +167,8 @@
       '', `(${L('origem','origen')}: ${origemTxt()})`
     ].filter(x => x !== null);
     const url = `https://wa.me/${ctt.whatsapp}?text=${encodeURIComponent(linhas.join('\n'))}`;
+    gravarLead({canal:'site-analise', nome: v('nome'), fone, cidade: v('cidade'), obj: v('obj'), faixa: v('faixa'), prazo: v('prazo'),
+      contexto, ok: true, consentimento: dlg.querySelector('.an-aut').textContent.trim(), site: f.elements.site.value});
     evento('lead', {objetivo: v('obj'), prazo: v('prazo') || 'nd', content_name: 'analise-personalizada'});   // sem faixa de valor: dado financeiro não vai para Meta/Google
     dlg.querySelector('#anWaDe').href = url;
     dlg.querySelector('[data-p="1"]').hidden = true; dlg.querySelector('[data-p="2"]').hidden = false;

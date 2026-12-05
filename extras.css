@@ -249,3 +249,4 @@ html.an-aberto,html.an-aberto body{overflow:hidden!important}
 .res-esc [data-r][aria-pressed="true"]::before{content:"✓ "}
 @media print{.res-esc{display:none}}
 @media (max-width:600px){.res-esc{width:100%;justify-content:stretch}.res-esc .btn-util{flex:1 1 40%;justify-content:center}}
+.an-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
