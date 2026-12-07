@@ -4,42 +4,6 @@
    "t": "2026-12-01 13:05",
    "lado": "compra",
    "tipo": "subiu",
-   "preco": 123.05,
-   "antes": 122.4,
-   "cidade": "Sapezal",
-   "uf": "MT",
-   "entrega": "disponível",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-01 13:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 123.05,
-   "antes": 122.35,
-   "cidade": "Campos de Júlio",
-   "uf": "MT",
-   "entrega": "entrega 05/27",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-01 13:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 118.1,
-   "antes": 117.5,
-   "cidade": "Campos de Júlio",
-   "uf": "MT",
-   "entrega": "entrega 04/27",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-01 13:05",
-   "lado": "compra",
-   "tipo": "subiu",
    "preco": 125.35,
    "antes": 124.65,
    "cidade": "Campos de Júlio",
@@ -3599,6 +3563,42 @@
    "entrega": "disponível",
    "fob": true,
    "sc": 3
+  },
+  {
+   "t": "2026-12-07 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 124.7,
+   "antes": 124.2,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-07 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 123.55,
+   "antes": 123.05,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-07 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 120.35,
+   "antes": 119.8,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3606,29 +3606,33 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-07 15:05",
- "lido": "2026-12-07 15:05",
+ "verificado": "2026-12-07 16:05",
+ "lido": "2026-12-07 16:05",
  "resumo": {
   "dia": "2026-12-07",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 123.1,
+     "compra_max": 123.25,
      "compra_abertura": 127.35
     },
     "Disponível": {
-     "compra_max": 126.95,
-     "compra_abertura": 128.45
+     "compra_max": 127.15,
+     "compra_abertura": 128.45,
+     "venda_min": 142.0,
+     "venda_abertura": 142.0
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 123.3,
+     "compra_max": 123.4,
      "compra_abertura": 121.65
     },
     "Disponível": {
-     "compra_max": 125.35,
-     "compra_abertura": 126.9
+     "compra_max": 125.55,
+     "compra_abertura": 126.9,
+     "venda_min": 142.0,
+     "venda_abertura": 142.0
     }
    },
    "Campos de Júlio/MT": {
