@@ -91,10 +91,10 @@
    "txt": "Indicador Cepea/Esalq Paranaguá, fechamento de 17/12/2021"
   },
   "hoje": {
-   "data": "07/12/2026",
-   "v": 164.97,
-   "txt": "Indicador Cepea/Esalq Paranaguá, 07/12/2026",
-   "atualizado": "2026-12-08",
+   "data": "08/12/2026",
+   "v": 166.91,
+   "txt": "Indicador Cepea/Esalq Paranaguá, 08/12/2026",
+   "atualizado": "2026-12-09",
    "validadeDias": 10,
    "auto": true,
    "nome": "Soja em Paranaguá (Cepea)"
@@ -145,7 +145,7 @@
   "aliquota": 0.02,
   "aliquotaDesde": 2019,
   "aliquotaTxt": "2% desde a Lei Municipal 2.704/2018 (era 3% pela Lei 2.145/2014)",
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "validadeDias": 400,
   "auto": true,
   "serie": [
