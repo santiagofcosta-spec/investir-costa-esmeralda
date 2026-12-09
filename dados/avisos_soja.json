@@ -1,18 +1,6 @@
 {
  "avisos": [
   {
-   "t": "2026-12-01 18:05",
-   "lado": "compra",
-   "tipo": "nova",
-   "preco": 125.65,
-   "antes": null,
-   "cidade": "Nova Mutum",
-   "uf": "MT",
-   "entrega": "entrega 05/27",
-   "fob": true,
-   "sc": null
-  },
-  {
    "t": "2026-12-02 08:05",
    "lado": "compra",
    "tipo": "nova",
@@ -3606,45 +3594,45 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-08 16:05",
- "lido": "2026-12-08 16:05",
+ "verificado": "2026-12-09 08:05",
+ "lido": "2026-12-09 08:05",
  "resumo": {
-  "dia": "2026-12-08",
+  "dia": "2026-12-09",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
      "compra_max": 124.25,
-     "compra_abertura": 123.45
+     "compra_abertura": 124.25
     },
     "Disponível": {
-     "compra_max": 129.25,
-     "compra_abertura": 127.5,
+     "compra_max": 129.35,
+     "compra_abertura": 129.35,
      "venda_min": 125.0,
-     "venda_abertura": 142.0
+     "venda_abertura": 125.0
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 125.35,
-     "compra_abertura": 122.25
+     "compra_max": 124.2,
+     "compra_abertura": 124.2
     },
     "Disponível": {
-     "compra_max": 127.65,
-     "compra_abertura": 125.9,
+     "compra_max": 127.8,
+     "compra_abertura": 127.8,
      "venda_min": 125.0,
-     "venda_abertura": 142.0
+     "venda_abertura": 125.0
     }
    },
    "Campos de Júlio/MT": {
     "2027": {
-     "compra_max": 125.35,
-     "compra_abertura": 122.25
+     "compra_max": 124.2,
+     "compra_abertura": 124.2
     },
     "Disponível": {
-     "compra_max": 127.65,
-     "compra_abertura": 125.9,
+     "compra_max": 127.8,
+     "compra_abertura": 127.8,
      "venda_min": 125.0,
-     "venda_abertura": 142.0
+     "venda_abertura": 125.0
     }
    }
   }
