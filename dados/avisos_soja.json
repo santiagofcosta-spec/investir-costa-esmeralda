@@ -4,66 +4,6 @@
    "t": "2026-12-03 07:05",
    "lado": "compra",
    "tipo": "subiu",
-   "preco": 125.1,
-   "antes": 124.45,
-   "cidade": "Vilhena",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 07:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 121.8,
-   "antes": 121.15,
-   "cidade": "Vilhena",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": false,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 07:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 124.0,
-   "antes": 123.35,
-   "cidade": "Cerejeiras",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 07:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 127.6,
-   "antes": 126.95,
-   "cidade": "São Miguel do Guaporé",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 07:05",
-   "lado": "compra",
-   "tipo": "subiu",
-   "preco": 122.3,
-   "antes": 121.65,
-   "cidade": "Cerejeiras",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": false,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 07:05",
-   "lado": "compra",
-   "tipo": "subiu",
    "preco": 126.0,
    "antes": 125.4,
    "cidade": "Campos de Júlio",
@@ -3599,6 +3539,66 @@
    "entrega": "entrega 07/27",
    "fob": true,
    "sc": null
+  },
+  {
+   "t": "2026-12-09 14:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 127.35,
+   "antes": 126.8,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-09 14:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 124.15,
+   "antes": 123.65,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": false,
+   "sc": null
+  },
+  {
+   "t": "2026-12-09 14:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 126.2,
+   "antes": 125.7,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-09 14:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 129.85,
+   "antes": 129.3,
+   "cidade": "São Miguel do Guaporé",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-09 14:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 124.55,
+   "antes": 124.0,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": false,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3606,18 +3606,18 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-09 13:05",
- "lido": "2026-12-09 13:05",
+ "verificado": "2026-12-09 14:05",
+ "lido": "2026-12-09 14:05",
  "resumo": {
   "dia": "2026-12-09",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 123.15,
+     "compra_max": 123.6,
      "compra_abertura": 124.25
     },
     "Disponível": {
-     "compra_max": 129.3,
+     "compra_max": 129.85,
      "compra_abertura": 129.35,
      "venda_min": 125.0,
      "venda_abertura": 125.0
