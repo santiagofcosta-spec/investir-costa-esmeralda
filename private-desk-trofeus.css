@@ -135,3 +135,5 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;bac
 .cons-bar .cons-ok{background:var(--au);color:#0A0A0B}
 @media (max-width:560px){.pd-tb .pd-o,.pd-tb th:last-child{display:none}.pd-tb td,.pd-tb th{padding-right:8px}}
 .pd-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+/* 2.6: 2ª caixa (acompanhamento), separada e desmarcada */
+.pd-acomp{font-size:12.5px!important;border-top:1px solid rgba(197,160,89,.18);padding-top:10px}

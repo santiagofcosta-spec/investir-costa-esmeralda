@@ -84,10 +84,22 @@
       const ctl = new AbortController(); setTimeout(() => ctl.abort(), 8000);
       fetch(API, {method:'POST', mode:'cors', credentials:'omit', keepalive:true, signal:ctl.signal,
         headers:{'content-type':'application/json', apikey: CHAVE},
-        body: JSON.stringify(Object.assign({idioma: ES ? 'es' : 'pt', origem, origemTexto: origemTxt()}, dados))}).catch(() => {});
+        body: JSON.stringify(Object.assign({idioma: ES ? 'es' : 'pt', origem, origemTexto: origemTxt()}, dados))})
+        // 2.6: só com a 2ª caixa marcada o banco devolve a chave do acompanhamento (guardada só neste navegador)
+        .then(r => r.ok ? r.json() : null).then(j => { if(dados.acompanhar && j && j.chave && window.acompanhamentoGuardar) window.acompanhamentoGuardar(j.chave); })
+        .catch(() => {});
     }catch{}
   }
   window.gravarLead = gravarLead;
+  /* 2.6 · 2ª caixa: SEPARADA, DESMARCADA e NÃO obrigatória (decisão do Santiago, 07/12). Só aparece com o banco ligado.
+     Texto em português aprovado pelo Santiago em 07/12; a versão em espanhol é tradução (a revisar por ele). */
+  const ACOMP = {
+    pt: 'Autorizo também que o site registre, associado ao meu cadastro, as páginas, plantas, tours e simulações que eu visitar após enviar este formulário, apenas para o consultor entender o que me interessa. Estes dados não são enviados à Meta nem ao Google. Posso pedir a exclusão a qualquer momento.',
+    es: 'Autorizo también que el sitio registre, asociado a mi registro, las páginas, plantas, tours y simulaciones que visite después de enviar este formulario, solo para que el consultor entienda lo que me interesa. Estos datos no se envían a Meta ni a Google. Puedo pedir que se borren en cualquier momento.'};
+  window.caixaAcompanhar = cls => GRAVA ? `<label class="${cls}-ck ${cls}-acomp"><input type="checkbox" name="acomp"> <span class="${cls}-acomp-txt">${ES ? ACOMP.es : ACOMP.pt}</span></label>` : '';
+  // o que vai junto do lead: só com a caixa marcada (true de verdade) e com o texto exato que o cliente viu
+  window.dadosAcompanhar = form => { const c = form && form.elements.acomp; if(!GRAVA || !c || !c.checked) return {};
+    const t = form.querySelector('[class$="-acomp-txt"]'); return {acompanhar: true, acompanharTexto: t ? t.textContent.trim() : ''}; };
   // texto da autorização: quando grava no banco, diz que guarda os dados (LGPD). Texto a revisar pelo Santiago antes de ligar.
   const autorizacao = (pt, es) => GRAVA ? L(
       `Autorizo ${ctt.primeiroNome} a guardar estes dados e a falar comigo pelo WhatsApp sobre esta análise. Posso pedir para apagar quando quiser.`,
@@ -132,6 +144,7 @@
           <label>${L('Quanto pretende investir','Cuánto piensa invertir')}<select name="faixa" required><option value="">${L('Escolha','Elija')}</option>${opts(FAIXA, pre)}</select></label>
           <label>${L('Quando','Cuándo')}<select name="prazo"><option value="">${L('Escolha','Elija')}</option>${opts(PRAZO)}</select></label>
           <label class="an-ck"><input type="checkbox" name="ok" required> <span class="an-aut">${autorizacao(`Autorizo ${ctt.primeiroNome} a falar comigo pelo WhatsApp sobre esta análise.`,`Autorizo a ${ctt.primeiroNome} a contactarme por WhatsApp sobre este análisis.`)}</span></label>
+          ${window.caixaAcompanhar('an')}
           <label class="an-hp" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
           <p class="an-err" role="alert" hidden></p>
           <button type="submit" class="an-cta">${L('Solicitar minha análise','Solicitar mi análisis')}</button>
@@ -170,7 +183,7 @@
     ].filter(x => x !== null);
     const url = `https://wa.me/${ctt.whatsapp}?text=${encodeURIComponent(linhas.join('\n'))}`;
     gravarLead({canal:'site-analise', nome: v('nome'), fone, cidade: v('cidade'), obj: v('obj'), faixa: v('faixa'), prazo: v('prazo'),
-      contexto, ok: true, consentimento: dlg.querySelector('.an-aut').textContent.trim(), site: f.elements.site.value});
+      contexto, ok: true, consentimento: dlg.querySelector('.an-aut').textContent.trim(), site: f.elements.site.value, ...window.dadosAcompanhar(f)});
     evento('lead', {objetivo: v('obj'), prazo: v('prazo') || 'nd', content_name: 'analise-personalizada'});   // sem faixa de valor: dado financeiro não vai para Meta/Google
     dlg.querySelector('#anWaDe').href = url;
     dlg.querySelector('[data-p="1"]').hidden = true; dlg.querySelector('[data-p="2"]').hidden = false;
