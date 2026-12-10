@@ -80,6 +80,8 @@
      Só é chamado depois da autorização marcada. */
   function gravarLead(dados){
     if(!GRAVA) return;
+    // 2.6: formulário sem a 2ª caixa apaga deste navegador qualquer chave de acompanhamento anterior
+    if(!dados.acompanhar && window.acompanhamentoApagar) window.acompanhamentoApagar();
     try{
       const ctl = new AbortController(); setTimeout(() => ctl.abort(), 8000);
       fetch(API, {method:'POST', mode:'cors', credentials:'omit', keepalive:true, signal:ctl.signal,

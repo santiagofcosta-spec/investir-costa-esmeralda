@@ -8,16 +8,23 @@
   'use strict';
   const CFG = window.RASTREIO_CONFIG || {};
   const API_LEADS = /^https:\/\/[a-z0-9.-]+\/functions\/v1\/leads$/.test(String(CFG.apiLeads || '')) ? String(CFG.apiLeads) : '';
-  const CHAVE_PUB = /^[A-Za-z0-9._-]{20,400}$/.test(String(CFG.chavePublica || '')) ? String(CFG.chavePublica) : '';
+  const CHAVE_PUB = /^sb_publishable_[A-Za-z0-9_-]{16,200}$/.test(String(CFG.chavePublica || '')) ? String(CFG.chavePublica) : '';
   const API = API_LEADS ? API_LEADS.replace(/\/leads$/, '/site-eventos') : '';
-  const K = 'sfcAcomp', DIA = 'sfcAcompDia';
+  const K = 'sfcAcomp', DIA = 'sfcAcompDia', EM = 'sfcAcompEm', VALIDADE_DIAS = 180;
   const ler = (k, s = localStorage) => { try{ return s.getItem(k); }catch{ return null; } };
   const gravar = (k, v, s = localStorage) => { try{ s.setItem(k, v); }catch{} };
-  const chave = () => { const c = ler(K); return c && /^[A-Za-z0-9_-]{43}$/.test(c) ? c : ''; };
+  const apagar = () => { try{ [K, DIA, EM].forEach(k => localStorage.removeItem(k)); }catch{} };
+  // a chave vale 180 dias a partir da autorização; depois disso some deste navegador
+  const chave = () => { const c = ler(K), em = Number(ler(EM) || 0);
+    if(!c) return '';
+    if(!/^[A-Za-z0-9_-]{43}$/.test(c) || !em || Date.now() - em > VALIDADE_DIAS * 864e5){ apagar(); return ''; }
+    return c; };
+  // novo formulário SEM a 2ª caixa neste navegador (outra pessoa ou mudou de ideia): a chave antiga sai daqui
+  window.acompanhamentoApagar = apagar;
   const rot = t => String(t || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
 
   // o formulário chama isto quando o banco devolve a chave (só se a 2ª caixa foi marcada)
-  window.acompanhamentoGuardar = c => { if(/^[A-Za-z0-9_-]{43}$/.test(String(c || ''))){ gravar(K, c); gravar(DIA, hojeTxt()); } };
+  window.acompanhamentoGuardar = c => { if(/^[A-Za-z0-9_-]{43}$/.test(String(c || ''))){ gravar(K, c); gravar(DIA, hojeTxt()); gravar(EM, String(Date.now())); } };
   const hojeTxt = () => new Date().toLocaleDateString('en-CA', {timeZone: 'America/Sao_Paulo'});
 
   function enviar(tipo, alvo){
