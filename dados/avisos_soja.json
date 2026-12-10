@@ -4,18 +4,6 @@
    "t": "2026-12-03 18:05",
    "lado": "compra",
    "tipo": "subiu",
-   "preco": 121.2,
-   "antes": 120.7,
-   "cidade": "Vilhena",
-   "uf": "RO",
-   "entrega": "entrega 02/27",
-   "fob": false,
-   "sc": null
-  },
-  {
-   "t": "2026-12-03 18:05",
-   "lado": "compra",
-   "tipo": "subiu",
    "preco": 125.65,
    "antes": 124.75,
    "cidade": "Sapezal",
@@ -3599,6 +3587,18 @@
    "entrega": "entrega 01/27",
    "fob": true,
    "sc": null
+  },
+  {
+   "t": "2026-12-10 16:05",
+   "lado": "compra",
+   "tipo": "nova",
+   "preco": 123.05,
+   "antes": null,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 03/27",
+   "fob": true,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3606,18 +3606,18 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-10 14:05",
- "lido": "2026-12-10 14:05",
+ "verificado": "2026-12-10 16:05",
+ "lido": "2026-12-10 16:05",
  "resumo": {
   "dia": "2026-12-10",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 125.2,
+     "compra_max": 124.6,
      "compra_abertura": 124.4
     },
     "Disponível": {
-     "compra_max": 129.65,
+     "compra_max": 129.25,
      "compra_abertura": 129.6,
      "venda_min": 125.0,
      "venda_abertura": 125.0
@@ -3625,11 +3625,11 @@
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 130.65,
+     "compra_max": 130.6,
      "compra_abertura": 121.15
     },
     "Disponível": {
-     "compra_max": 128.05,
+     "compra_max": 127.65,
      "compra_abertura": 128.0,
      "venda_min": 125.0,
      "venda_abertura": 125.0
@@ -3637,11 +3637,11 @@
    },
    "Campos de Júlio/MT": {
     "2027": {
-     "compra_max": 130.05,
+     "compra_max": 129.95,
      "compra_abertura": 128.05
     },
     "Disponível": {
-     "compra_max": 128.05,
+     "compra_max": 127.65,
      "compra_abertura": 128.0,
      "venda_min": 125.0,
      "venda_abertura": 125.0
