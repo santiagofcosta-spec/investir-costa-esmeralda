@@ -4,54 +4,6 @@
    "t": "2026-12-04 10:05",
    "lado": "compra",
    "tipo": "nova",
-   "preco": 116.9,
-   "antes": null,
-   "cidade": "Cerejeiras",
-   "uf": "RO",
-   "entrega": "entrega 03/27",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-04 10:05",
-   "lado": "compra",
-   "tipo": "nova",
-   "preco": 116.5,
-   "antes": null,
-   "cidade": "Cerejeiras",
-   "uf": "RO",
-   "entrega": "entrega 04/27",
-   "fob": false,
-   "sc": null
-  },
-  {
-   "t": "2026-12-04 10:05",
-   "lado": "compra",
-   "tipo": "nova",
-   "preco": 119.9,
-   "antes": null,
-   "cidade": "Sapezal",
-   "uf": "MT",
-   "entrega": "entrega 04/27",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-04 10:05",
-   "lado": "compra",
-   "tipo": "nova",
-   "preco": 118.4,
-   "antes": null,
-   "cidade": "Sapezal",
-   "uf": "MT",
-   "entrega": "entrega 03/27",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-04 10:05",
-   "lado": "compra",
-   "tipo": "nova",
    "preco": 120.05,
    "antes": null,
    "cidade": "Campo Novo do Parecis",
@@ -3599,6 +3551,54 @@
    "entrega": "entrega 05/27",
    "fob": true,
    "sc": null
+  },
+  {
+   "t": "2026-12-11 07:05",
+   "lado": "compra",
+   "tipo": "nova",
+   "preco": 119.9,
+   "antes": null,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-11 07:05",
+   "lado": "compra",
+   "tipo": "nova",
+   "preco": 125.3,
+   "antes": null,
+   "cidade": "São Miguel do Guaporé",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-11 07:05",
+   "lado": "compra",
+   "tipo": "nova",
+   "preco": 118.15,
+   "antes": null,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "entrega 03/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-11 07:05",
+   "lado": "compra",
+   "tipo": "nova",
+   "preco": 117.95,
+   "antes": null,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": false,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3606,43 +3606,43 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-10 18:05",
- "lido": "2026-12-10 18:05",
+ "verificado": "2026-12-11 07:05",
+ "lido": "2026-12-11 07:05",
  "resumo": {
-  "dia": "2026-12-10",
+  "dia": "2026-12-11",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 124.05,
-     "compra_abertura": 124.4
+     "compra_max": 125.3,
+     "compra_abertura": 125.3
     },
     "Disponível": {
-     "compra_max": 127.45,
-     "compra_abertura": 129.6,
+     "compra_max": 127.8,
+     "compra_abertura": 127.8,
      "venda_min": 125.0,
      "venda_abertura": 125.0
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 122.1,
-     "compra_abertura": 121.15
+     "compra_max": 122.05,
+     "compra_abertura": 122.05
     },
     "Disponível": {
-     "compra_max": 126.3,
-     "compra_abertura": 128.0,
+     "compra_max": 126.25,
+     "compra_abertura": 126.25,
      "venda_min": 125.0,
      "venda_abertura": 125.0
     }
    },
    "Campos de Júlio/MT": {
     "2027": {
-     "compra_max": 128.85,
-     "compra_abertura": 128.05
+     "compra_max": 128.6,
+     "compra_abertura": 128.6
     },
     "Disponível": {
-     "compra_max": 126.5,
-     "compra_abertura": 128.0,
+     "compra_max": 126.25,
+     "compra_abertura": 126.25,
      "venda_min": 125.0,
      "venda_abertura": 125.0
     }
