@@ -56,7 +56,8 @@
   const perg=(id,txt,ops)=>`<div class="tres-q" data-q="${id}"><span>${txt}</span><div>${ops.map(x=>`<button type="button" aria-pressed="false">${x}</button>`).join('')}</div></div>`;
   sec.innerHTML=`<div class="tres-top">
       <div><div class="sfc-k" data-p="1">${T('Mesmo dinheiro, três caminhos','Mismo dinero, tres caminos')}</div>
-      <h2 data-p="1">${T('Três pessoas tinham o mesmo valor em 2020. <i>Veja onde cada uma está hoje.</i>','Tres personas tenían el mismo monto en 2020. <i>Vea dónde está cada una hoy.</i>')}</h2></div>
+      <h2 data-p="1">${T('Três pessoas tinham o mesmo valor em 2020. <i>Veja onde cada uma está hoje.</i>','Tres personas tenían el mismo monto en 2020. <i>Vea dónde está cada una hoy.</i>')}</h2>
+      <p class="tres-ilustr">${T(`Simulação ilustrativa, não é promessa de retorno · imóvel: m² de Itapema pelo FipeZap (dez/2020 a ${typeof fmtMes==='function'?fmtMes(LASTKEY):'hoje'}) ou de Porto Belo pela DWV · CDI e poupança: Banco Central · inflação: IPCA/IBGE`,`Simulación ilustrativa, no es promesa de retorno · inmueble: m² de Itapema por FipeZap (dic/2020 a ${typeof fmtMes==='function'?fmtMes(LASTKEY):'hoy'}) o de Porto Belo por DWV · CDI y ahorro: Banco Central · inflación: IPCA/IBGE`)}</p></div>
       <div class="tres-valor" data-p="2">${CID.portobelo?`<div class="tres-cid" role="group" aria-label="${T('Cidade do imóvel','Ciudad del inmueble')}"><span>${T('Imóvel em:','Inmueble en:')}</span><button type="button" data-c="itapema" aria-pressed="true">Itapema</button><button type="button" data-c="portobelo" aria-pressed="false">Porto Belo</button></div>`:''}<label for="tresV">${T('Quanto você tem para investir?','¿Cuánto tiene para invertir?')}</label>
         <div class="tres-in"><span>R$</span><input id="tresV" inputmode="numeric" autocomplete="off" value="800.000" aria-label="${T('Valor para investir','Monto para invertir')}"></div>
         <div class="tres-chips">${chips}</div></div>
@@ -91,7 +92,7 @@
     cols.innerHTML=r.map(x=>`<div class="tres-p tres-${x.id}">
         <div class="tres-quem">${x.quem}</div>
         <div class="tres-barra">${x.total?`<i class="alp${mov?'':' cresce ja'}" style="--h:${(x.total/max*100).toFixed(1)}%"></i>`:''}<i style="--h:${(x.v/max*100).toFixed(1)}%"${mov?'':' class="cresce ja"'}></i></div>
-        <div class="tres-v" data-alvo="${x.v}">${brl(mov?V:x.v)}</div>
+        <div class="tres-v" data-alvo="${x.v}">${brl(x.v)}</div>
         <div class="tres-g">${pctf(x.v/V-1)} ${T('no período','en el período')} · <b>${pctf(x.real)}</b> ${T('de poder de compra','de poder de compra')}</div>
         <div class="tres-n">${x.nota}</div>
         ${x.aluPer>0?`<div class="tres-alp"><span>+ ${brl(x.aluPer)} ${T('de aluguel recebido no período','de alquiler recibido en el período')} <em>(${T('estimativa, sem reinvestir','estimación, sin reinvertir')})</em></span><b>${T('Total','Total')}: ${brl(x.total)}</b></div>`:''}
@@ -107,6 +108,8 @@
       : T(`Neste período, o CDI terminou na frente mesmo somando o aluguel do imóvel (estimativa). Sem vender, o imóvel vale ${brl(i.bruto)} e segue gerando aluguel: por isso a conta certa depende do seu objetivo.`,`En este período, el CDI terminó por delante aun sumando el alquiler del inmueble (estimación). Sin vender, el inmueble vale ${brl(i.bruto)} y sigue generando alquiler: por eso la cuenta correcta depende de su objetivo.`);
     if(mov) requestAnimationFrame(()=>requestAnimationFrame(()=>{
       cols.querySelectorAll('.tres-barra i').forEach(b=>b.classList.add('cresce'));
+      // 12/12/2026: só as barras crescem; o valor de Ana, Bruno e Carla aparece já no final (a contagem mostrava valores intermediários)
+      if(true) return;
       cols.querySelectorAll('.tres-v').forEach(el=>{ const fim=+el.dataset.alvo, t0=performance.now(), d=1500;
         const passo=n=>{ const k=Math.min(1,(n-t0)/d); el.textContent=brl(V+(fim-V)*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(passo); };
         requestAnimationFrame(passo); });

@@ -29,6 +29,7 @@ const ultimaAba={}; // lembra a subaba escolhida em cada seção
 
 /* ---------- menu ---------- */
 function atualizarNav(){
+  if(window.navSimulacoes) return window.navSimulacoes();   // 12/12/2026: navegação única 01–07 (gavetas.js)
   const g=grupoDe(tab); ultimaAba[g]=tab;
   document.querySelectorAll('#nav4 [data-grupo]').forEach(b=>b.setAttribute('aria-current',b.dataset.grupo===g));
   const G=GRUPOS[g], sub=$('subtabs');
@@ -42,7 +43,7 @@ $('subtabs').addEventListener('click',e=>{ const b=e.target.closest('[data-aba]'
 if(MODO_CORRETOR||ORIGEM) document.querySelector('#nav4 [data-grupo="corretor"]').hidden=false;
 
 /* ---------- porta de entrada ---------- */
-const irNav=()=>$('nav4Wrap').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+const irNav=()=>(tab==='soja'?$('p-soja'):$('nav4Wrap')).scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
 $('porta').addEventListener('click',e=>{
   const b=e.target.closest('[data-porta]'); if(!b) return;
   document.querySelectorAll('[data-porta]').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -107,7 +108,7 @@ recolher([P('hTbl'),P('hRegras')],'Ver a conta detalhada e as regras usadas','Ve
       <div class="f agro-sacas agro-m2"><label for="sM2">${L('Ou o tamanho do imóvel','O el tamaño del inmueble')}</label><div class="in"><input id="sM2" type="number" step="1" min="1" inputmode="numeric" placeholder="90"><span>m²</span></div></div>`); }
   sim.after(cards); cards.after(proj);
   const d=document.createElement('details'); d.className='mais cotacao'; d.id='cotacao';
-  d.innerHTML=`<summary>${L('📊 Cotação da soja: preços, ofertas, custos por saca e cidades','📊 Cotización de la soja: precios, ofertas, costos por saca y ciudades')}</summary>`;
+  d.innerHTML=`<summary>${L('📊 Cotação da soja: preços, custos por saca e cidades','📊 Cotización de la soja: precios, costos por saca y ciudades')}</summary>`;
   const box=document.createElement('div'); box.className='stack'; d.appendChild(box); cot.forEach(el=>box.appendChild(el));
   proj.after(d);
   // o campo saiu do formulário: repassa a digitação para o cálculo de custos
@@ -184,7 +185,7 @@ const MOTIVA={
       else if(c>=0.25) out.push(card('🔑',pct(c,0),L('da parcela paga pelo aluguel','de la cuota pagada por el alquiler'),L(`Você completa ${brl((a.parcela-liq1)/12)} por mês no 1º ano. O resto quem paga é o inquilino, e tudo vira patrimônio seu.`,`Usted completa ${brl((a.parcela-liq1)/12)} por mes el 1er año. El resto lo paga el inquilino, y todo se vuelve patrimonio suyo.`)));
     } else if(p.modo!=='nenhum'&&liq1>0) out.push(card('💵',brl(liq1/12),L('de renda líquida por mês','de renta neta por mes'),L('Já no 1º ano, depois de administração, IR e despesas. E o imóvel continua valorizando.','Ya el 1er año, después de administración, impuesto y gastos. Y el inmueble sigue valorizándose.')));
     if(f.investido>0&&f.imovel>f.investido) out.push(card('🏠',xVezes(f.imovel/f.investido),L('o dinheiro que saiu do seu bolso','el dinero que salió de su bolsillo'),L(`Você coloca ${brl(f.investido)} ao longo de ${p.anos} anos e termina com ${brl(f.imovel)} líquidos, já sem dívida, IR e corretagem.`,`Usted pone ${brl(f.investido)} a lo largo de ${p.anos} años y termina con ${brl(f.imovel)} netos, ya sin deuda, impuestos ni comisión.`)));
-    if(p.valoriz>0) out.push(card('⏳',brl(p.valor*p.valoriz),L('é quanto custa esperar 1 ano','es lo que cuesta esperar 1 año'),L(`Com ${pct(p.valoriz,1)} de valorização ao ano, o mesmo imóvel fica esse valor mais caro daqui a 12 meses.`,`Con ${pct(p.valoriz,1)} de valorización anual, el mismo inmueble queda ese valor más caro dentro de 12 meses.`)));
+    if(p.valoriz>0) out.push(card('⏳',brl(p.valor*p.valoriz),L('é quanto custa esperar 1 ano','es lo que cuesta esperar 1 año'),L(`Com ${pct(p.valoriz,1)} de valorização ao ano${typeof origemValoriz==='function'?origemValoriz():''}, o mesmo imóvel fica esse valor mais caro daqui a 12 meses.`,`Con ${pct(p.valoriz,1)} de valorización anual${typeof origemValoriz==='function'?origemValoriz():''}, el mismo inmueble queda ese valor más caro dentro de 12 meses.`)));
     const re=realIpca(); if(re>0) out.push(card('🛡️','+'+pct(re,0),L('acima da inflação desde 2020','por encima de la inflación desde 2020'),L(`Foi o ganho real do m² em Itapema, já descontado o IPCA (FipeZap e IBGE). Dinheiro parado perde para a inflação; imóvel acompanha o custo de construir.`,`Fue la ganancia real del m² en Itapema, descontado el IPCA (FipeZap e IBGE). El dinero quieto pierde contra la inflación; el inmueble acompaña el costo de construir.`)));
     return out; },
   avista(){ const base=premissas(), d=(viewAuto?RM().descontoAvista:num('desconto'))/100, pv={...base,entrada:Infinity,desc:d}, r=simular(pv), f=r.fim, out=[];
@@ -416,10 +417,12 @@ function pintarBarra(){
 function irPasso(i){
   const R=ROTEIRO[rot]; passo=Math.max(0,Math.min(R.length-1,i));
   const [aba,alvo]=PASSO[R[passo]];
-  if(aba&&aba!==tab){ if(aba==='sim') setModo('temporada'); show(aba); }
+  // 12/12/2026: Viver aqui e Por que investir ficam sempre à vista em 04; quem abre a gaveta é o cleanAbrir abaixo
+  if(aba&&aba!==tab&&!['viver','why'].includes(aba)){ if(aba==='sim') setModo('temporada'); show(aba); }
   if(['sim','avista','planta','holding'].includes(tab)&&!resAberto) abrirResultados('auto');
   pintarBarra();
   requestAnimationFrame(()=>{ const el=$(alvo); if(!el) return;
+    if(window.cleanAbrir) window.cleanAbrir(el);   // 12/12/2026: abre a gaveta 01–07 que tem o alvo
     let d=el.closest('details'); while(d){ d.open=true; d=d.parentElement.closest('details'); }
     el.style.scrollMarginTop='150px'; el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
     el.classList.remove('at-foco'); void el.offsetWidth; el.classList.add('at-foco'); });
@@ -427,6 +430,10 @@ function irPasso(i){
 function modoAtend(on){
   atend=on; document.body.classList.toggle('atendimento',on); bar.hidden=!on;
   btnAt.setAttribute('aria-pressed',on);
+  // 12/12/2026: retorno visível ao ligar/desligar (antes nada indicava que o modo tinha mudado)
+  btnAt.innerHTML=on?`🎯 <span>${L('Atendimento ligado','Atención activada')}</span> <small>${L('sair','salir')}</small>`:`🎯 <span>${L('Atendimento','Atención')}</span>`;
+  avisoAtend(on?L('Modo atendimento ligado: letras maiores e roteiro passo a passo. Avance pelos botões no rodapé ou pelas setas → ←.','Modo atención activado: letras más grandes y guion paso a paso. Avance con los botones de abajo o con las flechas → ←.')
+    :L('Modo atendimento desligado.','Modo atención desactivado.'));
   if(on){ const esc=document.querySelector('[data-porta][aria-pressed="true"]'); if(esc) rot=esc.dataset.porta; irPasso(esc?1:0); }
 }
 bar.addEventListener('click',e=>{ const b=e.target.closest('[data-at]'); if(!b) return; const a=b.dataset.at;
@@ -435,6 +442,12 @@ addEventListener('keydown',e=>{ if(!atend||e.target.closest('input,select,textar
   if(e.key==='ArrowRight'){ e.preventDefault(); irPasso(passo+1); } else if(e.key==='ArrowLeft'){ e.preventDefault(); irPasso(passo-1); } else if(e.key==='Escape') modoAtend(false); });
 // escolher um objetivo na porta, durante o atendimento, troca o roteiro e já avança
 $('porta').addEventListener('click',e=>{ const b=e.target.closest('[data-porta]'); if(!b||!atend) return; rot=b.dataset.porta; setTimeout(()=>irPasso(1),0); });
+function avisoAtend(txt){
+  let t=document.getElementById('atAviso');
+  if(!t){ t=document.createElement('div'); t.id='atAviso'; t.className='at-aviso'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite'); document.body.append(t); }
+  t.textContent=txt; t.classList.remove('on'); void t.offsetWidth; t.classList.add('on');
+  clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),4200);
+}
 const btnAt=document.createElement('button'); btnAt.type='button'; btnAt.className='at-btn'; btnAt.setAttribute('aria-pressed','false');
 btnAt.innerHTML=`🎯 <span>${L('Atendimento','Atención')}</span>`; btnAt.title=L('Modo atendimento: letras maiores e roteiro passo a passo','Modo atención: letras más grandes y guion paso a paso');
 btnAt.addEventListener('click',()=>modoAtend(!atend));
@@ -454,5 +467,6 @@ document.querySelectorAll('main p.note:not([id]), body > section p.note:not([id]
 if(!URLQ.get('cen')&&!resAberto) abrirResultados('auto');
 atualizarNav(); if(tab==='why') renderProva();
 // o Banco Central ao vivo pode mudar o CDI depois do carregamento
-setTimeout(()=>{ if(tab==='why') renderProva(); },10000);
+setTimeout(()=>{ renderProva(); },10000);   // "Por que investir" agora fica sempre à vista em 04
+window.renderProva=renderProva;
 })();

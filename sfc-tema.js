@@ -114,7 +114,7 @@
     requestAnimationFrame(passo);};
   const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
     e.target.classList.add('on'); io.unobserve(e.target);
-    if(!matchMedia('(prefers-reduced-motion: reduce)').matches) e.target.querySelectorAll('[data-conta]').forEach(contar);
+    // 12/12/2026: o número aparece já no valor final (a contagem mostrava valores intermediários, ex.: +46% a caminho de +82%)
   }),{threshold:.3}):null;
   document.querySelectorAll('.sfc-cena').forEach(c=>io?io.observe(c):c.classList.add('on'));
 })();
@@ -169,6 +169,7 @@
   const contados=new WeakSet();
   const NUM=/-?\d{1,3}(?:\.\d{3})*(?:,\d+)?|-?\d+(?:,\d+)?/;
   const contar=el=>{
+    return;   // 12/12/2026: sem contagem nos cartões de número (dólar e índices apareciam com valores intermediários)
     if(contados.has(el)) return; contados.add(el);
     if(calmo||el.children.length||el.closest('#kpisWhy')) return;
     const txt=el.textContent, m=txt.match(NUM); if(!m) return;

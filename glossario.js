@@ -205,6 +205,15 @@
   const PULA = new Set('SCRIPT,STYLE,NOSCRIPT,TEXTAREA,INPUT,SELECT,OPTION,BUTTON,A,CANVAS,SVG,TITLE,ABBR,CODE,PRE,H1'.split(','));
   const PULA_SEL = '.glo-pop,#glo-drawer,.glo-btn,#aprModo,[contenteditable],.no-glo,nav,.tabs,.nav4,#bloqueio';
 
+  // 12/12/2026: menos "ver significado". Cada termo ganha o botão só na 1ª vez em cada bloco (seção, painel, cartão),
+  // e siglas de estado (SC, MT...), unidades (sc, ha, a.a.) e créditos não ganham botão (continuam na legenda do Glossário).
+  const SEM_BOTAO = new Set(['Saca 60 kg','a.a.','Qtd.','pav.','CC BY','BR-101','ha']);
+  const bloco = el => el.closest('section,.panel,.sfc-cena,article,.proj-agro,.kpis,.tres-col,.gav-item,.pp') || document.body;
+  // olha o que já está na página (o bloco pode ser redesenhado: aí o botão volta na 1ª ocorrência nova)
+  const marcadosAgora = new Map();
+  function jaTem(el, k){ const b = bloco(el); let st = marcadosAgora.get(b);
+    if(!st){ st = new Set([...b.querySelectorAll('abbr.glo')].map(x => x.dataset.g)); marcadosAgora.set(b, st); }
+    if(st.has(k)) return true; st.add(k); return false; }
   function marcar(raiz){
     const w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, {acceptNode(n){
       const p = n.parentElement; if(!p || !n.nodeValue || n.nodeValue.length < 2) return NodeFilter.FILTER_REJECT;
@@ -212,12 +221,13 @@
       RX.lastIndex = 0; return RX.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
     }});
     const nos = []; while(w.nextNode()) nos.push(w.currentNode);
+    marcadosAgora.clear();
     for(const n of nos){
       const s = n.nodeValue, frag = document.createDocumentFragment(); let i = 0; RX.lastIndex = 0; let m;
       while((m = RX.exec(s))){
         // "PB" só é Porto Belo em "PB + Itapema"; sozinho (tabela da soja) é a Paraíba
         const k = (m[0] === 'PB' && !s.startsWith(' + Itapema', m.index + 2)) ? 'UF:PB' : chave(m[0].replace(/^saca (?:de )?60 ?kg$/i,'Saca 60 kg').replace(/^custo de oportunidade$/i,'Custo de oportunidade'));
-        if(!k) continue;
+        if(!k || k.startsWith('UF:') || SEM_BOTAO.has(k) || m[0] === 'sc' || jaTem(n.parentElement, k)) continue;
         if(m.index > i) frag.append(s.slice(i, m.index));
         const a = document.createElement('abbr'); a.className = 'glo'; a.dataset.g = k; a.tabIndex = 0; a.textContent = m[0];
         a.setAttribute('role','button'); a.setAttribute('aria-label', m[0] + ': ' + L('ver significado','ver significado'));

@@ -23,6 +23,15 @@ HOJE = dt.date.today()
 log = []
 
 
+
+def nome_cidade(n):
+    """12/12/2026: o Grão Direto escreve "Lambari d Oeste"; o nome oficial é "Lambari D'Oeste"."""
+    if not n:
+        return n
+    n = re.sub(r"\b[dD] (?=[A-ZÁÉÍÓÚÂÊÔ])", "D'", n)
+    # cada palavra com maiúscula, menos de/da/do/das/dos/e ("Nova Monte verde" -> "Nova Monte Verde")
+    return re.sub(r"(^|\s)([a-zà-ú])([a-zà-ú]*)", lambda m: m.group(0) if (m.group(2) + m.group(3)) in ("de", "da", "do", "das", "dos", "e") else m.group(1) + m.group(2).upper() + m.group(3), n)
+
 def baixar(url, timeout=60, tentativas=3):
     """Baixa sem cache. Repete em 304 (cache de proxy) e erros 5xx/rede."""
     import time
@@ -367,7 +376,7 @@ def gd_ofertas(pp):
                 continue
             cf = o.get("offerPriceWithFreight")
             out.append({
-                "cidade": o.get("cityName"), "uf": o.get("state"), "preco": round(float(o["price"]), 2),
+                "cidade": nome_cidade(o.get("cityName")), "uf": o.get("state"), "preco": round(float(o["price"]), 2),
                 "comFrete": round(float(cf), 2) if cf else None,
                 "entrega": o.get("futureModalityDate") or None, "fob": bool(o.get("priceReferenceIsFob", 1)),
                 "atualizado": (o.get("updatedAt") or "")[:16],
@@ -432,7 +441,7 @@ def atualizar_soja(d):
             continue
         # fixas mantêm a chave antiga (só o nome); as demais levam a UF, pois há nomes repetidos entre estados
         c = cidades.setdefault(slug if f"{uf}|{slug}" in fixas else f"{uf}-{slug}", {})
-        c["nome"], c["uf"] = pc["city"]["name"], pc["city"]["state"]
+        c["nome"], c["uf"] = nome_cidade(pc["city"]["name"]), pc["city"]["state"]
         serie = dict(map(tuple, c.get("serie", [])))
         for q in pc.get("formattedQuotationIntraDayValues") or []:
             v = re.search(r"(\d+[.,]\d+)", q["value"].replace(".", "").replace(",", "."))

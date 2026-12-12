@@ -43,3 +43,18 @@
 
 /* impressão / PDF: tudo à vista, sem os botões */
 @media print{ .gav-item,.gav-topo,.gav-rodape{display:none!important} }
+
+/* 12/12/2026: uma navegação só (01–07). A gaveta aberta fica presa no topo para o visitante saber onde está. */
+.gav-btn[aria-expanded="true"]{position:sticky;top:0;z-index:30;background:rgba(10,12,14,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.gav-crumb{font:500 12px/1.6 var(--q-sans,'Plus Jakarta Sans',sans-serif);letter-spacing:.08em;color:var(--q-platina,#9A9AA2);margin:4px 0 10px}
+.gav-crumb span{color:var(--q-ouro,#C5A059);letter-spacing:.2em;margin-right:4px}
+.gav-crumb b{color:var(--q-ouro,#C5A059);font-weight:400;margin:0 6px}
+.gav-crumb em{font-style:normal;color:var(--ink,#F5F3EE)}
+.gav-aparte{margin:36px 0 0;font:500 11px/1.6 var(--q-sans,'Plus Jakarta Sans',sans-serif);letter-spacing:.25em;text-transform:uppercase;color:var(--q-platina,#9A9AA2)}
+.gav-item-aparte{border-top:1px solid var(--q-fio,rgba(197,160,89,.22));margin-bottom:8px}
+.gav-btn-aparte .gav-t{font-size:clamp(19px,2.2vw,24px)}
+#p-soja{margin-top:8px;margin-bottom:40px}
+.nav4-wrap .av-badge,.tabs .av-badge{display:none!important}
+/* 05: a barra "05 Simulações › …" fica presa no topo, opaca; o botão da gaveta 05 não fica preso (seria duplicado) */
+.gav-item[data-gaveta="simular"] .gav-btn[aria-expanded="true"]{position:relative;top:auto}
+.nav4-wrap{top:0!important;z-index:30!important;background:rgba(10,12,14,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 12px 12px;border-bottom:1px solid var(--q-fio,rgba(197,160,89,.22));width:100%;box-sizing:border-box}

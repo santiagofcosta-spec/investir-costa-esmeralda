@@ -44,7 +44,8 @@
 
   function render(){
     const box=document.getElementById('avBox'); if(!box) return;
-    if(!AV){ box.hidden=true; return; }
+    // 12/12/2026: Agro sem avisos no site público; a lista de ofertas fica só no modo corretor (uso interno)
+    if(!AV||!(typeof MODO_CORRETOR!=='undefined'&&MODO_CORRETOR)){ box.hidden=true; return; }
     box.hidden=false;
     const nv=new Set(novos()), lista=AV.avisos.slice().reverse();
     const parado=!AV.lido||horasDesde(AV.lido)>26;
@@ -92,7 +93,8 @@
       const antes=AV?AV.avisos.length:0, ultAntes=AV&&AV.avisos.length?AV.avisos[AV.avisos.length-1].t:null;
       AV=j;
       const chegaram=ultAntes?j.avisos.filter(a=>a.t>ultAntes).length:0;
-      if(!primeiraCarga&&chegaram) toast(chegaram);
+      // 12/12/2026: Agro é seção à parte; aviso novo não salta mais na tela nem vira selo no menu (fica na própria seção)
+      if(false&&!primeiraCarga&&chegaram) toast(chegaram);
       primeiraCarga=false;
       badge();
       if(tab==='soja'){ render(); marcarVisto(); }

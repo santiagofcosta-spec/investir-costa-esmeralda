@@ -2,6 +2,11 @@
    Dados: dados/dados.js (robô mensal) + Banco Central ao vivo a cada abertura.
    Idioma: ?lang=es mostra a versão em espanhol. */
 const D = window.DADOS;
+// 12/12/2026: nomes de cidade da soja vêm do Grão Direto com grafia irregular ("Lambari d Oeste", "Nova Monte verde").
+// Corrige na exibição: D'Oeste com apóstrofo e cada palavra com maiúscula, menos de/da/do/das/dos/e.
+const nomeCidadeBR=n=>typeof n!=='string'?n:n.replace(/\b[dD] (?=[A-ZÁÉÍÓÚÂÊÔ])/g,"D'")
+  .replace(/(^|\s)([a-zà-ú])([a-zà-ú]*)/g,(m,sp,a,r)=>/^(de|da|do|das|dos|e)$/.test(a+r)?m:sp+a.toUpperCase()+r);
+(function corrigir(o){ if(Array.isArray(o)) return o.forEach(corrigir); if(o&&typeof o==='object') for(const k in o){ if((k==='nome'||k==='cidade')&&typeof o[k]==='string') o[k]=nomeCidadeBR(o[k]); else corrigir(o[k]); } })(D&&D.soja);
 let imprimindo = false;
 
 /* ---------- CONFIGURAÇÃO DO SITE: edite aqui, sem mexer no HTML ----------
@@ -75,6 +80,7 @@ function traduzirEstatico(){
   document.documentElement.lang = ES ? 'es' : 'pt-BR';
   document.title = L('Investir na Costa Esmeralda','Invertir en la Costa Esmeralda');
   if(ES) document.querySelectorAll('[data-es]').forEach(el=>{ el.innerHTML = el.dataset.es; });
+  if(ES) document.querySelectorAll('.btn-voltar-site').forEach(a=>{ a.href='./?lang=es'; });
   if(ES) $('sCidadeTxt').placeholder='Escriba el nombre';
   if(ES) $('senhaCorretor').placeholder='Contraseña';
   $('lang-pt').setAttribute('aria-current', ES?'false':'true');
@@ -220,6 +226,8 @@ const ds=(label,data,color,extra={})=>({label,data,borderColor:color,backgroundC
 function draw(id,cfg){ if(typeof Chart==='undefined') return; if(charts[id]) charts[id].destroy(); charts[id]=new Chart($(id),cfg); }
 const brlK=v=>Math.abs(v)>=1e6?'R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})+L(' mi',' M'):'R$ '+Math.round(v/1000).toLocaleString('pt-BR')+' mil';
 function countUp(el,to,fmt,ms=1300){
+  // 12/12/2026: sem contagem animada. Quem olhava no meio via um valor intermediário (ex.: dólar R$ 1,02) e achava que era o real.
+  el.textContent=fmt(to); return;
   if(reduce){el.textContent=fmt(to);return;}
   const t0=performance.now();
   const step=t=>{const k=Math.min(1,(t-t0)/ms), e=1-Math.pow(1-k,3); el.textContent=fmt(to*e); if(k<1) requestAnimationFrame(step); else el.textContent=fmt(to);};
@@ -331,6 +339,8 @@ function renderWhy(){
 /* ---------- simulador ---------- */
 let viewAuto=false, resAberto=null; // qual cenário os resultados mostram; resultados fechados até o clique
 function premissas(){ return viewAuto ? autoP() : premissasSeu(); }
+// 12/12/2026: toda taxa de valorização mostrada diz de onde vem (a média PB+Itapema aparecia como se fosse só Itapema)
+function origemValoriz(){ return viewAuto ? ` (${FILTROS[autoFiltro].fonte()})` : L(' (valor do seu cenário)',' (valor de su escenario)'); }
 function premissasSeu(){
   return {valor:num('valor'),entrada:Math.min(num('entrada'),num('valor')),custos:$('incEscritura').checked?num('custos')/100:0,mob:$('incMobilia').checked?SITE_CONFIG.mobiliaPadraoPct/100:0,juros:num('juros')/100,prazo:Math.max(1,Math.round(num('prazo'))),
     sistema:$('sistema').value,modo:$('modo').value,aluguel:num('aluguel'),reaj:num('reajAluguel')/100,vac:num('vacancia')/100,
@@ -457,11 +467,11 @@ function renderSim(){
   if(p.modo==='temporada'){ const alta=p.dA*p.oA*DIAS_MES, baixa=p.dB*p.oB*DIAS_MES;
     $('tempResumo').textContent=L(`Receita bruta: ${brl(alta)}/mês na alta e ${brl(baixa)}/mês no resto do ano. Total no 1º ano: ${brl(bruto1)} (média ${brl(bruto1/12)}/mês).`,`Ingreso bruto: ${brl(alta)}/mes en temporada alta y ${brl(baixa)}/mes el resto del año. Total del 1er año: ${brl(bruto1)} (promedio ${brl(bruto1/12)}/mes).`); }
   const noi=r.ano1.aluguel-r.ano1.adm-r.ano1.desp, cf1=r.fluxos.slice(1,13).reduce((a,b)=>a+b,0);
-  const beTxt=isFinite(be)?L(`O imóvel empata com o CDB se valorizar <b>${pct(be,1)} ao ano</b>. Itapema fez ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} ao ano desde 2020.`,`El inmueble empata con el CDB si se valoriza <b>${pct(be,1)} al año</b>. Itapema hizo ${pct(Math.pow(it[LAST]/it[0],1/anosPer)-1,1)} anual desde 2020.`):(be<0?L('O imóvel supera o CDB mesmo sem valorização.','El inmueble supera al CDB incluso sin valorización.'):L('Nem com 30% ao ano de valorização o imóvel supera o CDB neste cenário.','Ni con 30% anual de valorización el inmueble supera al CDB en este escenario.'));
+  const beTxt=isFinite(be)?L(`O imóvel empata com o CDB se valorizar <b>${pct(be,1)} ao ano</b>. Itapema fez ${pct(cagrItapema(),1)} ao ano (FipeZap, dez/2020 a ${fmtMes(LASTKEY)}) e Porto Belo, ${pct(taxaPB(),1)} ao ano (DWV, ${REFS.serieDWVPortoBelo.pontos[0].rot} a ${REFS.serieDWVPortoBelo.pontos.at(-1).rot}). Esta simulação usa ${pct(p.valoriz,1)} ao ano${origemValoriz()}.`,`El inmueble empata con el CDB si se valoriza <b>${pct(be,1)} al año</b>. Itapema hizo ${pct(cagrItapema(),1)} anual (FipeZap, dic/2020 a ${fmtMes(LASTKEY)}) y Porto Belo, ${pct(taxaPB(),1)} anual (DWV, ${REFS.serieDWVPortoBelo.pontos[0].rot} a ${REFS.serieDWVPortoBelo.pontos.at(-1).rot}). Esta simulación usa ${pct(p.valoriz,1)} anual${origemValoriz()}.`):(be<0?L('O imóvel supera o CDB mesmo sem valorização.','El inmueble supera al CDB incluso sin valorización.'):L('Nem com 30% ao ano de valorização o imóvel supera o CDB neste cenário.','Ni con 30% anual de valorización el inmueble supera al CDB en este escenario.'));
   $('verdict').className='verdict '+(ganha?'good':'bad');
   $('verdict').innerHTML=(ganha?L(`<b>Em ${p.anos} anos o imóvel rende mais: ${brl(f.imovel)} contra ${brl(best.v)} em ${best.n}.</b>`,`<b>En ${p.anos} años el inmueble rinde más: ${brl(f.imovel)} contra ${brl(best.v)} en ${best.n}.</b>`):L(`<b>Em ${p.anos} anos ${best.n} rende mais: ${brl(best.v)} contra ${brl(f.imovel)} no imóvel.</b>`,`<b>En ${p.anos} años ${best.n} rinde más: ${brl(best.v)} contra ${brl(f.imovel)} en el inmueble.</b>`))+`<span>${beTxt}</span>`;
   $('kpis').innerHTML=kpiHTML([[L('TIR do imóvel','TIR del inmueble'),isFinite(T)?pct(T):'—',L('retorno anual do seu dinheiro','retorno anual de su dinero')],['ROI total',pct(roi,1),L(`lucro de ${brl(f.imovel-inv)}`,`ganancia de ${brl(f.imovel-inv)}`)],[L('Desembolso total','Desembolso total'),brl(inv),L(`${brl(r.C0)} na compra + ${brl(r.aportes)} em aportes`,`${brl(r.C0)} en la compra + ${brl(r.aportes)} en aportes`)],
-    [L('Yield bruto','Rentabilidad bruta'),pct(yb),L('aluguel anual ÷ valor','alquiler anual ÷ valor')],[L('Cap rate líquido','Cap rate neto'),pct(noi/p.valor),L('após ocupação, adm. e despesas','tras ocupación, adm. y gastos')],[L('Imóvel na venda','Inmueble en la venta'),brl(f.vI),L(`${pct(p.valoriz,1)} ao ano por ${p.anos} anos`,`${pct(p.valoriz,1)} anual por ${p.anos} años`)]]);
+    [L('Yield bruto','Rentabilidad bruta'),pct(yb),L('aluguel anual ÷ valor','alquiler anual ÷ valor')],[L('Cap rate líquido','Cap rate neto'),pct(noi/p.valor),L('após ocupação, adm. e despesas','tras ocupación, adm. y gastos')],[L('Imóvel na venda','Inmueble en la venta'),brl(f.vI),L(`${pct(p.valoriz,1)} ao ano por ${p.anos} anos${origemValoriz()}`,`${pct(p.valoriz,1)} anual por ${p.anos} años${origemValoriz()}`)]]);
   renderVantagemCDI(p,f); renderTicket(p.valor);
   $('tblComp').innerHTML=`<thead><tr><th>${L('Alternativa','Alternativa')}</th><th>${L('Patrimônio final','Patrimonio final')}</th><th>${L('Lucro','Ganancia')}</th><th>${L('Retorno total','Retorno total')}</th><th>${L('Equivalente ao ano','Equivalente anual')}</th></tr></thead><tbody>`+
     alts.slice().sort((a,b)=>b.v-a.v).map(a=>{const l=a.v-inv, eq=a.k==='imovel'?T:tir(fluxAlt(r,a.v)); return `<tr><td><span class="dot" style="background:var(${a.c})"></span>${a.n}</td><td>${brl(a.v)}</td><td class="${l>=0?'pos':'neg'}">${brl(l)}</td><td>${pct(a.v/inv-1,1)}</td><td>${isFinite(eq)?pct(eq):'—'}</td></tr>`;}).join('')+'</tbody>';
@@ -557,7 +567,7 @@ function renderPlanta(){
   $('pVerdict').className='verdict '+(ganha?'good':'bad');
   $('pVerdict').innerHTML=ganha?L(`<b>Vendendo na entrega das chaves, o lucro é de ${brl(r.lucro)} sobre ${brl(r.totalPago)} pagos.</b>`,`<b>Vendiendo a la entrega, la ganancia es de ${brl(r.lucro)} sobre ${brl(r.totalPago)} pagados.</b>`)+`<span>${isFinite(mult)&&mult>1?L(`É ${mult.toLocaleString('pt-BR',{maximumFractionDigits:1})}× o lucro que o mesmo dinheiro daria no CDB (${brl(r.cdbLiq-r.totalPago)}).`,`Es ${mult.toLocaleString('pt-BR',{maximumFractionDigits:1})}× la ganancia que el mismo dinero daría en el CDB (${brl(r.cdbLiq-r.totalPago)}).`):L(`O CDB com os mesmos pagamentos daria ${brl(r.cdbLiq-r.totalPago)} de lucro.`,`El CDB con los mismos pagos daría ${brl(r.cdbLiq-r.totalPago)} de ganancia.`)}</span>`
     :L(`<b>Neste cenário o CDB rende mais: ${brl(r.cdbLiq-r.totalPago)} contra ${brl(r.lucro)} no imóvel.</b>`,`<b>En este escenario el CDB rinde más: ${brl(r.cdbLiq-r.totalPago)} contra ${brl(r.lucro)} en el inmueble.</b>`)+`<span>${r.M===r.V?L('Informe o preço de um imóvel pronto parecido: se a tabela do lançamento é mais barata, essa diferença vira ganho na entrega.','Informe el precio de un inmueble terminado similar: si la lista del lanzamiento es más barata, esa diferencia se vuelve ganancia a la entrega.'):L('A valorização esperada não cobre a correção das parcelas neste cenário.','La valorización esperada no cubre el ajuste de las cuotas en este escenario.')}</span>`;
-  $('pKpis').innerHTML=kpiHTML([[L('Você paga até as chaves','Usted paga hasta la entrega'),brl(r.totalPago),L(`em ${r.N} meses, já corrigido`,`en ${r.N} meses, ya ajustado`)],[L('Valor na entrega','Valor a la entrega'),brl(r.vmN),L(`${pct(gP('pValoriz')/100,1)} ao ano de valorização`,`${pct(gP('pValoriz')/100,1)} anual de valorización`)],[L('Lucro na venda','Ganancia en la venta'),brl(r.lucro),L('após saldo, corretagem e IR','tras saldo, comisión e impuesto')],
+  $('pKpis').innerHTML=kpiHTML([[L('Você paga até as chaves','Usted paga hasta la entrega'),brl(r.totalPago),L(`em ${r.N} meses, já corrigido`,`en ${r.N} meses, ya ajustado`)],[L('Valor na entrega','Valor a la entrega'),brl(r.vmN),L(`${pct(gP('pValoriz')/100,1)} ao ano de valorização${origemValoriz()}`,`${pct(gP('pValoriz')/100,1)} anual de valorización${origemValoriz()}`)],[L('Lucro na venda','Ganancia en la venta'),brl(r.lucro),L('após saldo, corretagem e IR','tras saldo, comisión e impuesto')],
     [L('ROI sobre o que pagou','ROI sobre lo pagado'),pct(r.roi,1),L('retorno total','retorno total')],['TIR',isFinite(r.tir)?pct(r.tir):'—',L('retorno ao ano','retorno anual')],[L('Se ficar com o imóvel','Si se queda con el inmueble'),brl(r.patrimonio),L('valor menos o saldo das chaves','valor menos el saldo a la entrega')]]);
   renderAlavancagem(r);
   $('pTbl').innerHTML=`<tbody>${r.M!==r.V?`<tr><td>${r.M>r.V?L('Tabela abaixo do pronto parecido','Lista por debajo del terminado similar'):L('Tabela acima do pronto parecido','Lista por encima del terminado similar')}</td><td class="${r.M>r.V?'pos':'neg'}">${pct(Math.abs(1-r.V/r.M),1)}</td></tr>`:''}<tr><td>${L('Valor de venda na entrega','Valor de venta a la entrega')}</td><td>${brl(r.vmN)}</td></tr><tr><td>${L('Corretagem','Comisión')}</td><td class="neg">−${brl(r.vmN-r.venda)}</td></tr><tr><td>${L('Saldo devedor nas chaves','Saldo a la entrega')}</td><td class="neg">−${brl(r.saldoChaves)}</td></tr><tr><td>${L('IR sobre o ganho (com fator de redução)','Impuesto sobre la ganancia (con factor de reducción)')}</td><td class="neg">−${brl(r.ir)}</td></tr>
@@ -696,6 +706,7 @@ function montarFiltroSoja(){
   $('sAtalhosLb').textContent=nomes.length?L(`Cidades com dados em ${UF_NOMES[selUF]}:`,`Ciudades con datos en ${UF_NOMES[selUF]}:`):L(`Sem cotação de cidades em ${UF_NOMES[selUF]} hoje. Atalhos:`,`Sin cotización de ciudades en ${UF_NOMES[selUF]} hoy. Atajos:`);
 }
 function selecionarCidade(uf,nome){ if(!Object.prototype.hasOwnProperty.call(UF_NOMES,uf)) return; selUF=uf; selNome=nome; ofertaSel=null; delete $('sFethab').dataset.manual; delete $('sFrete').dataset.manual; renderSoja(); }
+function agroModoCorretor(){ const q=new URLSearchParams(location.search).get('modo')==='corretor'; try{ return q||sessionStorage.getItem('modoCorretor')==='1'; }catch{ return q; } }
 function renderSoja(){
   const S0=D.soja;
   if(!S0||!S0.cidades){ $('sKpis').innerHTML=`<p class="note">${L('Cotações da soja ainda não carregadas.','Cotizaciones de soja aún no cargadas.')}</p>`; return; }
@@ -768,6 +779,10 @@ function renderSoja(){
       chaves.map(k=>{const u=ult[k], on=ativa(k); return `<tr><td>${mesTxt(k)}</td><td><b>${sc(u.preco)}</b></td><td style="text-align:left">${u.cidade} - ${u.uf} · ${u.fob?'FOB':'CIF'}</td><td>${fmtDia(u.visto)}</td><td><span class="tag${on?' on':''}">${on?L('Ativa agora','Activa ahora'):L('Saiu do Grão Direto','Salió de Grão Direto')}</span></td></tr>`;}).join('')+
       `</tbody><caption class="note">${L('A melhor oferta vista para cada mês de entrega, guardada pelo site todo dia útil. "Saiu do Grão Direto" é referência de preço recente, não oferta disponível.','La mejor oferta vista para cada mes de entrega, guardada por el sitio cada día hábil. "Salió de Grão Direto" es referencia de precio reciente, no oferta disponible.')}</caption>`;
   }
+  // 12/12/2026: ofertas de compradores e link do Grão Direto só no modo corretor. No público nem entram na página
+  // (não basta esconder no CSS: leitores de página veriam o texto). Lê o modo direto daqui, porque esta função
+  // pode rodar antes da linha que define MODO_CORRETOR.
+  if(!agroModoCorretor()){ $('tblOfertas').innerHTML=''; $('tblUltimas').innerHTML=''; $('boxUltimas').hidden=true; $('sTitOf').textContent=''; $('sLinkGD').removeAttribute('href'); $('sLinkGD').textContent=''; }
   // custos
   if(ofertaSel==null||!ofs[ofertaSel]) ofertaSel=Math.max(0,ofs.indexOf(melhor??ofs[0]));
   $('sOferta').innerHTML=ofs.map((o,i)=>`<option value="${i}"${i===ofertaSel?' selected':''}>${o.rot?o.rot+' · '+o.cidade:`${o.cidade} · ${fmtEntrega(o.entrega)} · ${o.fob?'FOB':'CIF'}`} · ${brl2(o.preco)}</option>`).join('');
@@ -864,7 +879,7 @@ function renderProjAgro(liq,n,c){
     <div class="pa-hero">
       ${tile('🌾',L('Sua safra compra hoje','Su cosecha compra hoy'),`${fmtN(C/m2)} m²`,L(`em ${cidNome}, a ${brl(m2)}/m²`,`en ${cidNome}, a ${brl(m2)}/m²`),'var(--c-itapema)')}
       ${tile('🏠',L(`Imóvel em ${H} anos`,`Inmueble en ${H} años`),brlK(imo[H]),L(`${pct(v,1)} ao ano · ${cen[projV][1]}`,`${pct(v,1)} anual · ${cen[projV][1]}`),'var(--gold)')}
-      ${tile('🔑',L('Aluguel paga por ano','El alquiler paga por año'),`≈ ${fmtN(alugAno)} sc`,L(`${brlK(acum)} somados em ${H} anos, já líquidos`,`${brlK(acum)} sumados en ${H} años, ya netos`),'var(--c-bc)')}
+      ${tile('🔑',L('Aluguel paga por ano','El alquiler paga por año'),`≈ ${fmtN(alugAno)} sc`,L(`${brlK(acum)} somados em ${H} anos, já líquidos: começa em ${brl(y*C/12)}/mês e sobe junto com o valor do imóvel (${pct(v,1)} ao ano)`,`${brlK(acum)} sumados en ${H} años, ya netos: empieza en ${brl(y*C/12)}/mes y sube junto con el valor del inmueble (${pct(v,1)} anual)`),'var(--c-bc)')}
       ${tile('📈',L('A mais que guardar a soja','Más que guardar la soja'),(vant>=0?'+':'−')+brlK(Math.abs(vant)),L(`≈ ${fmtN(emSc(vant))} sacas a mais em ${H} anos`,`≈ ${fmtN(emSc(vant))} sacas más en ${H} años`),'var(--good)',vant>=0?'win':'')}
     </div>
     <div class="pa-grid">
@@ -883,7 +898,7 @@ function renderProjAgro(liq,n,c){
       <div><span class="ic" aria-hidden="true">🧱</span><span><b class="big">+${pct(cubAA,1)} ${L('ao ano','anual')}</b>${L('CUB/SC: o custo de construir sobe e segura o preço do imóvel','CUB/SC: el costo de construir sube y sostiene el precio del inmueble')}</span></div>
       <div><span class="ic" aria-hidden="true">🛡️</span><span><b class="big">${L('Sem quebra de safra','Sin pérdida de cosecha')}</b>${L('não estraga no silo, não paga armazenagem e passa para os filhos','no se echa a perder en el silo, no paga almacenaje y pasa a los hijos')}</span></div>
     </div>
-    <div class="pa-cta"><p class="note" style="margin:0;max-width:80ch">${L(`Premissas: valorização pelo cenário escolhido acima (CUB/SC: média anual desde ${fmtMes(CUB.inicio.mes)}; ritmo: m² ${pb?'DWV':'FipeZap'} de 2021 até hoje, que pode não se repetir); CDI do Simulador; aluguel de ${fmtN(R.aluguelMensalPctValor,2)}% do valor ao mês (FipeZap Locação, Florianópolis), com ${R.vacancia}% de vacância, ${R.admAnual}% de administração, ${R.irAluguel}% de IR e ${fmtN(R.despesasAnoPctValor,2)}% ao ano de despesas (≈ ${pct(y,1)} líquidos ao ano); soja seguindo a mesma variação anual do Cepea Paranaguá entre ${S0.antes.data} e ${S0.hoje.data}, sem custo de armazenagem. É uma projeção, não promessa de rentabilidade.`,`Supuestos: valorización según el escenario elegido arriba (CUB/SC: promedio anual desde ${fmtMes(CUB.inicio.mes)}; ritmo: m² ${pb?'DWV':'FipeZap'} de 2021 a hoy, que puede no repetirse); CDI del Simulador; alquiler de ${fmtN(R.aluguelMensalPctValor,2)}% del valor por mes (FipeZap Alquiler, Florianópolis), con ${R.vacancia}% de vacancia, ${R.admAnual}% de administración, ${R.irAluguel}% de impuesto y ${fmtN(R.despesasAnoPctValor,2)}% anual de gastos (≈ ${pct(y,1)} netos al año); soja siguiendo la misma variación anual del Cepea Paranaguá entre ${S0.antes.data} y ${S0.hoje.data}, sin costo de almacenaje. Es una proyección, no promesa de rentabilidad.`)}</p>
+    <div class="pa-cta"><p class="note" style="margin:0;max-width:80ch">${L(`Premissas: valorização pelo cenário escolhido acima (CUB/SC: média anual desde ${fmtMes(CUB.inicio.mes)}; ritmo: m² ${pb?'DWV':'FipeZap'} de 2021 até hoje, que pode não se repetir); CDI do Simulador; aluguel de ${fmtN(R.aluguelMensalPctValor,2)}% do valor ao mês (FipeZap Locação, Florianópolis), com ${R.vacancia}% de vacância, ${R.admAnual}% de administração, ${R.irAluguel}% de IR e ${fmtN(R.despesasAnoPctValor,2)}% ao ano de despesas (≈ ${pct(y,1)} líquidos ao ano, sobre o valor do imóvel em cada ano: o aluguel sobe junto com a valorização); soja seguindo a mesma variação anual do Cepea Paranaguá entre ${S0.antes.data} e ${S0.hoje.data}, sem custo de armazenagem. É uma projeção, não promessa de rentabilidade.`,`Supuestos: valorización según el escenario elegido arriba (CUB/SC: promedio anual desde ${fmtMes(CUB.inicio.mes)}; ritmo: m² ${pb?'DWV':'FipeZap'} de 2021 a hoy, que puede no repetirse); CDI del Simulador; alquiler de ${fmtN(R.aluguelMensalPctValor,2)}% del valor por mes (FipeZap Alquiler, Florianópolis), con ${R.vacancia}% de vacancia, ${R.admAnual}% de administración, ${R.irAluguel}% de impuesto y ${fmtN(R.despesasAnoPctValor,2)}% anual de gastos (≈ ${pct(y,1)} netos al año, sobre el valor del inmueble en cada año: el alquiler sube junto con la valorización); soja siguiendo la misma variación anual del Cepea Paranaguá entre ${S0.antes.data} y ${S0.hoje.data}, sin costo de almacenaje. Es una proyección, no promesa de rentabilidad.`)}</p>
       <a class="btn" href="${waURL(msgWA)}" target="_blank" rel="noopener">${L('Conversar sobre permuta no WhatsApp','Conversar sobre permuta por WhatsApp')}</a></div>`;
   const anos=Array.from({length:H+1},(_,t)=>t===0?L('hoje','hoy'):L(`ano ${t}`,`año ${t}`));
   draw('chProjAgro',{type:'line',data:{labels:anos,datasets:[
@@ -956,7 +971,8 @@ async function prepararLogin(){
   try{
     const e=await lerEnc(), em=$('emailCorretor');
     if(e.v!==2||!e.usuarios?.length){ $('rowUsuario').hidden=true; return; }
-    if(!em.value){ try{ em.value=localStorage.getItem('corretorEmail')||''; }catch{} }
+    // 12/12/2026: o e-mail não vem mais preenchido (ficava à vista de quem abrisse a área no mesmo aparelho)
+    try{ localStorage.removeItem('corretorEmail'); }catch{}
     $('rowUsuario').hidden=false;
   }catch{}
 }
@@ -967,6 +983,7 @@ function aplicarContato(u){
     Object.assign(CONTATO,{empresa:false,nome:u.nome,primeiroNome:String(u.nome).split(/\s+/)[0],creci:u.creci||'',whatsapp:w||CONTATO_PADRAO.whatsapp,whatsappTxt:w?u.whatsappTxt:CONTATO_PADRAO.whatsappTxt,id:u.id}); }
   else Object.assign(CONTATO,CONTATO_PADRAO,{id:''});
   pintarAssinatura(); contato(); atualizaWA();
+  try{ renders.viver&&renders.viver(); }catch{}   // 12/12/2026: "Viver aqui" fica sempre à vista em 04: o WhatsApp dele acompanha o contato
 }
 const STATUS={disponivel:L('Disponível','Disponible'),reservado:L('Reservado','Reservado'),vendido:L('Vendido','Vendido')};
 const fmtMesAno=k=>k?NOMES_MES[+k.slice(5,7)-1]+'/'+k.slice(0,4):'—';
@@ -1066,14 +1083,20 @@ function usarUnidade(i){
   $('cUniMsg').textContent=L('Pronto: Simulador, Investidor à vista, Na planta e PF x Holding foram preenchidos com esta unidade. Na planta, ajuste "Imóvel pronto parecido hoje" se a tabela estiver abaixo do mercado.','Listo: Simulador, Inversor al contado, En pozo y Persona física x Holding se completaron con esta unidad. En pozo, ajuste "Inmueble terminado similar hoy" si la lista está por debajo del mercado.');
   renderCorretor();
 }
+// 12/12/2026: depois de 5 senhas erradas, espera crescente (1, 2, 4... min) neste navegador
+const TRAVA_K='corretorErros';
+const lerTrava=()=>{ try{ return JSON.parse(localStorage.getItem(TRAVA_K))||{n:0,ate:0}; }catch{ return {n:0,ate:0}; } };
+function erroTrava(){ const t=lerTrava(); t.n++; if(t.n>=5) t.ate=Date.now()+60000*Math.pow(2,Math.min(t.n-5,5)); try{ localStorage.setItem(TRAVA_K,JSON.stringify(t)); }catch{} return t; }
 async function entrarCorretor(){
   const s=$('senhaCorretor').value, em=$('emailCorretor').value.trim(); if(!s) return;
+  { const t=lerTrava(); if(Date.now()<t.ate){ $('loginMsg').textContent=L(`Muitas tentativas erradas. Tente de novo em ${Math.ceil((t.ate-Date.now())/60000)} min.`,`Demasiados intentos fallidos. Intente de nuevo en ${Math.ceil((t.ate-Date.now())/60000)} min.`); return; } }
   if(!$('rowUsuario').hidden&&!em){ $('loginMsg').textContent=L('Digite o seu e-mail.','Escriba su e-mail.'); return; }
   $('btnEntrar').disabled=true; $('loginMsg').textContent=L('Abrindo…','Abriendo…');
   try{ TAB=await abrirTabelas(s,em); $('senhaCorretor').value=''; $('loginMsg').textContent=''; cUni=null;
-    if(USUARIO){ try{ localStorage.setItem('corretorEmail',em.toLowerCase()); }catch{} }
+    try{ localStorage.removeItem(TRAVA_K); }catch{}
     aplicarContato(USUARIO); renderCorretor(); }
-  catch(err){ $('loginMsg').textContent= err.message==='senha'?L('Senha incorreta.','Contraseña incorrecta.'):err.message==='usuario'?L('E-mail não cadastrado. Confira o e-mail ou fale com o Santiago.','E-mail no registrado. Revise el e-mail o hable con Santiago.'):err.message==='vazio'?L('Nenhuma tabela publicada ainda.','Todavía no hay tablas publicadas.'):L('Não consegui carregar as tabelas. Verifique a internet.','No pude cargar las tablas. Verifique internet.'); }
+  catch(err){ const tv=err.message==='senha'||err.message==='usuario'?erroTrava():{n:0};
+    $('loginMsg').textContent= tv.n>=5?L(`Dados incorretos. Muitas tentativas: aguarde ${Math.ceil((tv.ate-Date.now())/60000)} min.`,`Datos incorrectos. Demasiados intentos: espere ${Math.ceil((tv.ate-Date.now())/60000)} min.`):err.message==='senha'?L('Senha incorreta.','Contraseña incorrecta.'):err.message==='usuario'?L('E-mail não cadastrado. Confira o e-mail ou fale com o Santiago.','E-mail no registrado. Revise el e-mail o hable con Santiago.'):err.message==='vazio'?L('Nenhuma tabela publicada ainda.','Todavía no hay tablas publicadas.'):L('Não consegui carregar as tabelas. Verifique a internet.','No pude cargar las tablas. Verifique internet.'); }
   finally{ $('btnEntrar').disabled=false; }
 }
 
@@ -1600,8 +1623,10 @@ function renderAutoHolding(){
    Dólar comercial: AwesomeAPI (economia.awesomeapi.com.br, atualiza a cada poucos segundos no pregão, sem chave).
    PTAX: taxa oficial do Banco Central (SGS 1), a usada em contratos. O site busca a cada 60 s só com a aba Agro
    aberta e a página visível. Se a AwesomeAPI falhar, mostra a PTAX. */
-let DOLAR=null, PTAX=null, SACA_REF=null, dolarTimer=null;
+let DOLAR=null, PTAX=null, SACA_REF=null, dolarTimer=null, dolarAtualizando=false;
 async function dolarAoVivo(){
+  // 12/12/2026: nenhum valor aparece antes da cotação real chegar; enquanto busca, "atualizando…"
+  dolarAtualizando=true; pintarDolar();
   try{ const r=await fetch('https://economia.awesomeapi.com.br/json/last/USD-BRL',{cache:'no-store'});
     if(r.ok){ const j=(await r.json()).USDBRL, v=parseFloat(j.bid);
       if(v>2&&v<20) DOLAR={v,pct:parseFloat(j.pctChange),min:parseFloat(j.low),max:parseFloat(j.high),ts:+j.timestamp*1000,fonte:'mercado'}; } }catch{}
@@ -1609,18 +1634,18 @@ async function dolarAoVivo(){
     try{ const r=await fetch('https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/1?formato=json');
       if(r.ok){ const p=(await r.json())[0], v=parseFloat(p.valor); if(v>2&&v<20) PTAX={v,data:/^\d{2}\/\d{2}\/\d{4}$/.test(p.data)?p.data:'',lido:Date.now()}; } }catch{} }
   if(!DOLAR&&PTAX) DOLAR={v:PTAX.v,fonte:'ptax'};
-  pintarDolar();
+  dolarAtualizando=false; pintarDolar();
 }
 function pintarDolar(){
   const box=$('dolarBox'); if(!box) return;
-  if(!DOLAR){ box.innerHTML=`<p class="note">${L('Buscando a cotação do dólar…','Buscando la cotización del dólar…')}</p>`; return; }
+  if(!DOLAR){ box.innerHTML=`<div class="ph"><h2>💵 ${L('Dólar ao vivo','Dólar en vivo')}</h2></div><p class="note" role="status">${dolarAtualizando?L('atualizando…','actualizando…'):L('Cotação indisponível no momento. Tente de novo em instantes.','Cotización no disponible en este momento. Intente de nuevo en instantes.')}</p>`; return; }
   const f4=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:4,maximumFractionDigits:4});
   const hora=DOLAR.ts?new Date(DOLAR.ts).toLocaleTimeString(ES?'es-AR':'pt-BR',{hour:'2-digit',minute:'2-digit'}):'';
   const kp=[[L('Dólar comercial agora','Dólar comercial ahora'),f4(DOLAR.v),DOLAR.fonte==='mercado'?L(`cotação das ${hora}`,`cotización de las ${hora}`):L('PTAX do Banco Central (cotação ao vivo indisponível agora)','PTAX del Banco Central (cotización en vivo no disponible ahora)')]];
   if(isFinite(DOLAR.pct)) kp.push([L('Variação hoje','Variación hoy'),`${DOLAR.pct>=0?'▲ +':'▼ '}${DOLAR.pct.toLocaleString('pt-BR',{maximumFractionDigits:2})}%`,`${L('mín.','mín.')} ${f4(DOLAR.min)} · ${L('máx.','máx.')} ${f4(DOLAR.max)}`,DOLAR.pct>=0?'pos':'neg']);
   if(PTAX) kp.push([L('PTAX (Banco Central)','PTAX (Banco Central)'),f4(PTAX.v),L(`taxa oficial de ${PTAX.data}, a usada em contratos`,`tasa oficial del ${PTAX.data}, la usada en contratos`)]);
   if(SACA_REF) kp.push([L('Saca de soja em dólar','Bolsa de soja en dólares'),'US$ '+(SACA_REF.preco/DOLAR.v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}),`${sc(SACA_REF.preco)} · ${esc(SACA_REF.onde)}`]);
-  box.innerHTML=`<div class="ph"><h2>💵 ${L('Dólar ao vivo','Dólar en vivo')}</h2><span class="note"><span class="aovivo" aria-hidden="true"></span>${L('atualiza a cada 1 minuto','se actualiza cada 1 minuto')}</span></div>
+  box.innerHTML=`<div class="ph"><h2>💵 ${L('Dólar ao vivo','Dólar en vivo')}</h2><span class="note" role="status">${dolarAtualizando?L('atualizando…','actualizando…'):`<span class="aovivo" aria-hidden="true"></span>${L('atualiza a cada 1 minuto','se actualiza cada 1 minuto')}`}</span></div>
     <div class="kpis">${kpiHTML(kp)}</div>
     <p class="note" style="margin-top:8px">${L('Dólar comercial (mercado, AwesomeAPI) e PTAX do Banco Central. Dólar em alta = a soja exportada vale mais em reais.','Dólar comercial (mercado, AwesomeAPI) y PTAX del Banco Central. Dólar en alza = la soja exportada vale más en reales.')}</p>`;
 }
@@ -1740,6 +1765,7 @@ contato(); setModo('temporada');
 const abaLink=aplicarLink();
 initV2(); initAuto();
 waves(); hero(); show(abaLink||(ANCORA_ABA[location.hash.slice(1)])||'why'); rotaHash();
+{ const dv0=document.getElementById('destaqueVit'); if(dv0&&ES) dv0.href+='&lang=es'; }   // 12/12/2026: vitrine em espanhol
 { const dv=document.getElementById('destaqueVit'), c=URLQ.get('cor'); if(dv&&c&&/^[a-z0-9_-]{1,40}$/i.test(c)) dv.href+='&cor='+encodeURIComponent(c); }
 if(URLQ.get('cor')) lerEnc().then(e=>{ const u=(e.usuarios||[]).find(x=>x.id===URLQ.get('cor')); if(u){ aplicarContato(u); show(tab); } }).catch(()=>{});
 bcbAoVivoCarregar();

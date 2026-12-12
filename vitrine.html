@@ -298,6 +298,16 @@ footer b{color:var(--ink)}
 .cmp-nota{font-size:12px;color:var(--muted);margin:10px 0 0}
 .tcmp{table-layout:fixed}
 @media (max-width:600px){#cmod{padding:8px}#cmod .cx{padding:18px 12px}.tcmp{font-size:12.5px}.tcmp th{width:27%}.tcmp th,.tcmp td{padding:8px 5px;overflow-wrap:anywhere}.tcmp thead td{font-size:14px}}
+
+/* 12/12/2026: aviso de exemplo fictício, idioma e volta ao site */
+.vt-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:-6px 0 14px;font-size:13px}
+.vt-topo a{color:var(--gold,#D4AF37);text-decoration:none;cursor:pointer}
+.vt-topo a[aria-current="true"]{text-decoration:underline;text-underline-offset:3px}
+.aviso-fic{display:flex;flex-direction:column;gap:4px;margin:0 0 18px;padding:12px 16px;border:1px solid rgba(212,175,55,.45);border-radius:12px;background:rgba(212,175,55,.07);font-size:13.5px;line-height:1.5;color:#E8E3D6}
+.aviso-fic b{color:var(--gold,#D4AF37);font-weight:600;letter-spacing:.04em}
+/* 12/12/2026: espaço entre palavras mais visível (Plus Jakarta Sans é estreita) */
+body,button{word-spacing:.12em}
+h1,h2,h3{word-spacing:normal}
 </style>
 </head>
 <body>
@@ -310,10 +320,12 @@ footer b{color:var(--ink)}
     </div>
     <div class="placar" id="placar"></div>
   </header>
+  <nav class="vt-topo" aria-label="Idioma e site"><a href="./" id="vtVolta">← Voltar para o site</a><span><a id="vtPT">PT</a> · <a id="vtES">ES</a></span></nav>
+  <div class="aviso-fic" id="avFic" hidden><b>Exemplo fictício · como a vitrine funciona</b><span>O Aurelia não existe: é um exemplo para mostrar como a vitrine funciona. Torres, unidades, entrega em dez/2030, condições e imagens são ilustrativos. Os empreendimentos reais entram aqui em breve, depois de autorizados pelas incorporadoras.</span></div>
 
   <div class="grid">
     <div>
-      <button type="button" class="btn-elev" id="abrirElev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M12 2.5v19M8.5 9.5 10 8l1.5 1.5M12.5 14.5 14 16l1.5-1.5"/></svg>Elevador panorâmico: suba andar a andar vendo a vista</button>
+      <button type="button" class="btn-elev" id="abrirElev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M12 2.5v19M8.5 9.5 10 8l1.5 1.5M12.5 14.5 14 16l1.5-1.5"/></svg>Vista panorâmica por andar: escolha a altura e arraste para olhar em volta</button>
       <div class="filtro" id="filtro"></div>
       <label class="ir"><span>Ou vá direto ao andar:</span> <select id="ir"></select></label>
       <div class="fach" id="fach">
@@ -352,7 +364,7 @@ footer b{color:var(--ink)}
   <footer id="rod"></footer>
 </div>
 
-<div class="elev" id="elev" hidden role="dialog" aria-label="Elevador panorâmico">
+<div class="elev" id="elev" hidden role="dialog" aria-label="Vista panorâmica por andar">
   <div class="elev-cena" id="elevCena"><div class="elev-l" id="elevA"><img alt=""></div><div class="elev-l" id="elevB"><img alt=""></div></div>
   <div class="elev-vidro"></div><div class="elev-corr"></div><div class="elev-nau"><div class="elev-l" id="elevN"></div></div>
   <div class="elev-dica" id="elevDica">⟷ arraste para olhar em volta · ▲ ▼ para subir e descer</div>
@@ -378,7 +390,8 @@ footer b{color:var(--ink)}
 
 <div id="dock" hidden><button type="button" id="dCmp" hidden></button><button type="button" id="dFav" hidden></button></div>
 <div id="cmod" hidden role="dialog" aria-modal="true"><div class="cx" id="cmodCx"></div></div>
-<script src="planta.js?v=20261127a"></script>
+<script src="vitrine-es.js?v=5"></script>
+<script src="planta.js?v=20261212a"></script>
 <script src="rastreio-config.js?v=3"></script>
 <script src="acompanhamento.js?v=2"></script>
 <script>
@@ -386,6 +399,13 @@ footer b{color:var(--ink)}
   'use strict';
   const CFG={nome:'Santiago Fernandes Costa',primeiro:'Santiago',empresa:'',whatsapp:'5547992176060',whatsappTxt:'(47) 99217-6060'};
   const ID=(new URLSearchParams(location.search).get('e')||'aurelia').replace(/[^a-z0-9-]/g,'');
+  const ES=new URLSearchParams(location.search).get('lang')==='es', T=(pt,es)=>ES?es:pt;
+  // nomes que vêm dos dados (Residência, Campanha...) também em espanhol na mensagem, linha a linha
+  const TRV=m=>ES&&window.vitrineTr?m.split('\n').map(l=>window.vitrineTr(l)).join('\n'):m;
+  { const u=new URL(location.href); u.searchParams.delete('lang'); const pt=u.pathname+u.search+u.hash; u.searchParams.set('lang','es');
+    document.getElementById('vtPT').href=pt; document.getElementById('vtES').href=u.pathname+u.search+u.hash;
+    document.getElementById(ES?'vtES':'vtPT').setAttribute('aria-current','true');
+    document.getElementById('vtVolta').href=ES?'./?lang=es':'./'; }
   const $=s=>document.getElementById(s);
   const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const IMG=s=>/^img\/[a-z0-9_\/-]+\.(jpg|png|webp)$/i.test(String(s||''))?s:'';
@@ -433,6 +453,8 @@ footer b{color:var(--ink)}
     $('kInc').textContent=D.incorporadora;
     $('tit').innerHTML=esc(D.nome).replace(/(\S+)$/,'<i>$1</i>');
     $('sLoc').textContent=`${D.local} · ${D.entrega}`;
+    // 12/12/2026: exemplo fictício precisa dizer isso com todas as letras
+    $('avFic').hidden=!/fict/i.test(`${D.incorporadora} ${D.local} ${D._sobre||''}`);
     const disp=D.unidades.filter(u=>u.status==='disponivel');
     $('placar').innerHTML=D.torres.map(t=>`<div class="pl"><b>${disp.filter(u=>u.torre===t.nome).length}</b><span>disponíveis · ${esc(t.nome)}</span></div>`).join('');
     $('filtro').innerHTML=[['','As duas torres'],...D.torres.map(t=>[t.nome,t.nome])].map(([v,r])=>`<button class="chip" data-t="${esc(v)}" aria-pressed="${v===filtroTorre}">${esc(r)}</button>`).join('');
@@ -628,7 +650,7 @@ footer b{color:var(--ink)}
         return `<div class="planta" id="pl" role="group" aria-label="Planta ${esc(casa)}"><img src="${IMG(u.planta)}" alt="Planta ${esc(casa)}">
           ${(T.pinos||[]).map((p,i)=>`<button type="button" class="pp${IMG(p.foto)?' pfoto':''}" data-i="${i}" style="left:${+p.x}%;top:${+p.y}%;--d:${(i%5)*.45}s" aria-label="${esc(p.nome)}"><i></i><span><b>${esc(p.nome)}</b>${esc(p.info)}${IMG(p.foto)?'<br>toque para ver a imagem':''}</span></button>`).join('')}</div>
           <p class="pl-dica">Toque nos pontos dourados para ver cada cômodo · toque na planta para ampliar</p>
-          ${VID(T.video)?`<button type="button" class="btn-tour" id="tour3d">▶ Tour em 3D desta planta <small>${+T.dur||''} s</small></button>`:''}`; })()}
+          ${VID(T.video)?`<button type="button" class="btn-tour" id="tour3d">▶ Vídeo ilustrativo desta planta <small>${+T.dur||''} s</small></button>`:''}`; })()}
       ${(()=>{ const vs=vistasDe(u.torre,posDe(u.unidade),u.andar), fs=setsDaPos(u.torre,posDe(u.unidade)).map(k=>fotoAndar(k,u.andar)).filter(f=>f&&f.src);
         const ph=IMG((D.vistaPenthouse||{})[abrev(u.torre)+'-'+String(u.unidade).split('+')[0]]); if(ph) fs.unshift({andar:u.andar,src:ph,rot:TX('vistaCobertura','Vista da cobertura'),oficial:1});
         if(!vs.length&&!fs.length) return '';
@@ -642,7 +664,7 @@ footer b{color:var(--ink)}
         if(!l.length) return '';
         return `<h3>O apartamento decorado</h3><p class="nota" style="margin:0 0 8px">${esc(TX('decoradoNota','Imagens ilustrativas, com sugestão de decoração.'))}</p>
           <div class="deco">${l.map((src,i)=>`<button type="button" class="${i===0||(i===l.length-1&&l.length%2===0)?'g':''}" data-z="${src}"><img src="${src}" alt="Ambiente decorado" loading="lazy"></button>`).join('')}</div>`; })()}
-      ${D.vistas||D.elevador?`<button type="button" class="btn-elev" id="elevUni" style="margin-top:12px">Subir no elevador panorâmico com a vista da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</button>`:''}
+      ${D.vistas||D.elevador?`<button type="button" class="btn-elev" id="elevUni" style="margin-top:12px">Ver a vista panorâmica da ${esc(nomePos(u.torre,posDe(u.unidade))||u.casa)}</button>`:''}
       <h3>Condições de pagamento</h3>
       <div class="conds" id="conds">${D.condicoes.map(c=>`<button class="cd" data-c="${c.id}" aria-pressed="${c.id===cond}">${esc(c.nome)}<small>${c.desc?`<span class="dsc">−${c.desc}%</span> · `:''}${esc(c.sub)}</small></button>`).join('')}</div>
       <div id="sim"></div>
@@ -659,7 +681,7 @@ footer b{color:var(--ink)}
       if(!b) return zoom(IMG(u.planta));
       const p=T.pinos[+b.dataset.i]; if(IMG(p.foto)) return zoom(p.foto);
       const on=!b.classList.contains('on'); pl.querySelectorAll('.pp.on').forEach(x=>x.classList.remove('on')); b.classList.toggle('on',on); };
-    const t3=$('tour3d'); if(t3) t3.onclick=()=>video(T.video,T.poster,`Tour em 3D · ${T.nome}. ${TX('tourNota','Planta e imagens ilustrativas.')}`);
+    const t3=$('tour3d'); if(t3) t3.onclick=()=>video(T.video,T.poster,`Vídeo ilustrativo · ${T.nome}. ${TX('tourNota','Planta e imagens ilustrativas.')}`);
     $('pn').querySelectorAll('.vista,.deco [data-z]').forEach(f=>f.onclick=()=>zoom(f.dataset.z));
     $('pn').querySelectorAll('.pano-sc').forEach(arrastavel);
     $('conds').onclick=e=>{const b=e.target.closest('.cd'); if(!b) return; cond=b.dataset.c; alt=false;
@@ -682,11 +704,15 @@ footer b{color:var(--ink)}
     const a=$('sim').querySelector('.alt'); if(a) a.onclick=e=>{const b=e.target.closest('[data-a]'); if(!b) return; alt=b.dataset.a==='1'; simular(u);};
     const nomeCond=`${c.nome} (${partes.map(p=>p[0].toLowerCase()==='entrada no ato'||p[0]==='Entrada'?`${pc(p[1])} de entrada`:`${p[2]}`).join(' + ')})`;
     const comP=PRECO&&PRECO.id===u.id, Pv=comP?PRECO.valor*pago/100:0;
-    const msg=comP?`Olá, ${CFG.primeiro}! Vi a unidade ${u.unidade} da ${u.torre} do ${D.nome} (${u.casa} · ${u.suites} suítes · ${m2(u.area)}) `+
+    const msg=ES?(comP?`¡Hola, ${CFG.primeiro}! Vi la unidad ${u.unidade} de la ${u.torre} del ${D.nome} (${u.casa} · ${u.suites} suites · ${m2(u.area)}) `+
+        `con el valor que me envió. Me interesa la condición ${nomeCond}${c.desc?`, por ${brl(Pv)}`:''}. ¿Podemos conversar sobre la propuesta?`
+      :`¡Hola, ${CFG.primeiro}! Vi la vitrina del ${D.nome} y me gustaría recibir el precio de la unidad ${u.unidade} de la ${u.torre} `+
+      `(${u.casa} · ${u.suites} suites · ${m2(u.area)} · piso ${u.andar}), en la condición ${nomeCond}.`)
+      :comP?`Olá, ${CFG.primeiro}! Vi a unidade ${u.unidade} da ${u.torre} do ${D.nome} (${u.casa} · ${u.suites} suítes · ${m2(u.area)}) `+
         `com o valor que você me enviou. Tenho interesse na condição ${nomeCond}${c.desc?`, por ${brl(Pv)}`:''}. Podemos conversar sobre a proposta?`
       :`Olá, ${CFG.primeiro}! Vi a vitrine do ${D.nome} e gostaria de receber o preço da unidade ${u.unidade} da ${u.torre} `+
       `(${u.casa} · ${u.suites} suítes · ${m2(u.area)} · ${u.andar}º andar), na condição ${nomeCond}.`;
-    $('cta').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`;
+    $('cta').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(TRV(msg))}`;
   }
 
   /* ---------- panorama: arrastar com o mouse (no celular o dedo já rola) ---------- */
@@ -720,8 +746,8 @@ footer b{color:var(--ink)}
       andar=alvo=Math.min(andar,maxA);
       $('elevBase').innerHTML=`<button class="chip modo" data-m="1">${modo==='andar'?'◐ Ver panorama 180°':'◑ Ver andar a andar'}</button>`+
         SETS_().filter(([kk])=>modo==='andar'?(D.elevador||{})[kk]:(D.vistas[kk]&&!kk.endsWith('b'))).map(([kk,r])=>`<button class="chip" data-k="${kk}" aria-pressed="${kk===k}">${esc(modo==='andar'?r:r.replace(' (mar)',''))}</button>`).join('');
-      $('elevTit').innerHTML=modo==='andar'?`Elevador panorâmico<small>${esc(TX('elevadorSub','Vistas andar a andar'))}</small>`
-        :`Elevador panorâmico<small>${esc(TX('panoramaSub','Panoramas 180° · arraste para olhar em volta'))}</small>`;
+      $('elevTit').innerHTML=modo==='andar'?`Vista panorâmica por andar<small>${esc(TX('elevadorSub','Vistas andar a andar · ilustrativas'))}</small>`
+        :`Vista panorâmica por andar<small>${esc(TX('panoramaSub','Panorama de 180° · arraste para olhar em volta · só em algumas alturas'))}</small>`;
       pintar();
     }
     function camadas(){
@@ -827,7 +853,7 @@ footer b{color:var(--ink)}
     const t=D.torres.find(x=>x.nome===u.torre); return t?t.lado:''; };
   const condAtual=()=>{ const c=D.condicoes.find(x=>x.id===cond)||D.condicoes[0], partes=alt&&c.alt?c.alt.partes:c.partes;
     return {c,txt:`${c.nome}${alt&&c.alt?' · '+c.alt.rotulo:''}`,det:partes.map(p=>`${p[0]}: ${pc(p[1])}`).join(' · ')}; };
-  const linhaUni=u=>`${u.unidade} · ${u.torre} · ${u.andar}º andar · ${u.casa} · ${u.suites} suítes · ${m2(u.area)}`;
+  const linhaUni=u=>T(`${u.unidade} · ${u.torre} · ${u.andar}º andar · ${u.casa} · ${u.suites} suítes · ${m2(u.area)}`,`${u.unidade} · ${u.torre} · piso ${u.andar} · ${u.casa} · ${u.suites} suites · ${m2(u.area)}`);
   function abrirCmp(){
     const us=CMP.map(uni).filter(Boolean), cd=condAtual(), cx=$('cmodCx');
     if(us.length<2){
@@ -844,9 +870,9 @@ footer b{color:var(--ink)}
         <div class="cmp-acoes"><a id="cmpWa" target="_blank" rel="noopener">Enviar o comparativo para ${esc(CFG.primeiro)}</a>
           <button type="button" class="sec" data-abrir="${esc(us[0].id)}">Ver a ${esc(us[0].unidade)}</button><button type="button" class="sec" data-abrir="${esc(us[1].id)}">Ver a ${esc(us[1].unidade)}</button></div>
         <p class="cmp-nota">Para mudar a condição, feche, escolha outra em "Condições de pagamento" e abra o comparativo de novo. Condomínio: estimativa; vista: ${esc(FONTE().toLowerCase())} na altura do andar.</p>`;
-      const msg=`Olá, ${CFG.primeiro}! Estou comparando duas unidades do ${D.nome}:\n`+us.map((u,i)=>`${i+1}) ${linhaUni(u)}${u.condominio?` · condomínio ≈ ${brl(u.condominio)}`:''}`).join('\n')+
-        `\nCondição: ${cd.txt}. Pode me enviar o preço das duas e me ajudar a decidir?`;
-      $('cmpWa').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`;
+      const msg=T(`Olá, ${CFG.primeiro}! Estou comparando duas unidades do ${D.nome}:\n`,`¡Hola, ${CFG.primeiro}! Estoy comparando dos unidades del ${D.nome}:\n`)+us.map((u,i)=>`${i+1}) ${linhaUni(u)}${u.condominio?T(` · condomínio ≈ ${brl(u.condominio)}`,` · expensas ≈ ${brl(u.condominio)}`):''}`).join('\n')+
+        T(`\nCondição: ${cd.txt}. Pode me enviar o preço das duas e me ajudar a decidir?`,`\nCondición: ${cd.txt}. ¿Me puede enviar el precio de las dos y ayudarme a decidir?`);
+      $('cmpWa').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(TRV(msg))}`;
     }
     $('cmod').hidden=false;
   }
@@ -858,9 +884,9 @@ footer b{color:var(--ink)}
         <button type="button" data-abrir="${esc(u.id)}">Ver</button><button type="button" data-tirafav="${esc(u.id)}" aria-label="Tirar dos favoritos">✕</button></li>`).join('')||'<li><span>Nenhuma unidade favorita.</span></li>'}</ul>
       ${us.length?`<div class="cmp-acoes"><a id="favWa" target="_blank" rel="noopener">Me avise se mudar a tabela ou houver condição especial</a></div>
       <p class="cmp-nota">A mensagem vai para o WhatsApp de ${esc(CFG.primeiro)} com a sua lista; ele acompanha as tabelas da incorporadora e avisa você por lá.</p>`:''}`;
-    if(us.length){ const msg=`Olá, ${CFG.primeiro}! Separei estas unidades do ${D.nome} como favoritas:\n`+us.map((u,i)=>`${i+1}) ${linhaUni(u)}`).join('\n')+
-      `\nPode me avisar se a tabela mudar ou se surgir alguma condição especial para elas?`;
-      $('favWa').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`; }
+    if(us.length){ const msg=T(`Olá, ${CFG.primeiro}! Separei estas unidades do ${D.nome} como favoritas:\n`,`¡Hola, ${CFG.primeiro}! Separé estas unidades del ${D.nome} como favoritas:\n`)+us.map((u,i)=>`${i+1}) ${linhaUni(u)}`).join('\n')+
+      T(`\nPode me avisar se a tabela mudar ou se surgir alguma condição especial para elas?`,`\n¿Me puede avisar si cambia la lista o si surge alguna condición especial para ellas?`);
+      $('favWa').href=`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(TRV(msg))}`; }
     $('cmod').hidden=false;
   }
   const fecharCmp=()=>{ $('cmod').hidden=true; };

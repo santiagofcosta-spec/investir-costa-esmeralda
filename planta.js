@@ -71,7 +71,7 @@
 
     function desenhar(){
       el.innerHTML=`<div class="pi-top"><div class="pi-tabs">${D.pavimentos.map((p,i)=>`<button type="button" class="pi-tab" data-i="${i}" aria-pressed="${i===pv}">${esc(p.nome)}</button>`).join('')}</div>
-        <div class="pi-bts"><button type="button" class="pi-tour" aria-pressed="false">▶ Tour guiado</button><button type="button" class="pi-tour pi-3d" hidden>◆ Ver em 3D</button></div></div>
+        <div class="pi-bts"><button type="button" class="pi-tour" aria-pressed="false">▶ Tour guiado</button><button type="button" class="pi-tour pi-3d" hidden>◆ Vídeo do pavimento</button></div></div>
         <p class="pi-sub"></p><div class="pi-pal"></div>${D.nota?`<p class="pi-nota">${esc(D.nota)}</p>`:''}`;
       el.querySelector('.pi-tabs').onclick=e=>{const b=e.target.closest('.pi-tab'); if(b){ pararTour(); trocar(+b.dataset.i); }};
       el.querySelector('.pi-tour:not(.pi-3d)').onclick=()=>tourT?pararTour():tour();
@@ -82,7 +82,7 @@
     let vidEl=null;
     function video(p){   // tour em vídeo 3D, em tela cheia por cima da página
       fechar(true); pararTour();
-      vidEl=document.createElement('div'); vidEl.className='pi-vid'; vidEl.setAttribute('role','dialog'); vidEl.setAttribute('aria-label','Tour em 3D · '+p.nome);
+      vidEl=document.createElement('div'); vidEl.className='pi-vid'; vidEl.setAttribute('role','dialog'); vidEl.setAttribute('aria-label','Vídeo ilustrativo · '+p.nome);
       vidEl.innerHTML=`<video src="${VID(p.video)}" ${IMG(p.poster)?`poster="${IMG(p.poster)}"`:''} controls autoplay playsinline muted></video><button type="button" aria-label="Fechar">✕</button>`;
       vidEl.onclick=e=>{ if(e.target===vidEl||e.target.closest('button')) fecharVideo(); };
       document.body.appendChild(vidEl); const v=vidEl.querySelector('video'); v.play().catch(()=>{});
