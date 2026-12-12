@@ -984,6 +984,7 @@ function aplicarContato(u){
   else Object.assign(CONTATO,CONTATO_PADRAO,{id:''});
   pintarAssinatura(); contato(); atualizaWA();
   try{ renders.viver&&renders.viver(); }catch{}   // 12/12/2026: "Viver aqui" fica sempre à vista em 04: o WhatsApp dele acompanha o contato
+  try{ window.pintarAcomp&&window.pintarAcomp(); }catch{}   // 13/12/2026: "Quem vai te acompanhar" (07) também
 }
 const STATUS={disponivel:L('Disponível','Disponible'),reservado:L('Reservado','Reservado'),vendido:L('Vendido','Vendido')};
 const fmtMesAno=k=>k?NOMES_MES[+k.slice(5,7)-1]+'/'+k.slice(0,4):'—';
@@ -1767,5 +1768,5 @@ initV2(); initAuto();
 waves(); hero(); show(abaLink||(ANCORA_ABA[location.hash.slice(1)])||'why'); rotaHash();
 { const dv0=document.getElementById('destaqueVit'); if(dv0&&ES) dv0.href+='&lang=es'; }   // 12/12/2026: vitrine em espanhol
 { const dv=document.getElementById('destaqueVit'), c=URLQ.get('cor'); if(dv&&c&&/^[a-z0-9_-]{1,40}$/i.test(c)) dv.href+='&cor='+encodeURIComponent(c); }
-if(URLQ.get('cor')) lerEnc().then(e=>{ const u=(e.usuarios||[]).find(x=>x.id===URLQ.get('cor')); if(u){ aplicarContato(u); show(tab); } }).catch(()=>{});
+if(URLQ.get('cor')) lerEnc().then(e=>{ const u=(e.usuarios||[]).find(x=>x.id===URLQ.get('cor')); if(u){ aplicarContato(u); try{ renders[tab]&&renders[tab](); }catch{} } }).catch(()=>{});   // 13/12/2026: sem show(): não abre gaveta nem rola a tela
 bcbAoVivoCarregar();

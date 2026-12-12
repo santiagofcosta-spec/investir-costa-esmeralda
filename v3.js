@@ -11,8 +11,10 @@
 if(MODO_CORRETOR) document.body.classList.add('ver-pendentes');
 // seção "Viver aqui" (Etapa 4): entra no mesmo sistema de abas do app.js
 renders.viver=()=>{ const wa=$('viverWA'); if(wa) wa.href=waURL(L(`Olá ${CONTATO.primeiroNome}! Vi no site a seção Viver em Porto Belo e quero agendar uma visita à região.`,`¡Hola ${CONTATO.primeiroNome}! Vi en el sitio la sección Vivir en Porto Belo y quiero agendar una visita a la región.`)); };
-{ const n=$('acompNome'); if(n) n.textContent=CONTATO.nome; const i=$('acompIniciais'); if(i) i.textContent=CONTATO.nome.split(/\s+/).filter(Boolean).map((p,k,a)=>k===0||k===a.length-1?p[0]:'').join('');
-  const a=$('acompWA'); if(a) a.href=waURL(L(`Olá ${CONTATO.primeiroNome}! Vi o site Investir na Costa Esmeralda e quero conversar com você.`,`¡Hola ${CONTATO.primeiroNome}! Vi el sitio Invertir en la Costa Esmeralda y quiero conversar con usted.`)); }
+// 13/12/2026: função (não só na carga): o link ?cor= troca o contato depois, e o nome/WhatsApp daqui precisam acompanhar
+window.pintarAcomp=()=>{ const n=$('acompNome'); if(n) n.textContent=CONTATO.nome; const i=$('acompIniciais'); if(i) i.textContent=CONTATO.nome.split(/\s+/).filter(Boolean).map((p,k,a)=>k===0||k===a.length-1?p[0]:'').join('');
+  const a=$('acompWA'); if(a) a.href=waURL(L(`Olá ${CONTATO.primeiroNome}! Vi o site Investir na Costa Esmeralda e quero conversar com você.`,`¡Hola ${CONTATO.primeiroNome}! Vi el sitio Invertir en la Costa Esmeralda y quiero conversar con usted.`)); };
+window.pintarAcomp();
 // os momentos do dia aparecem conforme o cliente rola a tela
 { const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visto'); io.unobserve(e.target); } }),{threshold:.25}):null;
   document.querySelectorAll('.momento').forEach(m=>io?io.observe(m):m.classList.add('visto')); }
