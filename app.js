@@ -349,7 +349,7 @@ function premissasSeu(){
     valoriz:num('valoriz')/100,anos:Math.min(35,Math.max(1,Math.round(num('anos')))),corr:num('corretagem')/100,isento:$('isento180').checked,desc:0,
     cdi:num('cdi')/100,pctCdi:num('pctCdi')/100,poup:num('poup')/100,ipca:num('ipca')/100,spread:num('spread')/100};
 }
-const DIAS_MES=30.4;
+const DIAS_MES=365/12;   // 13/12/2026: 30,42 dias, o mesmo da tabela de temporada e do bloco "O imóvel" (antes 30,4)
 const ehAlta=(mes0,n)=>n>0&&(mes0===11||mes0<n-1);
 function rendaMes(p,m){
   if(p.modo==='nenhum') return 0;
@@ -464,8 +464,9 @@ function renderSim(){
   const alts=[['imovel','--c-itapema'],['cdb','--c-cdi'],['ipca','--c-floripa'],['poup','--c-poup']].map(([k,c])=>({k,c,n:nomeAlt(k,p),v:f[k]}));
   const bruto1=p.modo==='temporada'?rendaAno1(p):p.modo==='nenhum'?0:p.aluguel*12;
   const best=alts.slice(1).reduce((a,b)=>b.v>a.v?b:a), ganha=f.imovel>=best.v, be=empate(p), yb=bruto1/p.valor;
-  if(p.modo==='temporada'){ const alta=p.dA*p.oA*DIAS_MES, baixa=p.dB*p.oB*DIAS_MES;
-    $('tempResumo').textContent=L(`Receita bruta: ${brl(alta)}/mês na alta e ${brl(baixa)}/mês no resto do ano. Total no 1º ano: ${brl(bruto1)} (média ${brl(bruto1/12)}/mês).`,`Ingreso bruto: ${brl(alta)}/mes en temporada alta y ${brl(baixa)}/mes el resto del año. Total del 1er año: ${brl(bruto1)} (promedio ${brl(bruto1/12)}/mes).`); }
+  // 13/12/2026 (Muse): esta linha fica DENTRO do Seu cenário: usa sempre as diárias do Seu cenário, mesmo com o cenário de mercado aberto
+  { const ps=premissasSeu(); if(ps.modo==='temporada'){ const alta=ps.dA*ps.oA*DIAS_MES, baixa=ps.dB*ps.oB*DIAS_MES, b1s=rendaAno1(ps);
+    $('tempResumo').textContent=L(`Receita bruta: ${brl(alta)}/mês na alta e ${brl(baixa)}/mês no resto do ano. Total no 1º ano: ${brl(b1s)} (média ${brl(b1s/12)}/mês).`,`Ingreso bruto: ${brl(alta)}/mes en temporada alta y ${brl(baixa)}/mes el resto del año. Total del 1er año: ${brl(b1s)} (promedio ${brl(b1s/12)}/mes).`); } }
   const noi=r.ano1.aluguel-r.ano1.adm-r.ano1.desp, cf1=r.fluxos.slice(1,13).reduce((a,b)=>a+b,0);
   const beTxt=isFinite(be)?L(`O imóvel empata com o CDB se valorizar <b>${pct(be,1)} ao ano</b>. Itapema fez ${pct(cagrItapema(),1)} ao ano (FipeZap, dez/2020 a ${fmtMes(LASTKEY)}) e Porto Belo, ${pct(taxaPB(),1)} ao ano (DWV, ${REFS.serieDWVPortoBelo.pontos[0].rot} a ${REFS.serieDWVPortoBelo.pontos.at(-1).rot}). Esta simulação usa ${pct(p.valoriz,1)} ao ano${origemValoriz()}.`,`El inmueble empata con el CDB si se valoriza <b>${pct(be,1)} al año</b>. Itapema hizo ${pct(cagrItapema(),1)} anual (FipeZap, dic/2020 a ${fmtMes(LASTKEY)}) y Porto Belo, ${pct(taxaPB(),1)} anual (DWV, ${REFS.serieDWVPortoBelo.pontos[0].rot} a ${REFS.serieDWVPortoBelo.pontos.at(-1).rot}). Esta simulación usa ${pct(p.valoriz,1)} anual${origemValoriz()}.`):(be<0?L('O imóvel supera o CDB mesmo sem valorização.','El inmueble supera al CDB incluso sin valorización.'):L('Nem com 30% ao ano de valorização o imóvel supera o CDB neste cenário.','Ni con 30% anual de valorización el inmueble supera al CDB en este escenario.'));
   $('verdict').className='verdict '+(ganha?'good':'bad');
@@ -488,6 +489,7 @@ function renderSim(){
   const sets=alts.map(a=>ds(a.n,r.anual.map(x=>x[a.k]),css(a.c),a.k==='imovel'?{borderWidth:3.5}:{}));
   sets.push(ds(L('Dinheiro investido','Dinero invertido'),r.anual.map(x=>x.investido),css('--muted'),{borderDash:[5,4],borderWidth:1.5}));
   draw('chEvol',{type:'line',data:{labels:r.anual.map(x=>L('Ano ','Año ')+x.ano),datasets:sets},options:baseOpts(brlK,{animation:false})});
+  if(window.IMOVEL) IMOVEL.resumo();
   RESUMO_SIM={auto:textoResumoSim(autoP(),true),seu:textoResumoSim(premissasSeu(),false)}; pintarResumoSim();
   const perfil={nenhum:L('apenas valorização','solo valorización'),anual:L('locação anual','alquiler anual'),temporada:L('temporada','temporada')}[p.modo];
   const finTxt=r.P0>0?L(`financiado em ${p.prazo} meses`,`financiado en ${p.prazo} meses`):L('à vista','al contado');
@@ -1531,8 +1533,11 @@ function vAuto(){ if(!autoValorManual||!autoValor) autoValor=num({planta:'pValor
 
 function autoP(){ // premissas do Simulador no cenário de mercado
   const u=premissasSeu(), V=vAuto(), r=RM(), ent=u.valor>0?Math.min(1,u.entrada/u.valor):r.entradaPct/100;
+  // 13/12/2026 (Muse): diárias do mercado = as do modelo "O imóvel" (pico Airbnb + médias AirROI, pelo tipo, área e distância),
+  // não mais % do valor (0,071% vinha da média de Porto Belo num imóvel de R$ 900 mil e superestimava imóvel caro)
+  const im=window.IMOVEL&&IMOVEL.doBloco?IMOVEL.doBloco():null;
   return {...u,valor:V,entrada:V*ent,custos:u.custos>0?SITE_CONFIG.itbiRegistroPct/100:0,mob:u.mob>0?SITE_CONFIG.mobiliaPadraoPct/100:0,juros:juros(),
-    aluguel:V*r.aluguelMensalPctValor/100,vac:r.vacancia/100,dA:V*r.diariaAltaPctValor/100,oA:r.ocupAlta/100,mA:r.mesesAlta,dB:V*r.diariaBaixaPctValor/100,oB:r.ocupBaixa/100,
+    aluguel:V*r.aluguelMensalPctValor/100,vac:r.vacancia/100,dA:im?im.dA:V*r.diariaAltaPctValor/100,oA:r.ocupAlta/100,mA:r.mesesAlta,dB:im?im.dB:V*r.diariaBaixaPctValor/100,oB:r.ocupBaixa/100,
     adm:(u.modo==='temporada'?r.admTemporada:r.admAnual)/100,desp:V*r.despesasAnoPctValor/100/12,irAl:r.irAluguel/100,reaj:i12('ipca'),
     valoriz:FILTROS[autoFiltro].taxa(),corr:r.corretagem/100,cdi:D.bcb.cdiAA/100,pctCdi:1,poup:poupAA,ipca:i12('ipca')};
 }
@@ -1550,7 +1555,9 @@ function linhasPremissas(aba){
     rows.push([L('CDI hoje','CDI hoy'),pct(p.cdi,2),bc+(bcbAoVivo?L(', ao vivo',', en vivo'):'')],[L('IPCA 12 meses (reajuste e despesas)','IPCA 12 meses (ajuste y gastos)'),pct(p.ipca,2),bc],[L('Poupança','Caja de ahorro'),pct(p.poup,2),bc]);
     if(aba==='sim') rows.push([L('Juros do financiamento','Interés de la financiación'),pct(p.juros,2),`${bc} (SGS 20772), ${jd}`]);
     if(p.custos>0) rows.push([L('ITBI + registro','ITBI + registro'),p1(SITE_CONFIG.itbiRegistroPct),L('configuração do site','configuración del sitio')]);
-    if(p.modo==='temporada') rows.push([L('Diária alta / resto do ano','Diaria alta / resto del año'),`${brl(p.dA)} / ${brl(p.dB)}`,L(`ocupação ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`,`ocupación ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`)+(r.fonteTemporada?` <span class="tag">${L(r.fonteTemporada.pt,r.fonteTemporada.es)}</span>`:PROV())]);
+    const imT=window.IMOVEL&&IMOVEL.doBloco?IMOVEL.doBloco():null;
+    if(p.modo==='temporada'&&imT) rows.push([L('Diária média alta / resto do ano','Diaria promedio alta / resto del año'),`${brl(p.dA)} / ${brl(p.dB)}`,L(`a mesma do Seu cenário: imóvel de "O imóvel" (pico de janeiro ${brl(imT.pico)}, Airbnb; médias da alta e da baixa, AirROI); ocupação ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`,`la misma de Su escenario: inmueble de "El inmueble" (pico de enero ${brl(imT.pico)}, Airbnb; promedios de alta y baja, AirROI); ocupación ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`)]);
+    else if(p.modo==='temporada') rows.push([L('Diária alta / resto do ano','Diaria alta / resto del año'),`${brl(p.dA)} / ${brl(p.dB)}`,L(`ocupação ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`,`ocupación ${r.ocupAlta}% / ${r.ocupBaixa}%, ${r.mesesAlta} meses de alta`)+(r.fonteTemporada?` <span class="tag">${L(r.fonteTemporada.pt,r.fonteTemporada.es)}</span>`:PROV())]);
     if(p.modo==='anual') rows.push([L('Aluguel por mês','Alquiler por mes'),brl(p.aluguel),L(`${fmtN(r.aluguelMensalPctValor,2)}% do valor, vacância ${r.vacancia}%`,`${fmtN(r.aluguelMensalPctValor,2)}% del valor, vacancia ${r.vacancia}%`)+(r.fonteAluguel?` <span class="tag">${L(r.fonteAluguel.pt,r.fonteAluguel.es)}</span>`:PROV())]);
     if(p.modo!=='nenhum') rows.push([L('Administração / plataforma','Administración / plataforma'),p1(p.adm*100),PROV()]);
     rows.push([L('Despesas do proprietário','Gastos del propietario'),brl(p.desp)+L('/mês','/mes'),L(`${p1(r.despesasAnoPctValor)} do valor ao ano`,`${p1(r.despesasAnoPctValor)} del valor por año`)+PROV()],[L('Corretagem na venda','Comisión en la venta'),p1(r.corretagem),PROV()]);
@@ -1574,7 +1581,7 @@ function painelAuto(aba){
       <div class="seg3 auto-filtro" role="group" aria-label="${L('Referência de valorização','Referencia de valorización')}">
         <button type="button" data-f="media">${L('Média PB + Itapema','Promedio PB + Itapema')}</button><button type="button" data-f="portobelo">Porto Belo</button><button type="button" data-f="itapema">Itapema</button></div>
       <div class="tblwrap"><table class="auto-tbl"></table></div>
-      <p class="note auto-igual">${L('Igual ao seu cenário: perfil de renda, entrada (%), prazo, horizonte e opções marcadas.','Igual a su escenario: perfil de renta, anticipo (%), plazo, horizonte y opciones marcadas.')}</p>`;
+      <p class="note auto-igual">${L('Igual ao seu cenário: perfil de renda, entrada (%), prazo, horizonte, opções marcadas e as diárias do imóvel descrito em "O imóvel". Muda: valor (se você digitar outro aqui), valorização, juros e as demais taxas de mercado.','Igual a su escenario: perfil de renta, anticipo (%), plazo, horizonte, opciones marcadas y las diarias del inmueble descrito en "El inmueble". Cambia: valor (si escribe otro aquí), valorización, interés y las demás tasas de mercado.')}</p>`;
     const inp=el.querySelector('.auto-valor-in'); inp.dataset.num=''; inp.dataset.casas=0; prepararDinheiro(inp,true);
     inp.addEventListener('input',()=>{ const v=lerNum(inp.value); if(v>0){ autoValor=v; autoValorManual=true; renders[tab](); } });
     inp.addEventListener('blur',()=>{ inp.value=fmtN(vAuto()); });
@@ -1759,6 +1766,7 @@ const P0=presets(); setNum('valoriz',+(P0[1][2]*100).toFixed(1));
 setNum('pCorrecao',+CUB.v12m.toFixed(1));
 setNum('pValoriz',+(P0[2][2]*100).toFixed(1));
 setNum('hValoriz',+(P0[1][2]*100).toFixed(1));
+if(window.IMOVEL) IMOVEL.iniciar();   // 13/12/2026: bloco "O imóvel" define valor, diárias e aluguel padrão do Seu cenário
 { const p=premissas(); setNum('hValor',p.valor); setNum('hAluguel',Math.round(rendaAno1(p)/12/10)*10); }
 setNum('custos',SITE_CONFIG.itbiRegistroPct);
 CAMPOS().forEach(el=>{ if(el.type!=='checkbox') el.defaultValue=el.value; });

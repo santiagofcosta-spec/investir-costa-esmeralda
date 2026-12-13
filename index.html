@@ -1274,10 +1274,10 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
           <div class="f"><label for="vacancia" data-es="Vacancia">Vacância</label><div class="in"><input id="vacancia" type="number" step="1" value="8"><span>%</span></div></div>
         </div>
         <div id="grpTemp" class="inputs" style="gap:10px">
-          <div class="f"><label for="diariaAlta" data-es="Diaria en temporada alta">Diária na alta temporada</label><div class="in"><span>R$</span><input id="diariaAlta" type="number" step="10" value="640"></div></div>
+          <div class="f"><label for="diariaAlta" data-es="Diaria promedio en temporada alta&lt;small&gt;Promedio de dic a mar; el pico de enero es mayor&lt;/small&gt;">Diária média na alta temporada<small>Média de dez a mar; o pico de janeiro é maior</small></label><div class="in"><span>R$</span><input id="diariaAlta" type="number" step="10" value="640"></div></div>
           <div class="f"><label for="ocupAlta" data-es="Ocupación en temporada alta">Ocupação na alta</label><div class="in"><input id="ocupAlta" type="number" step="1" value="41"><span>%</span></div></div>
           <div class="f"><label for="mesesAlta" data-es="Meses de temporada alta<small>Contados desde diciembre</small>">Meses de alta<small>Contados a partir de dezembro</small></label><div class="in"><input id="mesesAlta" type="number" step="1" min="0" max="12" value="4"><span data-es="meses">meses</span></div></div>
-          <div class="f"><label for="diariaBaixa" data-es="Diaria el resto del año">Diária no resto do ano</label><div class="in"><span>R$</span><input id="diariaBaixa" type="number" step="10" value="590"></div></div>
+          <div class="f"><label for="diariaBaixa" data-es="Diaria promedio el resto del año">Diária média no resto do ano</label><div class="in"><span>R$</span><input id="diariaBaixa" type="number" step="10" value="590"></div></div>
           <div class="f"><label for="ocupBaixa" data-es="Ocupación el resto del año">Ocupação no resto do ano</label><div class="in"><input id="ocupBaixa" type="number" step="1" value="23"><span>%</span></div></div>
           <p class="note" id="tempResumo"></p>
           <p class="note" id="tempRef"></p>
@@ -1700,7 +1700,8 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
 </a>
 <script src="dados/dados.js"></script>
 <script src="dados/referencias.js?v=20261204q"></script>
-<script src="app.js?v=20261213a"></script>
+<script src="imovel-modelo.js?v=3"></script>
+<script src="app.js?v=20261213c"></script>
 <script src="v3.js?v=20261213a"></script>
 <script src="avisos.js?v=20261212a"></script>
 <script src="proposta.js?v=20261204a"></script>
@@ -1711,7 +1712,7 @@ tbody tr:hover td{background:rgba(212,175,55,.06)}
 <script src="sfc-tema.js?v=4"></script>
 <script src="tres-caminhos.js?v=4"></script>
 <script src="clean.js?v=3"></script>
-<script src="temporada-faixas.js?v=5"></script>
+<script src="temporada-faixas.js?v=7"></script>
 <script src="gavetas.js?v=7"></script>
 <script src="glossario.js?v=4"></script>
 <script src="cidade-tempo.js?v=1"></script>
