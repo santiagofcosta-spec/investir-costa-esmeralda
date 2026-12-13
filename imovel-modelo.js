@@ -85,7 +85,9 @@
   const TXT={
     estudio:['Estúdio','Estudio'],flat:['Flat','Flat'],semsuite:['Apartamento com dormitórios, sem suíte','Departamento con dormitorios, sin suite'],
     suites:['Apartamento com suítes','Departamento con suites']};
-  const PRE={estudio:{dorm:0,suites:0,area:30},flat:{dorm:1,suites:1,area:45},semsuite:{suites:0},suites:{}};
+  // padrão de cada tipo (13/12/2026): ao trocar o tipo, volta o que estava antes nesse tipo; se nunca foi usado, o padrão dele
+  const PRE={estudio:{dorm:0,suites:0,area:30},flat:{dorm:1,suites:1,area:45},semsuite:{dorm:3,suites:0,area:110},suites:{dorm:3,suites:3,area:110}};
+  const guardado={}; let tipoAtual=null;
   const n1=(v,d=1)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
   const el=id=>document.getElementById(id);
   function ler(){ return {tipo:el('imTipo').value,dorm:+el('imDorm').value,suites:+el('imSuites').value,area:parseFloat(String(el('imArea').value).replace(',','.')),dist:parseFloat(String(el('imDist').value).replace(',','.'))}; }
@@ -123,6 +125,7 @@
   function resumo(){
     const box=el('imResumo'); if(!box||typeof premissasSeu!=='function') return;
     travar();
+    tipoAtual=el('imTipo').value;   // tipo vindo de link (sem evento): fica registrado como o tipo atual
     const p=premissasSeu(), c=I.normalizar(ler()), d=I.dados(); if(!d) return;
     const temp=p.modo==='temporada', anual=p.modo==='anual';
     const bruto=Math.round(temp?rendaAno1(p):anual?p.aluguel*12*(1-p.vac):0);
@@ -165,10 +168,12 @@
     // roda antes do "input" do formulário (que redesenha a simulação): os campos já chegam recalculados
     const mudou=()=>{ aplicar(); };
     fs.addEventListener('input',mudou); fs.addEventListener('change',mudou);
-    el('imTipo').addEventListener('input',()=>{ const pr=PRE[el('imTipo').value]||{};
-      if(pr.dorm!=null) el('imDorm').value=pr.dorm; else if(el('imDorm').value==='0'){ el('imDorm').value='2'; el('imArea').value=75; }
-      if(pr.suites!=null) el('imSuites').value=pr.suites; else if(el('imTipo').value==='suites'&&+el('imSuites').value<1) el('imSuites').value=el('imDorm').value;
-      if(pr.area!=null) el('imArea').value=pr.area; });   // no próprio select: roda antes do aplicar() do fieldset
+    tipoAtual=el('imTipo').value;
+    el('imTipo').addEventListener('input',()=>{
+      if(tipoAtual) guardado[tipoAtual]={dorm:el('imDorm').value,suites:el('imSuites').value,area:el('imArea').value};
+      tipoAtual=el('imTipo').value;
+      const v=guardado[tipoAtual]||PRE[tipoAtual]||{};
+      if(v.dorm!=null) el('imDorm').value=v.dorm; if(v.suites!=null) el('imSuites').value=v.suites; if(v.area!=null) el('imArea').value=v.area; });   // no próprio select: roda antes do aplicar() do fieldset
   }
   // chamado pelo app.js antes de guardar os valores padrão dos campos (o padrão do Seu cenário passa a ser o imóvel padrão)
   I.iniciar=()=>{ montar(); aplicar(); };
