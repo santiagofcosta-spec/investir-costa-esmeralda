@@ -27,6 +27,14 @@
     const t={flat:L('flat','flat'),semsuite:L('apartamento','departamento'),suites:L('apartamento','departamento')}[c.tipo];
     return `${t}, ${c.dorm} ${L(c.dorm>1?'dormitórios':'dormitório',c.dorm>1?'dormitorios':'dormitorio')}, ${c.suites?`${c.suites} ${L(c.suites>1?'suítes':'suíte',c.suites>1?'suites':'suite')}`:L('sem suíte','sin suite')}, ${N(c.area,0)} m²`;
   }
+  // 13/12/2026 (conferência do Muse): o resumo do bloco usa a valorização do Seu cenário; aqui é a de mercado. Dizer as duas.
+  function notaSeu(c,d,v){
+    let vs=null; try{ vs=num('valoriz')/100; }catch(e){}
+    if(vs==null||v==null||Math.abs(vs-v)<0.0005) return '';
+    const r=I.calc(c,{dados:d});
+    return `<p class="note">${L(`A coluna de retorno usa a valorização do cenário de mercado (${P(v)} ao ano). No Seu cenário a valorização está em ${P(vs)} ao ano: com ela, o seu imóvel (${L(r.faixa.pt,r.faixa.es)}) dá ${P(r.renda+vs)} ao ano, o número do resumo em "O imóvel". A renda líquida é a mesma (${P(r.renda)}); muda só a valorização.`,
+      `La columna de retorno usa la valorización del escenario de mercado (${P(v)} al año). En Su escenario la valorización está en ${P(vs)} al año: con ella, su inmueble (${r.faixa.es}) da ${P(r.renda+vs)} al año, el número del resumen en "El inmueble". La renta neta es la misma (${P(r.renda)}); cambia solo la valorización.`)}</p>`;
+  }
   function render(){
     const box=document.getElementById('tempFaixas'), d=I&&I.dados(); if(!box||!d) return;
     const v=valoriz(), c=imovel(), aqui=I.faixaDe(c.dist).id;
@@ -37,7 +45,7 @@
       const nota=f.real?`${L('tabela real','tabla real')} ${L(I.REF.real.data,I.REF.real.dataEs)}: ${R$(I.REF.real.min)} ${L('a','a')} ${R$(I.REF.real.max)}/m², ${L('média','promedio')} ≈ ${R$(I.REF.real.med)}`
         :L('ilustrativo: sem tabela real nesta distância','ilustrativo: sin tabla real a esta distancia');
       const faixaRet=f.real&&v!=null&&!m2Faixa[f.id]?`<small>${L('conforme andar e final','según piso y final')}: ${P(rendaCom(I.REF.real.max)+v)} ${L('a','a')} ${P(rendaCom(I.REF.real.min)+v)}</small>`:'';
-      return `<tr${f.id===aqui?' class="sel"':''}><th scope="row">${L(f.pt,f.es)}${f.id===aqui?`<small>${L('seu imóvel','su inmueble')}</small>`:''}</th><td>${R$(r.pico)}<small>${L('pico de janeiro','pico de enero')}</small><small>${L('alta','alta')} ${R$(r.dA)} · ${L('baixa','baja')} ${R$(r.dB)}</small></td>
+      return `<tr${f.id===aqui?' class="sel"':''}><th scope="row">${L(f.pt,f.es)}${f.id===aqui?`<small>${L('seu imóvel','su inmueble')}</small>`:''}</th><td>${R$(r.pico)}<small>${L('pico de janeiro','pico de enero')}</small><small>${L('média da alta (dez–mar)','promedio de alta (dic–mar)')} ${R$(r.dA)}</small><small>${L('média do resto do ano','promedio del resto del año')} ${R$(r.dB)}</small></td>
         <td><b class="tf-liq">${R$(r.liq)}</b><small>${L('fica para o dono, por ano','queda para el dueño, por año')}</small>
           <small class="tf-conta">${L('bruto','bruto')} ${R$(r.bruto)} − ${L('administração','administración')} ${R$(r.adm)} = ${R$(r.bruto-r.adm)} − IR ${R$(r.ir)} − ${L('despesas','gastos')} ${R$(r.desp)} = ${R$(r.liq)}</small></td>
         <td><label class="tf-m2">${L('m²','m²')} <input type="number" inputmode="numeric" min="1000" step="100" data-m2="${f.id}" value="${r.m2}" aria-label="${L('Valor do m² na faixa','Valor del m² en la franja')} ${L(f.pt,f.es)}"></label><small>${L('imóvel','inmueble')} ${R$(r.valor)}</small><small class="${f.real?'tf-real':'tf-ilu'}">${nota}</small></td>
@@ -48,7 +56,7 @@
       <span class="tf-selo">${L('simulação ilustrativa','simulación ilustrativa')}</span></div>
       <p class="note">${L('Quanto mais perto do mar, maior a diária e o valor do m². Cada faixa mostra a diária, o aluguel anual que fica para o dono e o retorno total. Não é promessa de retorno.','Cuanto más cerca del mar, más alta la diaria y el valor del m². Cada franja muestra la diaria, el alquiler anual que queda para el dueño y el retorno total. No es promesa de retorno.')}</p>
       <p class="note tf-area">${L('Imóvel','Inmueble')}: <b>${descImovel(c)}</b>. ${L('Para mudar, use "O imóvel" em Ajustar os números, no Seu cenário.','Para cambiarlo, use "El inmueble" en Ajustar los números, en Su escenario.')}</p>
-      <div class="tblwrap"><table class="tf-tbl"><thead><tr><th>${L('Distância do mar','Distancia al mar')}</th><th>${L('Diárias','Diarias')}</th><th>${L('Aluguel anual líquido estimado','Alquiler anual neto estimado')}</th><th>${L('Valor do imóvel','Valor del inmueble')}</th><th>${L('Retorno total ao ano','Retorno total anual')}</th></tr></thead><tbody>${linhas}</tbody></table></div>
+      <div class="tblwrap"><table class="tf-tbl"><thead><tr><th>${L('Distância do mar','Distancia al mar')}</th><th>${L('Diária: pico e médias','Diaria: pico y promedios')}</th><th>${L('Aluguel anual líquido estimado','Alquiler anual neto estimado')}</th><th>${L('Valor do imóvel','Valor del inmueble')}</th><th>${L('Retorno total ao ano','Retorno total anual')}<small>${L('valorização do cenário de mercado','valorización del escenario de mercado')}${v==null?'':` (${P(v)})`}</small></th></tr></thead><tbody>${linhas}</tbody></table></div>${notaSeu(c,d,v)}
       <details class="info"><summary>ⓘ ${L('Fonte e premissas','Fuente y premisas')}</summary><p class="note">${L(
         `Dias na conta: ${d.meses} meses de alta (dez–mar) × ${N(I.DM,2)} dias (365 ÷ 12) = ${N(r0.diasA)} dias, com ${P(d.oA,0)} de ocupação = ${N(r0.noitesA)} noites alugadas; ${12-d.meses} meses no resto do ano = ${N(r0.diasB)} dias, com ${P(d.oB,0)} = ${N(r0.noitesB)} noites. Aluguel bruto = noites × diária de cada período. `+
         `Diária de pico: anúncios do Airbnb em Porto Belo/Perequê, 3 quartos, 10 a 17/01/2027, de ${R$(I.REF.min)} a ${R$(I.REF.max)} por noite com taxas (levantamento de ${I.REF.data}). Até 100 m fica no topo do intervalo e, a partir de 1,2 km, na base; no meio, cai aos poucos com a distância. Réveillon (28/12 a 02/01): ${R$(I.REF.revMin)} a ${R$(I.REF.revMax)} por noite, fora da conta por ser uma semana só. `+
@@ -72,6 +80,7 @@
     render();
     try{ const o=renders.sim; renders.sim=function(){ const r=o.apply(this,arguments); render(); return r; }; }catch(e){}
     const f=document.getElementById('form'); if(f) f.addEventListener('input',()=>setTimeout(render,0));
+    const pr=document.getElementById('presets'); if(pr) pr.addEventListener('click',()=>setTimeout(render,0));   // Conservador/Moderado/Otimista
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',()=>setTimeout(montar,30)); else setTimeout(montar,30);
   window.renderTempFaixas=render;

@@ -130,15 +130,20 @@
     const renda=p.valor>0?liq/p.valor:0, R$=brl;
     const desc=c.tipo==='estudio'?L('estúdio','estudio'):`${c.tipo==='flat'?'flat':L('apartamento','departamento')}, ${c.dorm} ${L(c.dorm>1?'dormitórios':'dormitório',c.dorm>1?'dormitorios':'dormitorio')}${c.suites?`, ${c.suites} ${L(c.suites>1?'suítes':'suíte',c.suites>1?'suites':'suite')}`:L(', sem suíte',', sin suite')}`;
     const m2=p.valor>0&&c.area>0?p.valor/c.area:0;
+    let vm=null, fm=''; try{ vm=FILTROS[autoFiltro].taxa(); fm=FILTROS[autoFiltro].fonte(); }catch(e){}
     const diasA=I.DM*p.mA, diasB=I.DM*(12-p.mA);
     let h=`<b>${L('Este imóvel na simulação','Este inmueble en la simulación')}</b> <span class="tf-selo">${L('SIMULAÇÃO ILUSTRATIVA','SIMULACIÓN ILUSTRATIVA')}</span><br>`+
       `${desc}, ${n1(c.area,0)} m², ${n1(c.dist,0)} m ${L('do mar','del mar')}: ${L('valor','valor')} <b>${R$(p.valor)}</b>${m2?` (${R$(m2)}/m²)`:''}.<br>`;
-    if(temp) h+=`${L('Diária na alta','Diaria en alta')} <b>${brl2(p.dA)}</b>, ${L('no resto do ano','el resto del año')} <b>${brl2(p.dB)}</b>.<br>`+
+    const rc=I.calc(ler(),{adm:p.adm,ir:p.irAl}), doBloco=rc&&Math.abs(rc.dA-p.dA)<0.01&&Math.abs(rc.dB-p.dB)<0.01;
+    if(temp) h+=`${L('Diária <b>média</b> na alta (dez–mar)','Diaria <b>promedio</b> en alta (dic–mar)')} <b>${brl2(p.dA)}</b>, ${L('diária média no resto do ano','diaria promedio el resto del año')} <b>${brl2(p.dB)}</b>.`+
+      (doBloco?` ${L(`O <b>pico de janeiro</b> deste imóvel é ${R$(rc.pico)} por noite; a média da alta fica em ${n1(p.dA/rc.pico*100,0)}% do pico, porque dezembro, fevereiro e março são mais baratos que janeiro.`,`El <b>pico de enero</b> de este inmueble es ${R$(rc.pico)} por noche; el promedio de alta queda en ${n1(p.dA/rc.pico*100,0)}% del pico, porque diciembre, febrero y marzo son más baratos que enero.`)}`:'')+'<br>'+
       L(`Alta: ${p.mA} meses × ${n1(I.DM,2)} dias = ${n1(diasA)} dias, ocupação ${n1(p.oA*100,0)}% = ${n1(diasA*p.oA)} noites. Resto do ano: ${12-p.mA} meses = ${n1(diasB)} dias, ocupação ${n1(p.oB*100,0)}% = ${n1(diasB*p.oB)} noites.`,
         `Alta: ${p.mA} meses × ${n1(I.DM,2)} días = ${n1(diasA)} días, ocupación ${n1(p.oA*100,0)}% = ${n1(diasA*p.oA)} noches. Resto del año: ${12-p.mA} meses = ${n1(diasB)} días, ocupación ${n1(p.oB*100,0)}% = ${n1(diasB*p.oB)} noches.`)+'<br>';
     if(anual) h+=L(`Aluguel ${R$(p.aluguel)}/mês, vacância ${n1(p.vac*100,0)}%.`,`Alquiler ${R$(p.aluguel)}/mes, vacancia ${n1(p.vac*100,0)}%.`)+'<br>';
     if(temp||anual) h+=`${L('1º ano','1er año')}: ${L('bruto','bruto')} ${R$(bruto)} − ${L('administração','administración')} ${R$(adm)} − IR ${R$(ir)} − ${L('despesas','gastos')} ${R$(desp)} = <b>${R$(liq)}</b> ${L('para o dono','para el dueño')}.<br>`+
-      `${L('Renda líquida','Renta neta')} <b>${pct(renda,1)}</b> + ${L('valorização','valorización')} ${pct(p.valoriz,1)} (${L('campo Valorização ao ano','campo Valorización anual')}) = ${L('retorno total','retorno total')} <b>${pct(renda+p.valoriz,1)}</b> ${L('ao ano','al año')}. ${L('Não é promessa de retorno.','No es promesa de retorno.')}`;
+      `${L('Renda líquida','Renta neta')} <b>${pct(renda,1)}</b> + ${L('valorização do Seu cenário','valorización de Su escenario')} ${pct(p.valoriz,1)} (${L('campo Valorização ao ano','campo Valorización anual')}) = ${L('retorno total','retorno total')} <b>${pct(renda+p.valoriz,1)}</b> ${L('ao ano','al año')}.`+
+      (vm!=null&&Math.abs(vm-p.valoriz)>0.0005?`<br>${L(`Com a valorização do cenário de mercado, ${pct(vm,1)} ao ano (${fm}), o mesmo imóvel dá <b>${pct(renda+vm,1)}</b>: é a valorização usada na tabela "Temporada por distância do mar". A diferença está só na valorização; a renda é a mesma.`,`Con la valorización del escenario de mercado, ${pct(vm,1)} al año (${fm}), el mismo inmueble da <b>${pct(renda+vm,1)}</b>: es la valorización usada en la tabla "Temporada por distancia al mar". La diferencia está solo en la valorización; la renta es la misma.`)}`:'')+
+      ` ${L('Não é promessa de retorno.','No es promesa de retorno.')}`;
     else h+=L(`Perfil "Apenas valorização": sem aluguel; retorno = valorização de ${pct(p.valoriz,1)} ao ano. Não é promessa de retorno.`,`Perfil "Solo valorización": sin alquiler; retorno = valorización de ${pct(p.valoriz,1)} al año. No es promesa de retorno.`);
     box.innerHTML=h;
   }
