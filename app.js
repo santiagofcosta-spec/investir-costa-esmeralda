@@ -349,7 +349,7 @@ function premissasSeu(){
     valoriz:num('valoriz')/100,anos:Math.min(35,Math.max(1,Math.round(num('anos')))),corr:num('corretagem')/100,isento:$('isento180').checked,desc:0,
     cdi:num('cdi')/100,pctCdi:num('pctCdi')/100,poup:num('poup')/100,ipca:num('ipca')/100,spread:num('spread')/100};
 }
-const DIAS_MES=30.4;
+const DIAS_MES=365/12;   // 13/12/2026: 30,42 dias, o mesmo da tabela de temporada e do bloco "O imóvel" (antes 30,4)
 const ehAlta=(mes0,n)=>n>0&&(mes0===11||mes0<n-1);
 function rendaMes(p,m){
   if(p.modo==='nenhum') return 0;
@@ -488,6 +488,7 @@ function renderSim(){
   const sets=alts.map(a=>ds(a.n,r.anual.map(x=>x[a.k]),css(a.c),a.k==='imovel'?{borderWidth:3.5}:{}));
   sets.push(ds(L('Dinheiro investido','Dinero invertido'),r.anual.map(x=>x.investido),css('--muted'),{borderDash:[5,4],borderWidth:1.5}));
   draw('chEvol',{type:'line',data:{labels:r.anual.map(x=>L('Ano ','Año ')+x.ano),datasets:sets},options:baseOpts(brlK,{animation:false})});
+  if(window.IMOVEL) IMOVEL.resumo();
   RESUMO_SIM={auto:textoResumoSim(autoP(),true),seu:textoResumoSim(premissasSeu(),false)}; pintarResumoSim();
   const perfil={nenhum:L('apenas valorização','solo valorización'),anual:L('locação anual','alquiler anual'),temporada:L('temporada','temporada')}[p.modo];
   const finTxt=r.P0>0?L(`financiado em ${p.prazo} meses`,`financiado en ${p.prazo} meses`):L('à vista','al contado');
@@ -1759,6 +1760,7 @@ const P0=presets(); setNum('valoriz',+(P0[1][2]*100).toFixed(1));
 setNum('pCorrecao',+CUB.v12m.toFixed(1));
 setNum('pValoriz',+(P0[2][2]*100).toFixed(1));
 setNum('hValoriz',+(P0[1][2]*100).toFixed(1));
+if(window.IMOVEL) IMOVEL.iniciar();   // 13/12/2026: bloco "O imóvel" define valor, diárias e aluguel padrão do Seu cenário
 { const p=premissas(); setNum('hValor',p.valor); setNum('hAluguel',Math.round(rendaAno1(p)/12/10)*10); }
 setNum('custos',SITE_CONFIG.itbiRegistroPct);
 CAMPOS().forEach(el=>{ if(el.type!=='checkbox') el.defaultValue=el.value; });
