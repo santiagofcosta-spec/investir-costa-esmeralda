@@ -173,4 +173,6 @@
   // chamado pelo app.js antes de guardar os valores padrão dos campos (o padrão do Seu cenário passa a ser o imóvel padrão)
   I.iniciar=()=>{ montar(); aplicar(); };
   I.aplicar=aplicar; I.resumo=resumo; I.travar=travar;
+  // para o cenário de mercado (app.js autoP): a conta do imóvel descrito no bloco; null se o bloco não existe ou está inválido
+  I.doBloco=()=>{ if(!el('imTipo')) return null; const c=ler(); return I.validar(c).length?null:I.calc(c); };
 })();
