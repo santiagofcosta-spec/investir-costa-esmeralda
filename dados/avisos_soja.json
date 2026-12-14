@@ -3606,28 +3606,28 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-14 17:05",
- "lido": "2026-12-14 17:05",
+ "verificado": "2026-12-14 18:05",
+ "lido": "2026-12-14 18:05",
  "resumo": {
   "dia": "2026-12-14",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 121.45,
+     "compra_max": 120.6,
      "compra_abertura": 123.85
     },
     "Disponível": {
-     "compra_max": 124.85,
+     "compra_max": 124.55,
      "compra_abertura": 126.45
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 127.35,
+     "compra_max": 126.6,
      "compra_abertura": 120.55
     },
     "Disponível": {
-     "compra_max": 123.2,
+     "compra_max": 122.95,
      "compra_abertura": 124.9
     }
    },
