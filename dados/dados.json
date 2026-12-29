@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "bcb": {
   "start": "2016-01",
   "series": {
@@ -935,7 +935,7 @@
     5.6645
    ]
   },
-  "poup_m": 0.645405,
+  "poup_m": 0.6468849999999999,
   "selicMeta": 13.75,
   "cdiAA": 13.65
  },
@@ -1436,7 +1436,7 @@
     ]
    }
   ],
-  "atualizado": "2026-12-28 20:15",
+  "atualizado": "2026-12-29 01:07",
   "fonte": "Grão Direto (graodireto.com.br)",
   "cidades": {
    "comodoro": {
@@ -1766,7 +1766,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 136.55,
@@ -2054,7 +2054,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 135.5,
@@ -2476,7 +2476,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 136.55,
@@ -2933,7 +2933,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 136.55,
@@ -3170,6 +3170,15 @@
       "atualizado": "2026-12-28 16:26"
      },
      {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 140.5,
+      "comFrete": 133.47,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 23:07"
+     },
+     {
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "preco": 120.0,
@@ -3195,6 +3204,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 92.97,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "historico": [
@@ -3421,6 +3439,13 @@
       120.0,
       120.0,
       1
+     ],
+     [
+      "2026-12-29",
+      120.0,
+      120.0,
+      120.0,
+      1
      ]
     ],
     "slug": "campo-novo-do-parecis",
@@ -3431,7 +3456,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 135.65,
@@ -3917,7 +3942,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 136.65,
@@ -4403,7 +4428,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 128.9,
@@ -4894,7 +4919,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 145.25,
@@ -5378,7 +5403,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 146.1,
@@ -6491,13 +6516,13 @@
       "atualizado": "2026-12-28 16:26"
      },
      {
-      "cidade": "Campo Verde",
+      "cidade": "Cuiabá",
       "uf": "MT",
-      "preco": 141.24,
-      "comFrete": 139.38,
+      "preco": 140.5,
+      "comFrete": 136.27,
       "entrega": null,
       "fob": true,
-      "atualizado": "2026-12-23 00:16"
+      "atualizado": "2026-12-28 23:07"
      },
      {
       "cidade": "Cuiabá",
@@ -6516,6 +6541,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 95.77,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "historico": [
@@ -6633,7 +6667,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 131.5,
@@ -7032,7 +7066,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 131.5,
@@ -7046,21 +7080,21 @@
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 124.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 123.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 129.05,
@@ -7901,90 +7935,90 @@
      {
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
-      "preco": 127.5,
-      "comFrete": 122.7,
+      "preco": 127.65,
+      "comFrete": 122.85,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Maracaju",
       "uf": "MS",
-      "preco": 126.7,
-      "comFrete": 116.58,
+      "preco": 126.85,
+      "comFrete": 116.73,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
-      "preco": 126.15,
-      "comFrete": 121.35,
+      "preco": 126.3,
+      "comFrete": 121.5,
       "entrega": "2027-04-30",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
-      "preco": 123.95,
-      "comFrete": 119.15,
+      "preco": 124.15,
+      "comFrete": 119.35,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
-      "preco": 123.0,
-      "comFrete": 118.2,
+      "preco": 123.15,
+      "comFrete": 118.35,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Maracaju",
       "uf": "MS",
-      "preco": 128.25,
-      "comFrete": 118.13,
+      "preco": 128.4,
+      "comFrete": 118.28,
       "entrega": "2027-04-30",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Maracaju",
       "uf": "MS",
-      "preco": 125.35,
-      "comFrete": 115.23,
+      "preco": 125.5,
+      "comFrete": 115.38,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Maracaju",
       "uf": "MS",
-      "preco": 121.5,
-      "comFrete": 111.38,
+      "preco": 121.65,
+      "comFrete": 111.53,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "2027-04": {
-      "preco": 128.25,
+      "preco": 128.4,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 125.35,
+      "preco": 125.5,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.35,
@@ -7994,18 +8028,18 @@
       "visto": "2026-12-11"
      },
      "2027-02": {
-      "preco": 123.0,
+      "preco": 123.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 130.0,
       "cidade": "Rio Verde de Mato Grosso",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -8060,6 +8094,13 @@
      ],
      [
       "2026-12-28",
+      130.0,
+      130.0,
+      130.0,
+      1
+     ],
+     [
+      "2026-12-29",
       130.0,
       130.0,
       130.0,
@@ -8303,21 +8344,21 @@
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 125.5,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 123.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.35,
@@ -8331,7 +8372,7 @@
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -8505,6 +8546,13 @@
      ],
      [
       "2026-12-28",
+      123.15,
+      125.31,
+      127.65,
+      4
+     ],
+     [
+      "2026-12-29",
       123.15,
       125.31,
       127.65,
@@ -9116,6 +9164,15 @@
      {
       "cidade": "Cuiabá",
       "uf": "MT",
+      "preco": 140.5,
+      "comFrete": 137.97,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 23:07"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
       "preco": 119.0,
       "comFrete": 113.17,
       "entrega": null,
@@ -9130,6 +9187,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 97.47,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "ultimas": {
@@ -9166,7 +9232,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 121.15,
@@ -9400,6 +9466,13 @@
       141.24,
       141.24,
       1
+     ],
+     [
+      "2026-12-29",
+      141.24,
+      141.24,
+      141.24,
+      1
      ]
     ],
     "slug": "campo-verde",
@@ -9476,7 +9549,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 128.2,
@@ -9657,6 +9730,13 @@
      ],
      [
       "2026-12-28",
+      110.0,
+      129.67,
+      160.0,
+      3
+     ],
+     [
+      "2026-12-29",
       110.0,
       129.67,
       160.0,
@@ -9920,28 +10000,28 @@
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 124.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 123.15,
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 160.0,
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 129.55,
@@ -10809,7 +10889,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 114.35,
@@ -11255,6 +11335,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 93.82,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "ultimas": {
@@ -11263,7 +11352,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 127.25,
@@ -11737,6 +11826,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 95.48,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "ultimas": {
@@ -11745,7 +11843,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 136.55,
@@ -12009,107 +12107,7 @@
     "nome": "Cacoal",
     "uf": "RO",
     "serie": [],
-    "ofertas": [
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.3,
-      "comFrete": 118.93,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 119.8,
-      "comFrete": 115.7,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Cerejeiras",
-      "uf": "RO",
-      "preco": 118.65,
-      "comFrete": 112.88,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 116.95,
-      "comFrete": 109.03,
-      "entrega": null,
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Cerejeiras",
-      "uf": "RO",
-      "preco": 117.0,
-      "comFrete": 108.15,
-      "entrega": null,
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.15,
-      "comFrete": 118.78,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 120.25,
-      "comFrete": 116.15,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Cerejeiras",
-      "uf": "RO",
-      "preco": 118.45,
-      "comFrete": 112.68,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Cerejeiras",
-      "uf": "RO",
-      "preco": 116.4,
-      "comFrete": 110.63,
-      "entrega": "2027-03-31",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 115.05,
-      "comFrete": 107.13,
-      "entrega": "2027-02-28",
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Cerejeiras",
-      "uf": "RO",
-      "preco": 116.5,
-      "comFrete": 107.65,
-      "entrega": "2027-04-30",
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     }
-    ],
+    "ofertas": [],
     "ultimas": {
      "2027-01": {
       "preco": 120.35,
@@ -12885,26 +12883,7 @@
     "nome": "São Francisco do Guaporé",
     "uf": "RO",
     "serie": [],
-    "ofertas": [
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.3,
-      "comFrete": 120.3,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.15,
-      "comFrete": 120.15,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     }
-    ],
+    "ofertas": [],
     "ultimas": {
      "2026-12": {
       "preco": 139.2,
@@ -13063,62 +13042,7 @@
     "nome": "São Miguel do Guaporé",
     "uf": "RO",
     "serie": [],
-    "ofertas": [
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.3,
-      "comFrete": 121.76,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 119.8,
-      "comFrete": 113.26,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 116.95,
-      "comFrete": 107.15,
-      "entrega": null,
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "São Miguel do Guaporé",
-      "uf": "RO",
-      "preco": 122.15,
-      "comFrete": 121.61,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 120.25,
-      "comFrete": 113.71,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Vilhena",
-      "uf": "RO",
-      "preco": 115.05,
-      "comFrete": 105.25,
-      "entrega": "2027-02-28",
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     }
-    ],
+    "ofertas": [],
     "ultimas": {
      "2026-12": {
       "preco": 138.15,
@@ -13578,7 +13502,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 117.7,
@@ -14236,7 +14160,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 139.05,
@@ -14675,7 +14599,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 126.85,
@@ -16387,35 +16311,35 @@
       "cidade": "São Gabriel do Oeste",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.9,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 129.0,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 125.5,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 121.65,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 129.8,
@@ -16589,6 +16513,13 @@
      ],
      [
       "2026-12-28",
+      121.65,
+      125.6,
+      128.4,
+      4
+     ],
+     [
+      "2026-12-29",
       121.65,
       125.6,
       128.4,
@@ -18164,7 +18095,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 121.0,
@@ -18667,21 +18598,21 @@
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 129.0,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 125.5,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 129.8,
@@ -18695,14 +18626,14 @@
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.9,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -18876,6 +18807,13 @@
      ],
      [
       "2026-12-28",
+      119.7,
+      126.03,
+      132.9,
+      6
+     ],
+     [
+      "2026-12-29",
       119.7,
       126.03,
       132.9,
@@ -19286,7 +19224,7 @@
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 149.3,
@@ -19300,7 +19238,7 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -19555,14 +19493,14 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.15,
       "cidade": "Nova Laranjeiras",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 138.6,
@@ -19743,6 +19681,13 @@
      ],
      [
       "2026-12-28",
+      137.15,
+      138.8,
+      140.45,
+      2
+     ],
+     [
+      "2026-12-29",
       137.15,
       138.8,
       140.45,
@@ -19978,14 +19923,14 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.45,
       "cidade": "Laranjeiras do Sul",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 138.9,
@@ -20170,6 +20115,13 @@
       139.1,
       140.75,
       2
+     ],
+     [
+      "2026-12-29",
+      137.45,
+      139.1,
+      140.75,
+      2
      ]
     ],
     "slug": "laranjeiras-do-sul",
@@ -20325,7 +20277,62 @@
       148.39
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Rio Bonito do Iguaçu",
+      "uf": "PR",
+      "preco": 140.45,
+      "comFrete": 139.91,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Rio Bonito do Iguaçu",
+      "uf": "PR",
+      "preco": 137.15,
+      "comFrete": 136.61,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Prudentópolis",
+      "uf": "PR",
+      "preco": 143.75,
+      "comFrete": 140.3,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Laranjeiras do Sul",
+      "uf": "PR",
+      "preco": 140.75,
+      "comFrete": 140.21,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Porto Barreiro",
+      "uf": "PR",
+      "preco": 140.45,
+      "comFrete": 139.91,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Nova Laranjeiras",
+      "uf": "PR",
+      "preco": 140.45,
+      "comFrete": 139.82,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 153.0,
@@ -20342,18 +20349,18 @@
       "visto": "2026-12-09"
      },
      "2027-05": {
-      "preco": 147.5,
+      "preco": 143.75,
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 140.9,
+      "preco": 137.15,
       "cidade": "Rio Bonito do Iguaçu",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 138.6,
@@ -20544,6 +20551,13 @@
       140.9,
       142.55,
       144.2,
+      2
+     ],
+     [
+      "2026-12-29",
+      137.15,
+      138.8,
+      140.45,
       2
      ]
     ],
@@ -20776,14 +20790,14 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.15,
       "cidade": "Porto Barreiro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -20968,6 +20982,13 @@
       138.8,
       140.45,
       4
+     ],
+     [
+      "2026-12-29",
+      137.15,
+      138.8,
+      140.45,
+      4
      ]
     ],
     "slug": "porto-barreiro",
@@ -21060,14 +21081,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 141.05,
@@ -21238,6 +21259,13 @@
       142.0,
       143.75,
       2
+     ],
+     [
+      "2026-12-29",
+      140.25,
+      142.0,
+      143.75,
+      2
      ]
     ],
     "slug": "prudentopolis",
@@ -21316,14 +21344,14 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.45,
       "cidade": "Renascença",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 137.3,
@@ -21494,6 +21522,13 @@
       139.1,
       140.75,
       2
+     ],
+     [
+      "2026-12-29",
+      137.45,
+      139.1,
+      140.75,
+      2
      ]
     ],
     "slug": "renascenca",
@@ -21586,14 +21621,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -21962,14 +21997,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 143.0,
@@ -21990,7 +22025,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 171.4,
@@ -22150,6 +22185,13 @@
      ],
      [
       "2026-12-28",
+      141.0,
+      142.75,
+      144.5,
+      2
+     ],
+     [
+      "2026-12-29",
       141.0,
       142.75,
       144.5,
@@ -22387,14 +22429,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
       "cidade": "Arapoti",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 138.45,
@@ -22415,7 +22457,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 171.4,
@@ -22589,6 +22631,13 @@
      ],
      [
       "2026-12-28",
+      138.65,
+      140.55,
+      142.45,
+      2
+     ],
+     [
+      "2026-12-29",
       138.65,
       140.55,
       142.45,
@@ -22796,6 +22845,15 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-28 16:26"
+     },
+     {
+      "cidade": "Cuiabá",
+      "uf": "MT",
+      "preco": 100.0,
+      "comFrete": 93.91,
+      "entrega": null,
+      "fob": true,
+      "atualizado": "2026-12-28 20:30"
      }
     ],
     "ultimas": {
@@ -22804,7 +22862,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 128.9,
@@ -23110,7 +23168,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 138.4,
@@ -23444,7 +23502,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 127.35,
@@ -24412,7 +24470,7 @@
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 128.9,
@@ -25056,7 +25114,7 @@
       "cidade": "Campo Novo do Parecis",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 139.05,
@@ -26381,7 +26439,7 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -26614,29 +26672,29 @@
      {
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
-      "preco": 141.7,
-      "comFrete": 141.16,
+      "preco": 140.85,
+      "comFrete": 140.31,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:16"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
-      "preco": 137.45,
-      "comFrete": 136.91,
+      "preco": 136.65,
+      "comFrete": 136.11,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 12:16"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
-      "preco": 136.05,
-      "comFrete": 135.51,
+      "preco": 135.2,
+      "comFrete": 134.66,
       "entrega": "2027-03-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:16"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -26655,25 +26713,25 @@
       "visto": "2026-11-24"
      },
      "2027-05": {
-      "preco": 141.7,
+      "preco": 140.85,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 137.45,
+      "preco": 136.65,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 136.05,
+      "preco": 135.2,
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -26808,6 +26866,13 @@
       136.05,
       138.4,
       141.7,
+      3
+     ],
+     [
+      "2026-12-29",
+      135.2,
+      137.57,
+      140.85,
       3
      ]
     ],
@@ -26974,58 +27039,58 @@
     ],
     "ofertas": [
      {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 141.65,
-      "comFrete": 138.17,
+      "cidade": "Nonoai",
+      "uf": "RS",
+      "preco": 139.05,
+      "comFrete": 138.51,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 11:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 141.05,
-      "comFrete": 136.84,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 11:45"
-     },
-     {
-      "cidade": "Porto Barreiro",
-      "uf": "PR",
-      "preco": 141.35,
-      "comFrete": 136.25,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 11:45"
-     },
-     {
-      "cidade": "Rio Bonito do Iguaçu",
-      "uf": "PR",
-      "preco": 141.35,
-      "comFrete": 136.06,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 11:45"
-     },
-     {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 138.35,
-      "comFrete": 134.87,
+      "cidade": "Nonoai",
+      "uf": "RS",
+      "preco": 135.45,
+      "comFrete": 134.91,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 11:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Laranjeiras do Sul",
-      "uf": "PR",
-      "preco": 141.65,
-      "comFrete": 136.06,
+      "cidade": "Nonoai",
+      "uf": "RS",
+      "preco": 134.0,
+      "comFrete": 133.46,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Sarandi",
+      "uf": "RS",
+      "preco": 140.4,
+      "comFrete": 138.91,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 11:45"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 138.83,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Boa Vista das Missões",
+      "uf": "RS",
+      "preco": 140.85,
+      "comFrete": 138.69,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -27037,11 +27102,11 @@
       "visto": "2026-11-20"
      },
      "2027-05": {
-      "preco": 141.65,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 141.8,
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 150.0,
@@ -27051,18 +27116,18 @@
       "visto": "2026-12-25"
      },
      "2027-04": {
-      "preco": 138.35,
-      "cidade": "Renascença",
-      "uf": "PR",
-      "fob": true,
-      "visto": "2026-12-28"
-     },
-     "2027-03": {
-      "preco": 137.3,
+      "preco": 135.45,
       "cidade": "Nonoai",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 134.0,
+      "cidade": "Nonoai",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -27190,6 +27255,13 @@
       137.3,
       139.25,
       141.45,
+      3
+     ],
+     [
+      "2026-12-29",
+      134.0,
+      136.17,
+      139.05,
       3
      ]
     ],
@@ -27419,7 +27491,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -27769,7 +27841,7 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -28126,21 +28198,21 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 136.25,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 134.75,
       "cidade": "Tenente Portela",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -28279,6 +28351,13 @@
      ],
      [
       "2026-12-28",
+      134.75,
+      136.85,
+      139.55,
+      3
+     ],
+     [
+      "2026-12-29",
       134.75,
       136.85,
       139.55,
@@ -28509,7 +28588,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 150.0,
@@ -28530,14 +28609,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.75,
       "cidade": "Ventania",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 138.75,
@@ -28729,6 +28808,13 @@
       139.65,
       141.55,
       2
+     ],
+     [
+      "2026-12-29",
+      137.75,
+      139.65,
+      141.55,
+      2
      ]
     ],
     "slug": "ventania",
@@ -28890,58 +28976,58 @@
     ],
     "ofertas": [
      {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 141.8,
-      "comFrete": 136.85,
+      "cidade": "Sarandi",
+      "uf": "RS",
+      "preco": 140.4,
+      "comFrete": 139.86,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 141.2,
-      "comFrete": 135.53,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Porto Barreiro",
-      "uf": "PR",
-      "preco": 141.5,
-      "comFrete": 134.94,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Rio Bonito do Iguaçu",
-      "uf": "PR",
-      "preco": 141.5,
-      "comFrete": 134.75,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 138.5,
-      "comFrete": 133.55,
+      "cidade": "Sarandi",
+      "uf": "RS",
+      "preco": 136.8,
+      "comFrete": 136.26,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Laranjeiras do Sul",
-      "uf": "PR",
+      "cidade": "Sarandi",
+      "uf": "RS",
+      "preco": 135.3,
+      "comFrete": 134.76,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "preco": 141.8,
-      "comFrete": 134.75,
+      "comFrete": 140.32,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Carazinho",
+      "uf": "RS",
+      "preco": 140.6,
+      "comFrete": 139.76,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Boa Vista das Missões",
+      "uf": "RS",
+      "preco": 140.85,
+      "comFrete": 139.72,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -28961,10 +29047,10 @@
      },
      "2027-05": {
       "preco": 141.8,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -28974,18 +29060,18 @@
       "visto": "2026-12-05"
      },
      "2027-04": {
-      "preco": 138.5,
-      "cidade": "Renascença",
-      "uf": "PR",
-      "fob": true,
-      "visto": "2026-12-28"
-     },
-     "2027-03": {
-      "preco": 138.65,
+      "preco": 136.8,
       "cidade": "Sarandi",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 135.3,
+      "cidade": "Sarandi",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -29092,6 +29178,13 @@
       138.65,
       140.58,
       142.8,
+      3
+     ],
+     [
+      "2026-12-29",
+      135.3,
+      137.5,
+      140.4,
       3
      ]
     ],
@@ -29258,58 +29351,58 @@
     ],
     "ofertas": [
      {
-      "cidade": "Renascença",
-      "uf": "PR",
+      "cidade": "Tapejara",
+      "uf": "RS",
+      "preco": 140.1,
+      "comFrete": 139.56,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tapejara",
+      "uf": "RS",
+      "preco": 136.5,
+      "comFrete": 135.96,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tapejara",
+      "uf": "RS",
+      "preco": 135.0,
+      "comFrete": 134.46,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "preco": 141.8,
-      "comFrete": 136.22,
+      "comFrete": 140.08,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 141.2,
-      "comFrete": 134.9,
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "preco": 140.9,
+      "comFrete": 139.93,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Porto Barreiro",
-      "uf": "PR",
-      "preco": 141.5,
-      "comFrete": 134.31,
+      "cidade": "Carazinho",
+      "uf": "RS",
+      "preco": 140.6,
+      "comFrete": 138.85,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 138.5,
-      "comFrete": 132.92,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 137.9,
-      "comFrete": 131.6,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Porto Barreiro",
-      "uf": "PR",
-      "preco": 138.2,
-      "comFrete": 131.01,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -29322,17 +29415,17 @@
      },
      "2027-05": {
       "preco": 141.8,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 138.5,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 136.5,
+      "cidade": "Tapejara",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 140.0,
@@ -29349,11 +29442,11 @@
       "visto": "2026-12-05"
      },
      "2027-03": {
-      "preco": 138.35,
+      "preco": 135.0,
       "cidade": "Tapejara",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -29467,6 +29560,13 @@
       138.35,
       140.28,
       142.5,
+      3
+     ],
+     [
+      "2026-12-29",
+      135.0,
+      137.2,
+      140.1,
       3
      ]
     ],
@@ -29696,21 +29796,21 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.5,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 137.3,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -29849,6 +29949,13 @@
      ],
      [
       "2026-12-28",
+      137.3,
+      139.23,
+      141.9,
+      3
+     ],
+     [
+      "2026-12-29",
       137.3,
       139.23,
       141.9,
@@ -30088,14 +30195,14 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.0,
       "cidade": "Carazinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -30109,7 +30216,7 @@
       "cidade": "Carazinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -30224,6 +30331,13 @@
       137.7,
       140.6,
       3
+     ],
+     [
+      "2026-12-29",
+      135.5,
+      137.7,
+      140.6,
+      3
      ]
     ],
     "slug": "carazinho",
@@ -30309,14 +30423,14 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 136.85,
       "cidade": "Verê",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 137.25,
@@ -30494,6 +30608,13 @@
       138.5,
       140.15,
       2
+     ],
+     [
+      "2026-12-29",
+      136.85,
+      138.5,
+      140.15,
+      2
      ]
     ],
     "slug": "vere",
@@ -30657,56 +30778,56 @@
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 141.75,
-      "comFrete": 140.93,
+      "preco": 141.9,
+      "comFrete": 141.08,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coronel Barros",
       "uf": "RS",
-      "preco": 140.85,
-      "comFrete": 139.64,
+      "preco": 141.0,
+      "comFrete": 139.79,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 141.15,
-      "comFrete": 139.41,
+      "preco": 141.3,
+      "comFrete": 139.56,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Tio Hugo",
       "uf": "RS",
-      "preco": 141.6,
-      "comFrete": 139.31,
+      "preco": 141.8,
+      "comFrete": 139.51,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Boa Vista das Missões",
       "uf": "RS",
-      "preco": 140.7,
-      "comFrete": 139.25,
+      "preco": 140.85,
+      "comFrete": 139.4,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Carazinho",
       "uf": "RS",
-      "preco": 140.4,
-      "comFrete": 138.83,
+      "preco": 140.6,
+      "comFrete": 139.03,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -30718,11 +30839,11 @@
       "visto": "2026-12-02"
      },
      "2027-05": {
-      "preco": 141.75,
+      "preco": 141.9,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -30993,7 +31114,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 141.01,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 140.39,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Boa Vista das Missões",
+      "uf": "RS",
+      "preco": 140.85,
+      "comFrete": 138.75,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Carazinho",
+      "uf": "RS",
+      "preco": 140.6,
+      "comFrete": 138.63,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "preco": 140.9,
+      "comFrete": 138.17,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Campo Novo",
+      "uf": "RS",
+      "preco": 139.95,
+      "comFrete": 138.04,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 156.25,
@@ -31003,11 +31179,11 @@
       "visto": "2026-12-03"
      },
      "2027-05": {
-      "preco": 144.25,
+      "preco": 141.9,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.95,
@@ -31278,7 +31454,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 140.62,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 139.08,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 139.22,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 138.69,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 138.67,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 139.06,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 160.35,
@@ -31288,11 +31519,11 @@
       "visto": "2026-12-02"
      },
      "2027-05": {
-      "preco": 146.0,
+      "preco": 143.6,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.75,
@@ -31642,21 +31873,21 @@
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.3,
       "cidade": "Passo Fundo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 135.8,
       "cidade": "Passo Fundo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -31795,6 +32026,13 @@
      ],
      [
       "2026-12-28",
+      135.8,
+      138.0,
+      140.9,
+      3
+     ],
+     [
+      "2026-12-29",
       135.8,
       138.0,
       140.9,
@@ -31964,40 +32202,58 @@
     ],
     "ofertas": [
      {
-      "cidade": "Renascença",
-      "uf": "PR",
+      "cidade": "São João da Urtiga",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 139.11,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São João da Urtiga",
+      "uf": "RS",
+      "preco": 136.05,
+      "comFrete": 135.51,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São João da Urtiga",
+      "uf": "RS",
+      "preco": 134.6,
+      "comFrete": 134.06,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tapejara",
+      "uf": "RS",
+      "preco": 140.1,
+      "comFrete": 139.13,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "preco": 141.8,
-      "comFrete": 136.01,
+      "comFrete": 139.1,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 141.2,
-      "comFrete": 134.69,
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "preco": 140.9,
+      "comFrete": 138.95,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 138.5,
-      "comFrete": 132.71,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
-     },
-     {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 137.9,
-      "comFrete": 131.39,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -32010,17 +32266,17 @@
      },
      "2027-05": {
       "preco": 141.8,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "cidade": "Tio Hugo",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 138.5,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 136.05,
+      "cidade": "São João da Urtiga",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 154.35,
@@ -32030,11 +32286,11 @@
       "visto": "2026-12-03"
      },
      "2027-03": {
-      "preco": 137.9,
+      "preco": 134.6,
       "cidade": "São João da Urtiga",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-11"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -32155,6 +32411,13 @@
       137.9,
       139.85,
       142.05,
+      3
+     ],
+     [
+      "2026-12-29",
+      134.6,
+      136.77,
+      139.65,
       3
      ]
     ],
@@ -32391,21 +32654,21 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.2,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 136.7,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -32516,6 +32779,13 @@
      ],
      [
       "2026-12-28",
+      136.7,
+      138.9,
+      141.8,
+      3
+     ],
+     [
+      "2026-12-29",
       136.7,
       138.9,
       141.8,
@@ -32759,7 +33029,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -33113,7 +33383,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -33456,14 +33726,14 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 136.65,
       "cidade": "Campo Novo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -33477,7 +33747,7 @@
       "cidade": "Campo Novo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -33595,6 +33865,13 @@
      ],
      [
       "2026-12-28",
+      135.2,
+      137.27,
+      139.95,
+      3
+     ],
+     [
+      "2026-12-29",
       135.2,
       137.27,
       139.95,
@@ -33762,7 +34039,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 140.61,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "preco": 140.9,
+      "comFrete": 140.36,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Carazinho",
+      "uf": "RS",
+      "preco": 140.6,
+      "comFrete": 139.39,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tapejara",
+      "uf": "RS",
+      "preco": 140.1,
+      "comFrete": 139.26,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 139.17,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 138.95,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "2027-06": {
       "preco": 148.25,
@@ -33772,11 +34104,11 @@
       "visto": "2026-11-20"
      },
      "2027-05": {
-      "preco": 144.5,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 141.9,
+      "cidade": "Cruz Alta",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -33962,7 +34294,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Rolador",
+      "uf": "RS",
+      "preco": 139.95,
+      "comFrete": 137.45,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 137.39,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 139.8,
+      "comFrete": 137.12,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 137.25,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 137.14,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 135.57,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 154.5,
@@ -33979,11 +34366,11 @@
       "visto": "2026-11-30"
      },
      "2027-05": {
-      "preco": 146.35,
+      "preco": 143.3,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.85,
@@ -34323,7 +34710,7 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.8,
@@ -34665,7 +35052,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -34693,7 +35080,7 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 151.8,
@@ -34978,56 +35365,56 @@
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 142.2,
-      "comFrete": 141.66,
+      "preco": 141.3,
+      "comFrete": 140.76,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 138.75,
-      "comFrete": 138.21,
+      "preco": 137.85,
+      "comFrete": 137.31,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 137.6,
-      "comFrete": 137.06,
+      "preco": 136.7,
+      "comFrete": 136.16,
       "entrega": "2027-03-31",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 142.8,
-      "comFrete": 141.79,
+      "preco": 141.9,
+      "comFrete": 140.89,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Tio Hugo",
       "uf": "RS",
-      "preco": 142.7,
-      "comFrete": 141.75,
+      "preco": 141.8,
+      "comFrete": 140.85,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Carazinho",
       "uf": "RS",
-      "preco": 141.5,
-      "comFrete": 140.15,
+      "preco": 140.6,
+      "comFrete": 139.25,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 14:31"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -35046,25 +35433,25 @@
       "visto": "2026-12-02"
      },
      "2027-05": {
-      "preco": 142.8,
+      "preco": 141.9,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 138.75,
+      "preco": 137.85,
       "cidade": "Ibirubá",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 137.6,
+      "preco": 136.7,
       "cidade": "Ibirubá",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 138.4,
@@ -35192,6 +35579,13 @@
       137.6,
       139.52,
       142.2,
+      3
+     ],
+     [
+      "2026-12-29",
+      136.7,
+      138.62,
+      141.3,
       3
      ]
     ],
@@ -35356,7 +35750,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 140.46,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 137.55,
+      "comFrete": 137.01,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 136.4,
+      "comFrete": 135.86,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 140.85,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 139.17,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 138.76,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 155.7,
@@ -35373,25 +35822,25 @@
       "visto": "2026-11-30"
      },
      "2027-05": {
-      "preco": 144.5,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 141.9,
+      "cidade": "Cruz Alta",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 141.2,
-      "cidade": "Renascença",
-      "uf": "PR",
-      "fob": true,
-      "visto": "2026-12-25"
-     },
-     "2027-03": {
-      "preco": 139.7,
+      "preco": 137.55,
       "cidade": "Coronel Barros",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 136.4,
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 133.9,
@@ -35505,6 +35954,13 @@
       139.7,
       141.4,
       143.4,
+      3
+     ],
+     [
+      "2026-12-29",
+      136.4,
+      138.32,
+      141.0,
       3
      ]
     ],
@@ -35673,56 +36129,56 @@
      {
       "cidade": "Tio Hugo",
       "uf": "RS",
-      "preco": 143.2,
-      "comFrete": 142.58,
+      "preco": 141.8,
+      "comFrete": 141.18,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Pantano Grande",
       "uf": "RS",
-      "preco": 145.05,
-      "comFrete": 141.74,
+      "preco": 143.6,
+      "comFrete": 140.29,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 142.75,
-      "comFrete": 141.39,
+      "preco": 141.3,
+      "comFrete": 139.94,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 143.35,
-      "comFrete": 141.03,
+      "preco": 141.9,
+      "comFrete": 139.58,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Passo Fundo",
       "uf": "RS",
-      "preco": 142.3,
-      "comFrete": 140.93,
+      "preco": 140.9,
+      "comFrete": 139.53,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Carazinho",
       "uf": "RS",
-      "preco": 142.0,
-      "comFrete": 140.61,
+      "preco": 140.6,
+      "comFrete": 139.21,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -35741,11 +36197,11 @@
       "visto": "2026-11-19"
      },
      "2027-05": {
-      "preco": 145.05,
+      "preco": 143.6,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -36023,20 +36479,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.3,
-      "comFrete": 153.79,
+      "preco": 157.6,
+      "comFrete": 154.09,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 11:45"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 138.44,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 136.9,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 134.49,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 138.2,
+      "comFrete": 133.04,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 139.1,
+      "comFrete": 132.7,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 137.6,
+      "comFrete": 131.2,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.3,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 165.0,
@@ -36060,25 +36570,25 @@
       "visto": "2026-12-25"
      },
      "2027-05": {
-      "preco": 155.15,
-      "cidade": "Rio Grande",
+      "preco": 143.6,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 151.8,
-      "cidade": "Rio Grande",
+      "preco": 139.65,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 148.4,
-      "cidade": "Rio Grande",
+      "preco": 138.2,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-11-27"
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -36291,6 +36801,13 @@
       157.3,
       157.3,
       1
+     ],
+     [
+      "2026-12-29",
+      157.6,
+      157.6,
+      157.6,
+      1
      ]
     ],
     "slug": "rio-grande",
@@ -36454,20 +36971,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.4,
-      "comFrete": 152.6,
+      "preco": 157.6,
+      "comFrete": 152.8,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 11:30"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 139.47,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 137.92,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 135.52,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 138.2,
+      "comFrete": 134.07,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 139.1,
+      "comFrete": 133.72,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 137.6,
+      "comFrete": 132.22,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.4,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -36491,25 +37062,25 @@
       "visto": "2026-12-25"
      },
      "2027-05": {
-      "preco": 155.15,
-      "cidade": "Rio Grande",
-      "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
-     },
-     "2027-04": {
-      "preco": 151.8,
-      "cidade": "Rio Grande",
-      "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
-     },
-     "2027-03": {
-      "preco": 147.15,
-      "cidade": "Pelotas",
+      "preco": 143.6,
+      "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-05"
+      "visto": "2026-12-29"
+     },
+     "2027-04": {
+      "preco": 139.65,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 138.2,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -36766,74 +37337,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.5,
-      "comFrete": 149.1,
+      "preco": 157.6,
+      "comFrete": 149.2,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel",
       "uf": "RS",
-      "preco": 143.2,
-      "comFrete": 140.65,
+      "preco": 143.3,
+      "comFrete": 140.75,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Pantano Grande",
       "uf": "RS",
-      "preco": 143.5,
-      "comFrete": 138.93,
+      "preco": 143.6,
+      "comFrete": 139.03,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel",
       "uf": "RS",
-      "preco": 138.95,
-      "comFrete": 136.4,
+      "preco": 139.1,
+      "comFrete": 136.55,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel",
       "uf": "RS",
-      "preco": 137.5,
-      "comFrete": 134.95,
+      "preco": 137.6,
+      "comFrete": 135.05,
       "entrega": "2027-03-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Pantano Grande",
       "uf": "RS",
-      "preco": 139.6,
-      "comFrete": 135.03,
+      "preco": 139.65,
+      "comFrete": 135.08,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 141.8,
-      "comFrete": 135.18,
+      "preco": 141.9,
+      "comFrete": 135.28,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:30"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.5,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 165.0,
@@ -36843,25 +37414,25 @@
       "visto": "2026-11-30"
      },
      "2027-05": {
-      "preco": 143.5,
+      "preco": 143.6,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 139.6,
+      "preco": 139.65,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 137.5,
+      "preco": 137.6,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 160.6,
@@ -37132,20 +37703,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.3,
-      "comFrete": 148.6,
+      "preco": 157.6,
+      "comFrete": 148.9,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 11:45"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 143.06,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 139.11,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 138.2,
+      "comFrete": 137.66,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 139.6,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 137.8,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 137.2,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.3,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -37169,25 +37794,25 @@
       "visto": "2026-12-25"
      },
      "2027-05": {
-      "preco": 155.15,
-      "cidade": "Rio Grande",
-      "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
-     },
-     "2027-04": {
-      "preco": 151.8,
-      "cidade": "Rio Grande",
-      "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
-     },
-     "2027-03": {
-      "preco": 140.2,
+      "preco": 143.6,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-09"
+      "visto": "2026-12-29"
+     },
+     "2027-04": {
+      "preco": 139.65,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 138.2,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -37287,6 +37912,13 @@
       140.2,
       142.27,
       145.0,
+      3
+     ],
+     [
+      "2026-12-29",
+      138.2,
+      140.48,
+      143.6,
       3
      ]
     ],
@@ -37518,7 +38150,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 165.0,
@@ -37532,21 +38164,21 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.65,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 137.6,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 160.6,
@@ -37888,7 +38520,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 165.0,
@@ -37916,21 +38548,21 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.65,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 137.6,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -38041,6 +38673,13 @@
      ],
      [
       "2026-12-28",
+      137.6,
+      140.0,
+      143.3,
+      3
+     ],
+     [
+      "2026-12-29",
       137.6,
       140.0,
       143.3,
@@ -38254,14 +38893,14 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 127.5,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 136.0,
@@ -38282,14 +38921,14 @@
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "disp": {
       "preco": 131.5,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -38633,42 +39272,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -38998,21 +39637,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -39026,14 +39665,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -39355,21 +39994,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 135.9,
@@ -39761,21 +40400,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [],
@@ -40016,42 +40655,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -40204,6 +40843,13 @@
      ],
      [
       "2026-12-28",
+      125.8,
+      130.15,
+      135.0,
+      4
+     ],
+     [
+      "2026-12-29",
       125.8,
       130.15,
       135.0,
@@ -40447,21 +41093,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -40475,14 +41121,14 @@
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -40639,6 +41285,13 @@
       133.6,
       138.6,
       3
+     ],
+     [
+      "2026-12-29",
+      130.8,
+      133.6,
+      138.6,
+      3
      ]
     ],
     "slug": "uberlandia",
@@ -40790,21 +41443,58 @@
       141.28
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Barreiras",
+      "uf": "BA",
+      "preco": 131.5,
+      "comFrete": 127.99,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Barreiras",
+      "uf": "BA",
+      "preco": 129.0,
+      "comFrete": 125.49,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Barreiras",
+      "uf": "BA",
+      "preco": 128.75,
+      "comFrete": 125.24,
+      "entrega": "2027-04-30",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Barreiras",
+      "uf": "BA",
+      "preco": 127.5,
+      "comFrete": 123.99,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "2027-02": {
-      "preco": 131.0,
+      "preco": 129.0,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-18"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 132.0,
+      "preco": 127.5,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-18"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 136.0,
@@ -40835,18 +41525,18 @@
       "visto": "2026-11-24"
      },
      "2027-04": {
-      "preco": 132.0,
+      "preco": 128.75,
       "cidade": "Barreiras",
       "uf": "BA",
       "fob": false,
-      "visto": "2026-12-18"
+      "visto": "2026-12-29"
      },
      "disp": {
-      "preco": 142.0,
-      "cidade": "Luís Eduardo Magalhães",
+      "preco": 131.5,
+      "cidade": "Barreiras",
       "uf": "BA",
-      "fob": true,
-      "visto": "2026-12-25"
+      "fob": false,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -40925,6 +41615,13 @@
       131.0,
       132.75,
       136.0,
+      4
+     ],
+     [
+      "2026-12-29",
+      127.5,
+      129.19,
+      131.5,
       4
      ]
     ],
@@ -41173,42 +41870,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -41404,29 +42101,29 @@
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.4,
-      "comFrete": 132.19,
+      "preco": 138.6,
+      "comFrete": 132.39,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 134.8,
-      "comFrete": 126.1,
+      "preco": 135.0,
+      "comFrete": 126.3,
       "entrega": "2027-06-30",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 131.2,
-      "comFrete": 124.99,
+      "preco": 131.4,
+      "comFrete": 125.19,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Frutal",
@@ -41435,7 +42132,7 @@
       "comFrete": 124.8,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Frutal",
@@ -41444,25 +42141,25 @@
       "comFrete": 124.6,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 130.6,
-      "comFrete": 124.39,
+      "preco": 130.8,
+      "comFrete": 124.59,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 131.8,
-      "comFrete": 123.1,
+      "preco": 132.0,
+      "comFrete": 123.3,
       "entrega": "2027-05-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:15"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -41471,7 +42168,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -41481,32 +42178,32 @@
       "visto": "2026-12-22"
      },
      "2027-03": {
-      "preco": 131.2,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 130.6,
+      "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 134.8,
+      "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 131.8,
+      "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -41874,7 +42571,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -41888,28 +42585,28 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -42379,61 +43076,61 @@
       "comFrete": 129.21,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 15:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 143.2,
-      "comFrete": 142.66,
-      "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 15:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 140.45,
-      "comFrete": 139.91,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 15:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.85,
-      "comFrete": 139.31,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 15:15"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 139.3,
-      "comFrete": 135.22,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 15:15"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 138.4,
-      "comFrete": 134.32,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 15:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Wenceslau Braz",
       "uf": "PR",
-      "preco": 143.05,
-      "comFrete": 135.93,
+      "preco": 141.85,
+      "comFrete": 134.73,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Santa Mariana",
+      "uf": "PR",
+      "preco": 140.25,
+      "comFrete": 133.45,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 123.39,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Wenceslau Braz",
+      "uf": "PR",
+      "preco": 138.05,
+      "comFrete": 130.93,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Santa Mariana",
+      "uf": "PR",
+      "preco": 136.95,
+      "comFrete": 130.15,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 123.19,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -42442,7 +43139,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 143.2,
@@ -42452,32 +43149,32 @@
       "visto": "2026-12-28"
      },
      "2027-05": {
-      "preco": 143.05,
+      "preco": 141.85,
       "cidade": "Wenceslau Braz",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 132.8,
+      "preco": 129.4,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 139.85,
-      "cidade": "Jaboticabal",
-      "uf": "SP",
+      "preco": 138.05,
+      "cidade": "Wenceslau Braz",
+      "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 133.4,
+      "preco": 129.6,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -42654,6 +43351,42 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-26 10:11"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 135.0,
+      "comFrete": 125.04,
+      "entrega": "2027-06-30",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 132.0,
+      "comFrete": 122.04,
+      "entrega": "2027-05-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 127.8,
+      "comFrete": 117.84,
+      "entrega": "2027-04-30",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 125.8,
+      "comFrete": 115.84,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -42662,21 +43395,21 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 131.6,
+      "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 129.6,
+      "preco": 125.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.2,
@@ -42686,18 +43419,18 @@
       "visto": "2026-12-12"
      },
      "2027-05": {
-      "preco": 133.2,
+      "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 137.0,
+      "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -42988,21 +43721,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -43016,14 +43749,14 @@
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -43176,6 +43909,13 @@
      ],
      [
       "2026-12-28",
+      129.4,
+      129.5,
+      129.6,
+      2
+     ],
+     [
+      "2026-12-29",
       129.4,
       129.5,
       129.6,
@@ -43406,7 +44146,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 150.0,
@@ -43420,7 +44160,7 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 142.7,
@@ -43671,74 +44411,83 @@
     ],
     "ofertas": [
      {
-      "cidade": "Jaboticabal",
+      "cidade": "Avaré",
       "uf": "SP",
-      "preco": 142.75,
-      "comFrete": 139.51,
-      "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:45"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 140.05,
-      "comFrete": 136.81,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:45"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.4,
-      "comFrete": 136.16,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:45"
+      "preco": 160.0,
+      "comFrete": 154.66,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 14:13"
      },
      {
       "cidade": "Wenceslau Braz",
       "uf": "PR",
-      "preco": 142.6,
-      "comFrete": 138.15,
+      "preco": 141.85,
+      "comFrete": 137.4,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Arapoti",
       "uf": "PR",
-      "preco": 143.2,
-      "comFrete": 138.1,
+      "preco": 142.45,
+      "comFrete": 137.35,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Castro",
       "uf": "PR",
-      "preco": 145.25,
-      "comFrete": 138.44,
+      "preco": 144.5,
+      "comFrete": 137.69,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:45"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Santa Mariana",
+      "uf": "PR",
+      "preco": 140.25,
+      "comFrete": 135.75,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ventania",
+      "uf": "PR",
+      "preco": 141.55,
+      "comFrete": 135.42,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Curiúva",
+      "uf": "PR",
+      "preco": 141.2,
+      "comFrete": 135.03,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 158.0,
-      "cidade": "Ipaussu",
+      "preco": 160.0,
+      "cidade": "Avaré",
       "uf": "SP",
-      "fob": true,
-      "visto": "2026-12-18"
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 145.25,
+      "preco": 144.5,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.4,
@@ -44016,7 +44765,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 142.75,
@@ -44037,14 +44786,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.05,
       "cidade": "Wenceslau Braz",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 141.5,
@@ -44222,6 +44971,13 @@
       139.95,
       141.85,
       2
+     ],
+     [
+      "2026-12-29",
+      138.05,
+      139.95,
+      141.85,
+      2
      ]
     ],
     "slug": "wenceslau-braz",
@@ -44387,40 +45143,58 @@
     ],
     "ofertas": [
      {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 141.8,
-      "comFrete": 136.59,
+      "cidade": "São Martinho",
+      "uf": "RS",
+      "preco": 139.7,
+      "comFrete": 139.16,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 141.2,
-      "comFrete": 135.21,
+      "cidade": "São Martinho",
+      "uf": "RS",
+      "preco": 136.4,
+      "comFrete": 135.86,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Martinho",
+      "uf": "RS",
+      "preco": 134.9,
+      "comFrete": 134.36,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Campo Novo",
+      "uf": "RS",
+      "preco": 139.95,
+      "comFrete": 139.41,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Renascença",
-      "uf": "PR",
-      "preco": 138.5,
-      "comFrete": 133.29,
-      "entrega": "2027-04-30",
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 139.26,
+      "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Verê",
-      "uf": "PR",
-      "preco": 137.9,
-      "comFrete": 131.91,
-      "entrega": "2027-04-30",
+      "cidade": "Boa Vista das Missões",
+      "uf": "RS",
+      "preco": 140.85,
+      "comFrete": 139.01,
+      "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 12:00"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -44439,25 +45213,25 @@
       "visto": "2026-11-18"
      },
      "2027-05": {
-      "preco": 141.8,
-      "cidade": "Renascença",
-      "uf": "PR",
+      "preco": 141.9,
+      "cidade": "Cruz Alta",
+      "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 138.5,
-      "cidade": "Renascença",
-      "uf": "PR",
-      "fob": true,
-      "visto": "2026-12-28"
-     },
-     "2027-03": {
-      "preco": 138.05,
+      "preco": 136.4,
       "cidade": "São Martinho",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 134.9,
+      "cidade": "São Martinho",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 170.0,
@@ -44571,6 +45345,13 @@
       138.05,
       140.23,
       142.75,
+      3
+     ],
+     [
+      "2026-12-29",
+      134.9,
+      137.0,
+      139.7,
       3
      ]
     ],
@@ -44811,7 +45592,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -45071,7 +45852,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 140.25,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 139.75,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 139.17,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 138.65,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 138.21,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 137.82,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 157.35,
@@ -45088,11 +45924,11 @@
       "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 146.0,
+      "preco": 143.6,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 142.2,
@@ -45363,7 +46199,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 139.8,
+      "comFrete": 138.7,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 138.57,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Rolador",
+      "uf": "RS",
+      "preco": 139.95,
+      "comFrete": 137.74,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 137.68,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 137.54,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 136.65,
+      "comFrete": 135.55,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 156.25,
@@ -45380,18 +46271,18 @@
       "visto": "2026-12-01"
      },
      "2027-05": {
-      "preco": 145.6,
+      "preco": 143.3,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-11"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 140.2,
+      "preco": 136.65,
       "cidade": "Bossoroca",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-11"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 138.85,
@@ -45641,56 +46532,56 @@
      {
       "cidade": "Rolador",
       "uf": "RS",
-      "preco": 139.85,
-      "comFrete": 139.31,
+      "preco": 139.95,
+      "comFrete": 139.41,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coronel Barros",
       "uf": "RS",
-      "preco": 140.85,
-      "comFrete": 139.21,
+      "preco": 141.0,
+      "comFrete": 139.36,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 141.75,
-      "comFrete": 139.07,
+      "preco": 141.9,
+      "comFrete": 139.22,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Bossoroca",
       "uf": "RS",
-      "preco": 139.65,
-      "comFrete": 138.95,
+      "preco": 139.8,
+      "comFrete": 139.1,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 141.15,
-      "comFrete": 137.39,
+      "preco": 141.3,
+      "comFrete": 137.54,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São Gabriel",
       "uf": "RS",
-      "preco": 143.15,
-      "comFrete": 137.86,
+      "preco": 143.3,
+      "comFrete": 138.01,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:30"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -45709,11 +46600,11 @@
       "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 143.15,
+      "preco": 143.3,
       "cidade": "São Gabriel",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 140.2,
@@ -45973,7 +46864,62 @@
       158.4
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 139.8,
+      "comFrete": 139.26,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 136.65,
+      "comFrete": 136.11,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Bossoroca",
+      "uf": "RS",
+      "preco": 135.2,
+      "comFrete": 134.66,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Rolador",
+      "uf": "RS",
+      "preco": 139.95,
+      "comFrete": 138.78,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coronel Barros",
+      "uf": "RS",
+      "preco": 141.0,
+      "comFrete": 138.71,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Cruz Alta",
+      "uf": "RS",
+      "preco": 141.9,
+      "comFrete": 138.54,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 155.7,
@@ -45990,25 +46936,25 @@
       "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 144.25,
+      "preco": 141.9,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 140.2,
+      "preco": 136.65,
       "cidade": "Bossoroca",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 138.5,
+      "preco": 135.2,
       "cidade": "Bossoroca",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-10"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -46122,6 +47068,13 @@
       138.5,
       140.3,
       142.2,
+      3
+     ],
+     [
+      "2026-12-29",
+      135.2,
+      137.22,
+      139.8,
       3
      ]
     ],
@@ -46286,56 +47239,56 @@
      {
       "cidade": "Rolador",
       "uf": "RS",
-      "preco": 141.4,
-      "comFrete": 140.86,
+      "preco": 139.95,
+      "comFrete": 139.41,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Rolador",
       "uf": "RS",
-      "preco": 137.2,
-      "comFrete": 136.66,
+      "preco": 135.75,
+      "comFrete": 135.21,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Rolador",
       "uf": "RS",
-      "preco": 135.7,
-      "comFrete": 135.16,
+      "preco": 134.3,
+      "comFrete": 133.76,
       "entrega": "2027-03-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coronel Barros",
       "uf": "RS",
-      "preco": 142.45,
-      "comFrete": 140.79,
+      "preco": 141.0,
+      "comFrete": 139.34,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Cruz Alta",
       "uf": "RS",
-      "preco": 143.35,
-      "comFrete": 140.65,
+      "preco": 141.9,
+      "comFrete": 139.2,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Bossoroca",
       "uf": "RS",
-      "preco": 141.25,
-      "comFrete": 140.08,
+      "preco": 139.8,
+      "comFrete": 138.63,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 15:46"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -46354,25 +47307,25 @@
       "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 143.35,
+      "preco": 141.9,
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 137.2,
+      "preco": 135.75,
       "cidade": "Rolador",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 135.7,
+      "preco": 134.3,
       "cidade": "Rolador",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -46500,6 +47453,13 @@
       135.7,
       138.1,
       141.4,
+      3
+     ],
+     [
+      "2026-12-29",
+      134.3,
+      136.67,
+      139.95,
       3
      ]
     ],
@@ -46664,56 +47624,56 @@
      {
       "cidade": "Tapejara",
       "uf": "RS",
-      "preco": 140.0,
-      "comFrete": 139.34,
+      "preco": 140.1,
+      "comFrete": 139.44,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Tio Hugo",
       "uf": "RS",
-      "preco": 141.65,
-      "comFrete": 139.26,
+      "preco": 141.8,
+      "comFrete": 139.41,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Passo Fundo",
       "uf": "RS",
-      "preco": 140.75,
-      "comFrete": 139.11,
+      "preco": 140.9,
+      "comFrete": 139.26,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "São João da Urtiga",
       "uf": "RS",
-      "preco": 139.55,
-      "comFrete": 139.01,
+      "preco": 139.65,
+      "comFrete": 139.11,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Carazinho",
       "uf": "RS",
-      "preco": 140.45,
-      "comFrete": 138.03,
+      "preco": 140.6,
+      "comFrete": 138.18,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ibirubá",
       "uf": "RS",
-      "preco": 141.2,
-      "comFrete": 137.87,
+      "preco": 141.3,
+      "comFrete": 137.97,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -46732,11 +47692,11 @@
       "visto": "2026-12-05"
      },
      "2027-05": {
-      "preco": 141.65,
+      "preco": 141.8,
       "cidade": "Tio Hugo",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -47016,11 +47976,11 @@
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.0,
-      "comFrete": 129.51,
+      "preco": 138.6,
+      "comFrete": 130.11,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Sete Lagoas",
@@ -47039,60 +47999,60 @@
       "entrega": null,
       "fob": false,
       "atualizado": "2026-12-26 10:11"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 138.85,
-      "comFrete": 135.53,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 13:15"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 137.9,
-      "comFrete": 134.58,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 13:15"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 134.4,
-      "comFrete": 128.19,
+      "preco": 135.0,
+      "comFrete": 128.79,
       "entrega": "2027-06-30",
       "fob": false,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 131.4,
-      "comFrete": 125.19,
+      "preco": 132.0,
+      "comFrete": 125.79,
       "entrega": "2027-05-31",
       "fob": false,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 131.4,
+      "comFrete": 122.91,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
       "uf": "MG",
       "preco": 130.8,
       "comFrete": 122.31,
-      "entrega": "2027-03-31",
-      "fob": false,
-      "atualizado": "2026-12-28 13:15"
-     },
-     {
-      "cidade": "Uberlândia",
-      "uf": "MG",
-      "preco": 130.4,
-      "comFrete": 121.91,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 127.8,
+      "comFrete": 121.59,
+      "entrega": "2027-04-30",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 120.83,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -47101,42 +48061,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 137.9,
-      "cidade": "Uberaba",
+      "preco": 127.8,
+      "cidade": "Coromandel",
       "uf": "MG",
-      "fob": true,
-      "visto": "2026-12-28"
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-03": {
+      "preco": 131.4,
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
+     },
+     "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
-     },
-     "2027-02": {
-      "preco": 130.4,
-      "cidade": "Uberlândia",
-      "uf": "MG",
-      "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 138.85,
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "fob": true,
-      "visto": "2026-12-28"
-     },
-     "2027-06": {
-      "preco": 134.4,
+      "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
+     },
+     "2027-06": {
+      "preco": 135.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -47491,7 +48451,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 142.75,
@@ -47505,14 +48465,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 136.95,
       "cidade": "Santa Mariana",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 135.55,
@@ -47697,6 +48657,13 @@
       138.6,
       140.25,
       2
+     ],
+     [
+      "2026-12-29",
+      136.95,
+      138.6,
+      140.25,
+      2
      ]
     ],
     "slug": "santa-mariana",
@@ -47860,7 +48827,26 @@
       145.8
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 119.08,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 118.88,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
       "preco": 153.0,
@@ -47870,18 +48856,18 @@
       "visto": "2026-12-25"
      },
      "2027-02": {
-      "preco": 132.8,
+      "preco": 129.4,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-03": {
-      "preco": 133.4,
+      "preco": 129.6,
       "cidade": "Frutal",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -48124,7 +49110,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 148.5,
@@ -48145,14 +49131,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.45,
       "cidade": "Curiúva",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 137.25,
@@ -48305,6 +49291,13 @@
      ],
      [
       "2026-12-28",
+      137.45,
+      139.32,
+      141.2,
+      2
+     ],
+     [
+      "2026-12-29",
       137.45,
       139.32,
       141.2,
@@ -48648,28 +49641,28 @@
       "cidade": "Rio Verde de Mato Grosso",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.9,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 129.0,
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 125.5,
       "cidade": "Maracaju",
       "uf": "MS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 128.45,
@@ -50318,49 +51311,67 @@
       "atualizado": "2026-12-26 09:45"
      },
      {
-      "cidade": "Uberaba",
+      "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.9,
-      "comFrete": 137.52,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 11:30"
+      "preco": 138.6,
+      "comFrete": 132.23,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Uberaba",
+      "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 137.95,
-      "comFrete": 136.57,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 11:30"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 142.1,
-      "comFrete": 137.7,
+      "preco": 135.0,
+      "comFrete": 127.2,
       "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 11:30"
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 140.05,
-      "comFrete": 135.65,
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 131.4,
+      "comFrete": 125.03,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 130.8,
+      "comFrete": 124.43,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 132.0,
+      "comFrete": 124.2,
       "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 11:30"
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.4,
-      "comFrete": 135.0,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 11:30"
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 122.4,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 122.2,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -50369,7 +51380,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.4,
@@ -50379,32 +51390,32 @@
       "visto": "2026-12-28"
      },
      "2027-03": {
-      "preco": 135.0,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 134.2,
+      "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 142.1,
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 135.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 140.05,
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 132.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -50634,7 +51645,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2026-12": {
       "preco": 139.05,
@@ -51256,7 +52267,7 @@
       "cidade": "Campo Verde",
       "uf": "MT",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 131.5,
@@ -51418,42 +52429,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -51731,42 +52742,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -51830,7 +52841,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -51936,7 +52947,7 @@
       "cidade": "Caxias",
       "uf": "MA",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 140.7,
@@ -52405,35 +53416,35 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-01": {
       "preco": 98.85,
@@ -52447,7 +53458,7 @@
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -52633,6 +53644,69 @@
       "entrega": null,
       "fob": true,
       "atualizado": "2026-12-26 09:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 138.6,
+      "comFrete": 133.8,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 135.0,
+      "comFrete": 127.23,
+      "entrega": "2027-06-30",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 131.4,
+      "comFrete": 126.6,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 130.8,
+      "comFrete": 126.0,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 132.0,
+      "comFrete": 124.23,
+      "entrega": "2027-05-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 123.39,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 123.19,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -52641,7 +53715,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -52651,32 +53725,32 @@
       "visto": "2026-12-22"
      },
      "2027-03": {
-      "preco": 135.0,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 134.2,
+      "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 137.0,
+      "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 133.2,
+      "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -52920,7 +53994,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 141.65,
@@ -52934,7 +54008,7 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 138.65,
@@ -53252,7 +54326,7 @@
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 160.6,
@@ -53280,14 +54354,14 @@
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.65,
       "cidade": "Pantano Grande",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -53464,20 +54538,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.2,
-      "comFrete": 152.4,
+      "preco": 157.6,
+      "comFrete": 152.8,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 11:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 139.39,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 143.3,
+      "comFrete": 137.85,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 135.44,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 138.2,
+      "comFrete": 133.99,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 139.1,
+      "comFrete": 133.65,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "São Gabriel",
+      "uf": "RS",
+      "preco": 137.6,
+      "comFrete": 132.15,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.2,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 160.6,
@@ -53501,18 +54629,25 @@
       "visto": "2026-11-30"
      },
      "2027-05": {
-      "preco": 155.15,
-      "cidade": "Rio Grande",
+      "preco": 143.6,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 151.8,
-      "cidade": "Rio Grande",
+      "preco": 139.65,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 138.2,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -53549,20 +54684,74 @@
      {
       "cidade": "Rio Grande",
       "uf": "RS",
-      "preco": 157.2,
-      "comFrete": 148.5,
+      "preco": 157.6,
+      "comFrete": 148.9,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 11:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 143.6,
+      "comFrete": 139.84,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 139.65,
+      "comFrete": 135.89,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Tio Hugo",
+      "uf": "RS",
+      "preco": 141.8,
+      "comFrete": 135.9,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "preco": 138.2,
+      "comFrete": 134.44,
+      "entrega": "2027-03-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ibirubá",
+      "uf": "RS",
+      "preco": 141.3,
+      "comFrete": 134.57,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Passo Fundo",
+      "uf": "RS",
+      "preco": 140.9,
+      "comFrete": 134.24,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 157.2,
+      "preco": 157.6,
       "cidade": "Rio Grande",
       "uf": "RS",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-07": {
       "preco": 160.6,
@@ -53586,18 +54775,25 @@
       "visto": "2026-11-30"
      },
      "2027-05": {
-      "preco": 155.15,
-      "cidade": "Rio Grande",
+      "preco": 143.6,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 151.8,
-      "cidade": "Rio Grande",
+      "preco": 139.65,
+      "cidade": "Pantano Grande",
       "uf": "RS",
-      "fob": false,
-      "visto": "2026-12-25"
+      "fob": true,
+      "visto": "2026-12-29"
+     },
+     "2027-03": {
+      "preco": 138.2,
+      "cidade": "Pantano Grande",
+      "uf": "RS",
+      "fob": true,
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -53927,44 +55123,7 @@
     "nome": "Novo Progresso",
     "uf": "PA",
     "serie": [],
-    "ofertas": [
-     {
-      "cidade": "Matupá",
-      "uf": "MT",
-      "preco": 128.85,
-      "comFrete": 121.83,
-      "entrega": null,
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Matupá",
-      "uf": "MT",
-      "preco": 129.8,
-      "comFrete": 119.26,
-      "entrega": null,
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Matupá",
-      "uf": "MT",
-      "preco": 124.7,
-      "comFrete": 117.68,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-24 09:45"
-     },
-     {
-      "cidade": "Matupá",
-      "uf": "MT",
-      "preco": 122.35,
-      "comFrete": 111.81,
-      "entrega": "2027-04-30",
-      "fob": false,
-      "atualizado": "2026-12-24 09:45"
-     }
-    ],
+    "ofertas": [],
     "ultimas": {
      "disp": {
       "preco": 129.8,
@@ -54221,7 +55380,7 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 144.0,
@@ -54235,14 +55394,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -54333,7 +55492,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 135.9,
@@ -54354,14 +55513,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 137.95,
@@ -54455,7 +55614,7 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 135.0,
@@ -54528,7 +55687,7 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 135.0,
@@ -54786,7 +55945,7 @@
       "cidade": "Cruz Alta",
       "uf": "RS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.2,
@@ -54830,7 +55989,7 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 135.0,
@@ -54937,35 +56096,35 @@
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 130.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 128.25,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 128.75,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 127.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -55233,29 +56392,29 @@
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.4,
-      "comFrete": 134.82,
+      "preco": 138.6,
+      "comFrete": 135.02,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 134.8,
-      "comFrete": 128.59,
+      "preco": 135.0,
+      "comFrete": 128.79,
       "entrega": "2027-06-30",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 131.2,
-      "comFrete": 127.62,
+      "preco": 131.4,
+      "comFrete": 127.82,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
@@ -55264,16 +56423,16 @@
       "comFrete": 127.22,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Coromandel",
       "uf": "MG",
-      "preco": 131.8,
-      "comFrete": 125.59,
+      "preco": 132.0,
+      "comFrete": 125.79,
       "entrega": "2027-05-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Frutal",
@@ -55282,7 +56441,7 @@
       "comFrete": 121.98,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Frutal",
@@ -55291,7 +56450,7 @@
       "comFrete": 121.78,
       "entrega": "2027-02-28",
       "fob": false,
-      "atualizado": "2026-12-28 17:00"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -55300,7 +56459,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 131.6,
@@ -55310,32 +56469,32 @@
       "visto": "2026-12-25"
      },
      "2027-03": {
-      "preco": 131.2,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 131.8,
+      "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 134.8,
+      "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -55380,6 +56539,13 @@
       155.0,
       155.0,
       1
+     ],
+     [
+      "2026-12-29",
+      155.0,
+      155.0,
+      155.0,
+      1
      ]
     ],
     "slug": "araguari",
@@ -55391,67 +56557,76 @@
     "serie": [],
     "ofertas": [
      {
-      "cidade": "Jaboticabal",
+      "cidade": "Avaré",
       "uf": "SP",
-      "preco": 142.7,
-      "comFrete": 136.73,
-      "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 13:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 140.0,
-      "comFrete": 134.03,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 13:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.35,
-      "comFrete": 133.38,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 13:15"
+      "preco": 160.0,
+      "comFrete": 151.3,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 14:13"
      },
      {
       "cidade": "Santa Mariana",
       "uf": "PR",
-      "preco": 141.0,
-      "comFrete": 137.87,
+      "preco": 140.25,
+      "comFrete": 137.12,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Wenceslau Braz",
       "uf": "PR",
-      "preco": 142.55,
-      "comFrete": 137.67,
+      "preco": 141.85,
+      "comFrete": 136.97,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Arapoti",
       "uf": "PR",
-      "preco": 143.15,
-      "comFrete": 137.62,
+      "preco": 142.45,
+      "comFrete": 136.92,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 13:15"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Castro",
+      "uf": "PR",
+      "preco": 144.5,
+      "comFrete": 137.37,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Curiúva",
+      "uf": "PR",
+      "preco": 141.2,
+      "comFrete": 136.0,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ventania",
+      "uf": "PR",
+      "preco": 141.55,
+      "comFrete": 135.81,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 153.0,
-      "cidade": "Maringá",
-      "uf": "PR",
+      "preco": 160.0,
+      "cidade": "Avaré",
+      "uf": "SP",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 142.7,
@@ -55461,11 +56636,11 @@
       "visto": "2026-12-28"
      },
      "2027-05": {
-      "preco": 143.15,
-      "cidade": "Arapoti",
+      "preco": 144.5,
+      "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.35,
@@ -55758,7 +56933,7 @@
       "cidade": "Amambaí",
       "uf": "MS",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 149.3,
@@ -55772,7 +56947,7 @@
       "cidade": "Prudentópolis",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.75,
@@ -55949,35 +57124,35 @@
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 130.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 128.25,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 128.75,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 127.0,
       "cidade": "Belém",
       "uf": "PA",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -56046,6 +57221,13 @@
      ],
      [
       "2026-12-28",
+      127.0,
+      128.9,
+      130.5,
+      5
+     ],
+     [
+      "2026-12-29",
       127.0,
       128.9,
       130.5,
@@ -56408,7 +57590,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 135.9,
@@ -56429,14 +57611,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 137.95,
@@ -56492,6 +57674,15 @@
     "serie": [],
     "ofertas": [
      {
+      "cidade": "Avaré",
+      "uf": "SP",
+      "preco": 160.0,
+      "comFrete": 150.95,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 14:13"
+     },
+     {
       "cidade": "Araguari",
       "uf": "MG",
       "preco": 155.0,
@@ -56501,72 +57692,90 @@
       "atualizado": "2026-12-26 09:45"
      },
      {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 142.65,
-      "comFrete": 141.11,
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 138.6,
+      "comFrete": 129.9,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 124.8,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 124.6,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 135.0,
+      "comFrete": 125.5,
       "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:15"
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.95,
-      "comFrete": 138.41,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:15"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.3,
-      "comFrete": 137.76,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:15"
-     },
-     {
-      "cidade": "Uberaba",
+      "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.8,
-      "comFrete": 136.34,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:15"
+      "preco": 131.4,
+      "comFrete": 122.7,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      },
      {
-      "cidade": "Uberaba",
+      "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 137.9,
-      "comFrete": 135.44,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:15"
+      "preco": 130.8,
+      "comFrete": 122.1,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "preco": 132.0,
+      "comFrete": 122.5,
+      "entrega": "2027-05-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 155.0,
-      "cidade": "Araguari",
-      "uf": "MG",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 160.0,
+      "cidade": "Avaré",
+      "uf": "SP",
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-06": {
-      "preco": 142.65,
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 135.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 139.95,
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 132.0,
+      "cidade": "Coromandel",
+      "uf": "MG",
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 139.3,
@@ -56576,18 +57785,18 @@
       "visto": "2026-12-28"
      },
      "2027-03": {
-      "preco": 135.0,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 134.2,
+      "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -56779,28 +57988,28 @@
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -56857,7 +58066,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 135.9,
@@ -56949,7 +58158,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 135.9,
@@ -57050,7 +58259,7 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -57244,14 +58453,14 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 144.5,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -57346,14 +58555,14 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -57390,20 +58599,20 @@
      {
       "cidade": "Castro",
       "uf": "PR",
-      "preco": 144.0,
-      "comFrete": 137.32,
+      "preco": 144.5,
+      "comFrete": 137.82,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 10:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Castro",
       "uf": "PR",
-      "preco": 140.75,
-      "comFrete": 134.07,
+      "preco": 141.0,
+      "comFrete": 134.32,
       "entrega": "2027-04-30",
       "fob": true,
-      "atualizado": "2026-12-28 10:45"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -57415,18 +58624,18 @@
       "visto": "2026-12-24"
      },
      "2027-05": {
-      "preco": 144.0,
+      "preco": 144.5,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 140.75,
+      "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -57718,42 +58927,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -57923,21 +59132,21 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 137.95,
@@ -57993,6 +59202,15 @@
     "serie": [],
     "ofertas": [
      {
+      "cidade": "Avaré",
+      "uf": "SP",
+      "preco": 160.0,
+      "comFrete": 150.79,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 14:13"
+     },
+     {
       "cidade": "Araguari",
       "uf": "MG",
       "preco": 155.0,
@@ -58004,74 +59222,56 @@
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 138.2,
-      "comFrete": 128.76,
+      "preco": 138.6,
+      "comFrete": 129.16,
       "entrega": null,
       "fob": false,
-      "atualizado": "2026-12-28 12:30"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 142.75,
-      "comFrete": 140.26,
-      "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:30"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 140.1,
-      "comFrete": 137.61,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:30"
-     },
-     {
-      "cidade": "Jaboticabal",
-      "uf": "SP",
-      "preco": 139.45,
-      "comFrete": 136.96,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:30"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 138.95,
-      "comFrete": 134.71,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 12:30"
-     },
-     {
-      "cidade": "Uberaba",
-      "uf": "MG",
-      "preco": 138.05,
-      "comFrete": 133.81,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 12:30"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Uberlândia",
       "uf": "MG",
-      "preco": 131.0,
-      "comFrete": 121.56,
+      "preco": 131.4,
+      "comFrete": 121.96,
       "entrega": "2027-03-31",
       "fob": false,
-      "atualizado": "2026-12-28 12:30"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.6,
+      "comFrete": 120.9,
+      "entrega": "2027-03-31",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Frutal",
+      "uf": "MG",
+      "preco": 129.4,
+      "comFrete": 120.7,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Uberlândia",
+      "uf": "MG",
+      "preco": 130.8,
+      "comFrete": 121.36,
+      "entrega": "2027-02-28",
+      "fob": false,
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
      "disp": {
-      "preco": 155.0,
-      "cidade": "Araguari",
-      "uf": "MG",
-      "fob": true,
-      "visto": "2026-12-28"
+      "preco": 160.0,
+      "cidade": "Avaré",
+      "uf": "SP",
+      "fob": false,
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 142.75,
@@ -58095,18 +59295,18 @@
       "visto": "2026-12-28"
      },
      "2027-03": {
-      "preco": 131.0,
+      "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
-      "preco": 134.2,
+      "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -58300,14 +59500,14 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 137.2,
@@ -58321,21 +59521,21 @@
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -58525,42 +59725,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -58729,7 +59929,7 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 138.15,
@@ -58750,14 +59950,14 @@
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -58897,7 +60097,7 @@
       "cidade": "Cuiabá",
       "uf": "MT",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 128.9,
@@ -59110,42 +60310,42 @@
       "cidade": "Araguari",
       "uf": "MG",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
       "preco": 132.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-04": {
       "preco": 127.8,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-03": {
       "preco": 131.4,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-06": {
       "preco": 135.0,
       "cidade": "Coromandel",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 130.8,
       "cidade": "Uberlândia",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -59246,28 +60446,92 @@
       151.31
      ]
     ],
-    "ofertas": [],
+    "ofertas": [
+     {
+      "cidade": "Avaré",
+      "uf": "SP",
+      "preco": 160.0,
+      "comFrete": 151.21,
+      "entrega": null,
+      "fob": false,
+      "atualizado": "2026-12-28 14:13"
+     },
+     {
+      "cidade": "Castro",
+      "uf": "PR",
+      "preco": 144.5,
+      "comFrete": 143.73,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Prudentópolis",
+      "uf": "PR",
+      "preco": 143.75,
+      "comFrete": 141.93,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Castro",
+      "uf": "PR",
+      "preco": 141.0,
+      "comFrete": 140.23,
+      "entrega": "2027-04-30",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Arapoti",
+      "uf": "PR",
+      "preco": 142.45,
+      "comFrete": 140.02,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Ventania",
+      "uf": "PR",
+      "preco": 141.55,
+      "comFrete": 139.26,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Wenceslau Braz",
+      "uf": "PR",
+      "preco": 141.85,
+      "comFrete": 138.78,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
+     }
+    ],
     "ultimas": {
      "disp": {
-      "preco": 153.0,
-      "cidade": "Maringá",
-      "uf": "PR",
+      "preco": 160.0,
+      "cidade": "Avaré",
+      "uf": "SP",
       "fob": false,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 148.25,
+      "preco": 144.5,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      },
      "2027-04": {
-      "preco": 144.75,
+      "preco": 141.0,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-25"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -59426,7 +60690,7 @@
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
@@ -59492,12 +60756,19 @@
       "cidade": "Sete Lagoas",
       "uf": "MG",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
      [
       "2026-12-28",
+      108.0,
+      108.0,
+      108.0,
+      2
+     ],
+     [
+      "2026-12-29",
       108.0,
       108.0,
       108.0,
@@ -59520,51 +60791,6 @@
       "entrega": null,
       "fob": true,
       "atualizado": "2026-12-27 16:19"
-     },
-     {
-      "cidade": "São Domingos do Azeitão",
-      "uf": "MA",
-      "preco": 129.9,
-      "comFrete": 123.74,
-      "entrega": "2027-02-28",
-      "fob": true,
-      "atualizado": "2026-12-28 15:30"
-     },
-     {
-      "cidade": "São Domingos do Azeitão",
-      "uf": "MA",
-      "preco": 129.8,
-      "comFrete": 123.64,
-      "entrega": "2027-04-30",
-      "fob": true,
-      "atualizado": "2026-12-28 15:30"
-     },
-     {
-      "cidade": "Uruçuí",
-      "uf": "PI",
-      "preco": 141.85,
-      "comFrete": 134.69,
-      "entrega": "2027-07-31",
-      "fob": true,
-      "atualizado": "2026-12-28 15:30"
-     },
-     {
-      "cidade": "Uruçuí",
-      "uf": "PI",
-      "preco": 138.05,
-      "comFrete": 130.89,
-      "entrega": "2027-06-30",
-      "fob": true,
-      "atualizado": "2026-12-28 15:30"
-     },
-     {
-      "cidade": "Uruçuí",
-      "uf": "PI",
-      "preco": 134.9,
-      "comFrete": 127.74,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 15:30"
      }
     ],
     "ultimas": {
@@ -59573,7 +60799,7 @@
       "cidade": "Caxias",
       "uf": "MA",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-02": {
       "preco": 129.9,
@@ -59614,6 +60840,13 @@
     "historico": [
      [
       "2026-12-28",
+      145.0,
+      145.0,
+      145.0,
+      1
+     ],
+     [
+      "2026-12-29",
       145.0,
       145.0,
       145.0,
@@ -59672,58 +60905,58 @@
       "atualizado": "2026-12-28 14:13"
      },
      {
-      "cidade": "Arapoti",
-      "uf": "PR",
-      "preco": 142.35,
-      "comFrete": 138.93,
-      "entrega": "2027-05-31",
-      "fob": true,
-      "atualizado": "2026-12-28 16:45"
-     },
-     {
       "cidade": "Wenceslau Braz",
       "uf": "PR",
-      "preco": 141.7,
-      "comFrete": 138.93,
+      "preco": 141.85,
+      "comFrete": 139.08,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:45"
+      "atualizado": "2026-12-28 17:45"
+     },
+     {
+      "cidade": "Arapoti",
+      "uf": "PR",
+      "preco": 142.45,
+      "comFrete": 139.03,
+      "entrega": "2027-05-31",
+      "fob": true,
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Castro",
       "uf": "PR",
-      "preco": 144.4,
-      "comFrete": 139.27,
+      "preco": 144.5,
+      "comFrete": 139.37,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Santa Mariana",
       "uf": "PR",
-      "preco": 140.15,
-      "comFrete": 136.65,
+      "preco": 140.25,
+      "comFrete": 136.75,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Ventania",
       "uf": "PR",
-      "preco": 141.4,
-      "comFrete": 136.93,
+      "preco": 141.55,
+      "comFrete": 137.08,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:45"
+      "atualizado": "2026-12-28 17:45"
      },
      {
       "cidade": "Curiúva",
       "uf": "PR",
-      "preco": 141.1,
-      "comFrete": 136.25,
+      "preco": 141.2,
+      "comFrete": 136.35,
       "entrega": "2027-05-31",
       "fob": true,
-      "atualizado": "2026-12-28 16:45"
+      "atualizado": "2026-12-28 17:45"
      }
     ],
     "ultimas": {
@@ -59732,19 +60965,26 @@
       "cidade": "Avaré",
       "uf": "SP",
       "fob": false,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      },
      "2027-05": {
-      "preco": 144.4,
+      "preco": 144.5,
       "cidade": "Castro",
       "uf": "PR",
       "fob": true,
-      "visto": "2026-12-28"
+      "visto": "2026-12-29"
      }
     },
     "historico": [
      [
       "2026-12-28",
+      160.0,
+      160.0,
+      160.0,
+      1
+     ],
+     [
+      "2026-12-29",
       160.0,
       160.0,
       160.0,
@@ -59825,6 +61065,20 @@
     ],
     "cidades": [
      {
+      "nome": "Anápolis",
+      "preco": 136.06,
+      "var": -0.11,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Catalão",
+      "preco": 142.27,
+      "var": 0.48,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
       "nome": "Chapadão do Céu",
       "preco": 139.92,
       "var": -0.17,
@@ -59839,23 +61093,9 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Anápolis",
-      "preco": 136.06,
-      "var": -0.11,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
       "nome": "Formosa",
       "preco": 137.0,
       "var": -0.31,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Catalão",
-      "preco": 142.27,
-      "var": 0.48,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -59884,6 +61124,13 @@
     "nome": "Mato Grosso",
     "regioes": [
      {
+      "nome": "Nordeste MT",
+      "preco": 126.51,
+      "var": -0.95,
+      "data": "2026-12-23",
+      "tipo": "Soja Disponível"
+     },
+     {
       "nome": "Norte Mato-grossense",
       "preco": 135.5,
       "var": 2,
@@ -59903,16 +61150,37 @@
       "var": -0.34,
       "data": "2026-12-24",
       "tipo": "Soja Disponível"
-     },
-     {
-      "nome": "Nordeste MT",
-      "preco": 126.51,
-      "var": -0.95,
-      "data": "2026-12-23",
-      "tipo": "Soja Disponível"
      }
     ],
     "cidades": [
+     {
+      "nome": "Campo Verde",
+      "preco": 138.74,
+      "var": -2.43,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Campo Novo do Parecis",
+      "preco": 131.61,
+      "var": -1.39,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Alto Araguaia",
+      "preco": 138.1,
+      "var": -0.8,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Água Boa",
+      "preco": 130.55,
+      "var": 0.15,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
      {
       "nome": "Pontes e Lacerda",
       "preco": 129.32,
@@ -59925,27 +61193,6 @@
       "preco": 136.28,
       "var": 0.76,
       "data": "2026-12-24",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Campo Novo do Parecis",
-      "preco": 131.61,
-      "var": -1.39,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Água Boa",
-      "preco": 130.55,
-      "var": 0.15,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Campo Verde",
-      "preco": 138.74,
-      "var": -2.43,
-      "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
      {
@@ -59963,27 +61210,6 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Querência",
-      "preco": 129.41,
-      "var": -0.71,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Alto Araguaia",
-      "preco": 138.1,
-      "var": -0.8,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Sorriso",
-      "preco": 135.47,
-      "var": 0.62,
-      "data": "2026-12-24",
-      "tipo": "Soja FOB"
-     },
-     {
       "nome": "Rondonópolis",
       "preco": 137.66,
       "var": -0.95,
@@ -59995,6 +61221,20 @@
       "preco": 135.38,
       "var": -0.08,
       "data": "2026-12-18",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Sorriso",
+      "preco": 135.47,
+      "var": 0.62,
+      "data": "2026-12-24",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Querência",
+      "preco": 129.41,
+      "var": -0.71,
+      "data": "2026-12-23",
       "tipo": "Soja FOB"
      }
     ]
@@ -60019,9 +61259,9 @@
     ],
     "cidades": [
      {
-      "nome": "Chapadão do Sul",
-      "preco": 143.88,
-      "var": -1.17,
+      "nome": "Maracaju",
+      "preco": 146.16,
+      "var": -0.6,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -60033,9 +61273,9 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Maracaju",
-      "preco": 146.16,
-      "var": -0.6,
+      "nome": "Chapadão do Sul",
+      "preco": 143.88,
+      "var": -1.17,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -60075,16 +61315,9 @@
     ],
     "cidades": [
      {
-      "nome": "Buritis",
-      "preco": 143.13,
-      "var": -0.29,
-      "data": "2026-12-23",
-      "tipo": "Soja FOB"
-     },
-     {
-      "nome": "Patos de Minas",
-      "preco": 144.36,
-      "var": 0.05,
+      "nome": "Capinópolis",
+      "preco": 142.4,
+      "var": -0.23,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -60096,16 +61329,23 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Capinópolis",
-      "preco": 142.4,
-      "var": -0.23,
+      "nome": "Patrocínio",
+      "preco": 145.65,
+      "var": 0.22,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Patrocínio",
-      "preco": 145.65,
-      "var": 0.22,
+      "nome": "Patos de Minas",
+      "preco": 144.36,
+      "var": 0.05,
+      "data": "2026-12-23",
+      "tipo": "Soja FOB"
+     },
+     {
+      "nome": "Buritis",
+      "preco": 143.13,
+      "var": -0.29,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -60117,16 +61357,16 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Uberlândia",
-      "preco": 143.04,
-      "var": 2.05,
+      "nome": "Unaí",
+      "preco": 143.27,
+      "var": -0.55,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Unaí",
-      "preco": 143.27,
-      "var": -0.55,
+      "nome": "Uberlândia",
+      "preco": 143.04,
+      "var": 2.05,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      }
@@ -60162,16 +61402,16 @@
     ],
     "cidades": [
      {
-      "nome": "Cascavel",
-      "preco": 151.3,
-      "var": -2.69,
+      "nome": "Guarapuava",
+      "preco": 146.86,
+      "var": -0.6,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Guarapuava",
-      "preco": 146.86,
-      "var": -0.6,
+      "nome": "Cascavel",
+      "preco": 151.3,
+      "var": -2.69,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -60295,16 +61535,16 @@
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Itaberá",
-      "preco": 148.87,
-      "var": -0.42,
+      "nome": "Paranapanema",
+      "preco": 149.12,
+      "var": -0.44,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
      {
-      "nome": "Paranapanema",
-      "preco": 149.12,
-      "var": -0.44,
+      "nome": "Itaberá",
+      "preco": 148.87,
+      "var": -0.42,
       "data": "2026-12-23",
       "tipo": "Soja FOB"
      },
@@ -87868,11 +89108,11 @@
    "mes": "2026-12"
   },
   "acompanhar": {
-   "ms|rio-verde-de-mato-grosso": "2026-12-28",
-   "ms|sao-gabriel-do-oeste": "2026-12-28",
+   "ms|rio-verde-de-mato-grosso": "2026-12-29",
+   "ms|sao-gabriel-do-oeste": "2026-12-29",
    "mt|agua-boa": "2026-12-25",
-   "mt|campo-verde": "2026-12-28",
-   "mt|cuiaba": "2026-12-28",
+   "mt|campo-verde": "2026-12-29",
+   "mt|cuiaba": "2026-12-29",
    "mt|itiquira": "2026-12-25",
    "mt|matupa": "2026-12-25",
    "mt|pontes-e-lacerda": "2026-12-25",
@@ -87888,7 +89128,7 @@
    "mt|castanheira": "2026-12-22",
    "mt|campos-de-julio": "2026-12-25",
    "mt|sapezal": "2026-12-25",
-   "mt|campo-novo-do-parecis": "2026-12-28",
+   "mt|campo-novo-do-parecis": "2026-12-29",
    "mt|tapurah": "2026-12-25",
    "mt|novo-horizonte-do-norte": "2026-12-25",
    "mt|nova-mutum": "2026-12-25",
@@ -87901,24 +89141,24 @@
    "mt|querencia": "2026-12-25",
    "ro|vilhena": "2026-12-25",
    "ro|cerejeiras": "2026-12-25",
-   "ms|maracaju": "2026-12-28",
+   "ms|maracaju": "2026-12-29",
    "mt|guaranta-do-norte": "2026-12-23",
    "mt|novo-mundo": "2026-12-22",
    "mt|nova-canaa-do-norte": "2026-12-22",
    "mt|ipiranga-do-norte": "2026-12-25",
    "mt|brasnorte": "2026-12-25",
-   "ms|amambai": "2026-12-28",
+   "ms|amambai": "2026-12-29",
    "mt|paranaita": "2026-12-22",
    "pr|toledo": "2026-11-18",
-   "pr|nova-laranjeiras": "2026-12-28",
-   "pr|laranjeiras-do-sul": "2026-12-28",
-   "pr|rio-bonito-do-iguacu": "2026-12-25",
-   "pr|porto-barreiro": "2026-12-28",
-   "pr|prudentopolis": "2026-12-28",
-   "pr|renascenca": "2026-12-28",
+   "pr|nova-laranjeiras": "2026-12-29",
+   "pr|laranjeiras-do-sul": "2026-12-29",
+   "pr|rio-bonito-do-iguacu": "2026-12-29",
+   "pr|porto-barreiro": "2026-12-29",
+   "pr|prudentopolis": "2026-12-29",
+   "pr|renascenca": "2026-12-29",
    "pr|paranagua": "2026-12-12",
-   "pr|castro": "2026-12-28",
-   "pr|arapoti": "2026-12-28",
+   "pr|castro": "2026-12-29",
+   "pr|arapoti": "2026-12-29",
    "mt|paranatinga": "2026-12-22",
    "mt|comodoro": "2026-12-22",
    "mt|porto-dos-gauchos": "2026-12-22",
@@ -87935,71 +89175,71 @@
    "mt|lambari-d-oeste": "2026-12-23",
    "mt|feliz-natal": "2026-12-22",
    "pr|campo-mourao": "2026-11-28",
-   "rs|boa-vista-das-missoes": "2026-12-28",
-   "rs|nonoai": "2026-12-10",
+   "rs|boa-vista-das-missoes": "2026-12-29",
+   "rs|nonoai": "2026-12-29",
    "rs|palmeira-das-missoes": "2026-12-04",
    "rs|erechim": "2026-12-05",
-   "rs|tenente-portela": "2026-12-28",
-   "pr|ventania": "2026-12-28",
-   "rs|sarandi": "2026-12-10",
-   "rs|tapejara": "2026-12-10",
-   "rs|cruz-alta": "2026-12-28",
-   "rs|carazinho": "2026-12-28",
-   "pr|vere": "2026-12-28",
+   "rs|tenente-portela": "2026-12-29",
+   "pr|ventania": "2026-12-29",
+   "rs|sarandi": "2026-12-29",
+   "rs|tapejara": "2026-12-29",
+   "rs|cruz-alta": "2026-12-29",
+   "rs|carazinho": "2026-12-29",
+   "pr|vere": "2026-12-29",
    "rs|panambi": "2026-12-04",
    "rs|bozano": "2026-12-04",
    "rs|julio-de-castilhos": "2026-12-08",
-   "rs|passo-fundo": "2026-12-28",
-   "rs|sao-joao-da-urtiga": "2026-12-11",
-   "rs|tio-hugo": "2026-12-28",
+   "rs|passo-fundo": "2026-12-29",
+   "rs|sao-joao-da-urtiga": "2026-12-29",
+   "rs|tio-hugo": "2026-12-29",
    "rs|coronel-bicaco": "2026-12-04",
    "rs|humaita": "2026-12-04",
-   "rs|campo-novo": "2026-12-28",
+   "rs|campo-novo": "2026-12-29",
    "rs|mato-castelhano": "2026-11-16",
    "rs|sao-borja": "2026-12-04",
    "rs|tupancireta": "2026-12-04",
    "rs|santa-maria": "2026-12-05",
-   "rs|ibiruba": "2026-12-28",
-   "rs|coronel-barros": "2026-12-10",
+   "rs|ibiruba": "2026-12-29",
+   "rs|coronel-barros": "2026-12-29",
    "rs|soledade": "2026-12-04",
-   "rs|rio-grande": "2026-12-28",
+   "rs|rio-grande": "2026-12-29",
    "rs|pelotas": "2026-12-05",
    "rs|bage": "2026-12-04",
-   "rs|pantano-grande": "2026-12-09",
+   "rs|pantano-grande": "2026-12-29",
    "rs|dom-pedrito": "2026-12-04",
-   "rs|sao-gabriel": "2026-12-28",
+   "rs|sao-gabriel": "2026-12-29",
    "go|silvania": "2026-11-16",
    "go|rio-verde": "2026-12-18",
    "go|catalao": "2026-12-15",
    "go|itumbiara": "2026-12-22",
    "ba|luis-eduardo-magalhaes": "2026-12-25",
-   "mg|uberlandia": "2026-12-28",
-   "mg|coromandel": "2026-12-28",
+   "mg|uberlandia": "2026-12-29",
+   "mg|coromandel": "2026-12-29",
    "mt|primavera-do-leste": "2026-12-22",
    "ro|cabixi": "2026-12-22",
-   "ba|barreiras": "2026-12-18",
+   "ba|barreiras": "2026-12-29",
    "mg|nova-ponte": "2026-11-20",
    "mg|conceicao-das-alagoas": "2026-12-18",
    "mg|uberaba": "2026-12-22",
    "go|jatai": "2026-12-04",
    "sp|jaboticabal": "2026-12-28",
    "mg|abaete": "2026-11-28",
-   "mg|frutal": "2026-12-28",
+   "mg|frutal": "2026-12-29",
    "pr|apucarana": "2026-12-18",
    "sp|macatuba": "2026-11-20",
-   "pr|wenceslau-braz": "2026-12-28",
-   "rs|sao-martinho": "2026-12-10",
+   "pr|wenceslau-braz": "2026-12-29",
+   "rs|sao-martinho": "2026-12-29",
    "rs|tres-de-maio": "2026-12-04",
    "rs|nova-palma": "2026-12-04",
    "rs|itacurubi": "2026-12-04",
    "rs|sao-luiz-gonzaga": "2026-12-04",
-   "rs|bossoroca": "2026-12-10",
-   "rs|rolador": "2026-12-28",
+   "rs|bossoroca": "2026-12-29",
+   "rs|rolador": "2026-12-29",
    "rs|sananduva": "2026-12-04",
    "mg|ibia": "2026-12-23",
-   "pr|santa-mariana": "2026-12-28",
+   "pr|santa-mariana": "2026-12-29",
    "ms|tres-lagoas": "2026-11-18",
-   "pr|curiuva": "2026-12-28",
+   "pr|curiuva": "2026-12-29",
    "to|porto-nacional": "2026-12-03",
    "to|cariri-do-tocantins": "2026-11-18",
    "ms|campo-grande": "2026-12-12",
@@ -88039,11 +89279,11 @@
    "rs|santa-rosa": "2026-11-30",
    "mg|madre-de-deus-de-minas": "2026-12-05",
    "pa|barcarena": "2026-12-25",
-   "mg|araguari": "2026-12-28",
+   "mg|araguari": "2026-12-29",
    "sp|rancharia": "2026-12-05",
    "pa|santana-do-araguaia": "2026-12-22",
    "pr|cascavel": "2026-12-25",
-   "pa|belem": "2026-12-28",
+   "pa|belem": "2026-12-29",
    "mt|nova-monte-verde": "2026-12-22",
    "go|acreuna": "2026-12-08",
    "sp|barretos": "2026-12-08",
@@ -88067,18 +89307,18 @@
    "go|corumbaiba": "2026-12-25",
    "pr|ponta-grossa": "2026-12-24",
    "pr|maringa": "2026-12-25",
-   "mg|sete-lagoas": "2026-12-28",
-   "ma|caxias": "2026-12-28",
-   "sp|avare": "2026-12-28"
+   "mg|sete-lagoas": "2026-12-29",
+   "ma|caxias": "2026-12-29",
+   "sp|avare": "2026-12-29"
   },
   "varredura": {
-   "pos": 84,
+   "pos": 104,
    "voltas": 2,
-   "dia": "2026-12-28"
+   "dia": "2026-12-29"
   }
  },
  "focus": {
-  "data": "2026-12-18",
+  "data": "2026-12-24",
   "fonte": "Boletim Focus · Banco Central (mediana do mercado)",
   "selic": {
    "2027": 12.75,
@@ -88088,9 +89328,9 @@
    "2031": 10.0
   },
   "ipca": {
-   "2026": 5.2,
+   "2026": 5.21,
    "2027": 5.38,
-   "2028": 4.07,
+   "2028": 4.1,
    "2029": 4.0,
    "2030": 3.95
   }
