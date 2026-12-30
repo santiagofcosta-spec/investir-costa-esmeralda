@@ -4,30 +4,6 @@
    "t": "2026-12-23 10:05",
    "lado": "compra",
    "tipo": "nova",
-   "preco": 118.65,
-   "antes": null,
-   "cidade": "Vilhena",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": true,
-   "sc": null
-  },
-  {
-   "t": "2026-12-23 10:05",
-   "lado": "compra",
-   "tipo": "nova",
-   "preco": 115.8,
-   "antes": null,
-   "cidade": "Vilhena",
-   "uf": "RO",
-   "entrega": "disponível",
-   "fob": false,
-   "sc": null
-  },
-  {
-   "t": "2026-12-23 10:05",
-   "lado": "compra",
-   "tipo": "nova",
    "preco": 117.5,
    "antes": null,
    "cidade": "Cerejeiras",
@@ -3479,6 +3455,150 @@
    "entrega": "entrega 03/27",
    "fob": true,
    "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 120.55,
+   "antes": 119.3,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.95,
+   "antes": 118.7,
+   "cidade": "Colorado do Oeste",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 122.35,
+   "antes": 121.1,
+   "cidade": "Cacoal",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 120.55,
+   "antes": 119.3,
+   "cidade": "Chupinguaia",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.6,
+   "antes": 118.4,
+   "cidade": "Cerejeiras",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.6,
+   "antes": 118.4,
+   "cidade": "Cabixi",
+   "uf": "RO",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.65,
+   "antes": 119.15,
+   "cidade": "Vilhena",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.05,
+   "antes": 118.55,
+   "cidade": "Colorado do Oeste",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 121.45,
+   "antes": 120.95,
+   "cidade": "Cacoal",
+   "uf": "RO",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 115.7,
+   "antes": 114.45,
+   "cidade": "Porto Esperidião",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 118.45,
+   "antes": 117.95,
+   "cidade": "Comodoro",
+   "uf": "MT",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 16:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 130.35,
+   "antes": 129.85,
+   "cidade": "Campo Novo do Parecis",
+   "uf": "MT",
+   "entrega": "entrega 07/27",
+   "fob": true,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3486,28 +3606,28 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-30 15:05",
- "lido": "2026-12-30 15:05",
+ "verificado": "2026-12-30 16:05",
+ "lido": "2026-12-30 16:05",
  "resumo": {
   "dia": "2026-12-30",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 120.95,
+     "compra_max": 121.45,
      "compra_abertura": 122.2
     },
     "Disponível": {
-     "compra_max": 121.1,
+     "compra_max": 122.35,
      "compra_abertura": 122.35
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 129.85,
+     "compra_max": 130.35,
      "compra_abertura": 131.15
     },
     "Disponível": {
-     "compra_max": 118.1,
+     "compra_max": 119.3,
      "compra_abertura": 119.35
     }
    },
