@@ -3335,6 +3335,150 @@
    "entrega": "entrega 03/27",
    "fob": true,
    "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.05,
+   "antes": 118.5,
+   "cidade": "Comodoro",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 118.45,
+   "antes": 117.9,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 117.85,
+   "antes": 117.3,
+   "cidade": "Sapezal",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 116.05,
+   "antes": 115.5,
+   "cidade": "Pontes e Lacerda",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 116.05,
+   "antes": 115.5,
+   "cidade": "Campo Novo do Parecis",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 129.05,
+   "antes": 128.45,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 07/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 129.7,
+   "antes": 129.05,
+   "cidade": "Sapezal",
+   "uf": "MT",
+   "entrega": "entrega 07/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 114.85,
+   "antes": 114.3,
+   "cidade": "Brasnorte",
+   "uf": "MT",
+   "entrega": "disponível",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 125.7,
+   "antes": 125.1,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 06/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 123.7,
+   "antes": 123.1,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 05/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 121.2,
+   "antes": 120.65,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 04/27",
+   "fob": true,
+   "sc": null
+  },
+  {
+   "t": "2026-12-30 15:05",
+   "lado": "compra",
+   "tipo": "subiu",
+   "preco": 119.25,
+   "antes": 118.7,
+   "cidade": "Campos de Júlio",
+   "uf": "MT",
+   "entrega": "entrega 03/27",
+   "fob": true,
+   "sc": null
   }
  ],
  "cidades": [
@@ -3342,38 +3486,38 @@
   "Comodoro/MT",
   "Campos de Júlio/MT"
  ],
- "verificado": "2026-12-30 14:05",
- "lido": "2026-12-30 14:05",
+ "verificado": "2026-12-30 15:05",
+ "lido": "2026-12-30 15:05",
  "resumo": {
   "dia": "2026-12-30",
   "cidades": {
    "Vilhena/RO": {
     "2027": {
-     "compra_max": 121.4,
+     "compra_max": 120.95,
      "compra_abertura": 122.2
     },
     "Disponível": {
-     "compra_max": 121.55,
+     "compra_max": 121.1,
      "compra_abertura": 122.35
     }
    },
    "Comodoro/MT": {
     "2027": {
-     "compra_max": 130.25,
+     "compra_max": 129.85,
      "compra_abertura": 131.15
     },
     "Disponível": {
-     "compra_max": 118.5,
+     "compra_max": 118.1,
      "compra_abertura": 119.35
     }
    },
    "Campos de Júlio/MT": {
     "2027": {
-     "compra_max": 129.05,
+     "compra_max": 129.7,
      "compra_abertura": 129.95
     },
     "Disponível": {
-     "compra_max": 118.5,
+     "compra_max": 119.05,
      "compra_abertura": 119.35
     }
    }
